@@ -13,7 +13,16 @@
    "topic:economics topic:llm",
    "economists in:name,description",
    "awesome economics in:name",
-   "economics data in:name,description"
+   "economics data in:name,description",
+   "topic:economics topic:agent-skills",
+   "topic:economics topic:claude-code",
+   "topic:econometrics topic:llm",
+   "topic:difference-in-differences",
+   "topic:structural-estimation",
+   "topic:dsge",
+   "topic:macroeconomics",
+   "org:QuantEcon org:econ-ark org:OpenSourceEcon org:dime-worldbank org:py-econometrics",
+   "topic:open-data topic:economics"
   ]
  },
  "watch": [
@@ -22,6 +31,13 @@
   "antontarasenko/awesome-economics",
   "brycewang-stanford/Auto-Empirical-Research-Skills",
   "brycewang-stanford/Awesome-Journal-Skills",
-  "brycewang-stanford/lit-review-agent-tools"
+  "brycewang-stanford/lit-review-agent-tools",
+  {"repo": "awesomedata/awesome-public-datasets", "sections": ["Economics"], "exclude": ["awesomedata/apd-core"]},
+  "JovaniPink/awesome-economic-data",
+  "awelist/awesome-economics",
+  "ajtgjmdjp/awesome-japan-finance-data",
+  "handsome-rich/Awesome-Auto-Research-Tools",
+  "dkgaraujo/OpenSourcedMacroModels",
+  "brycewang-stanford/awesome-econometric-books-with-code"
  ]
 }

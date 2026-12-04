@@ -35,6 +35,80 @@ class ParseLinks(unittest.TestCase):
         self.assertNotIn("https://img.shields.io/a.svg", links)
 
 
+RST = """Agriculture
+-----------
+
+* |OK_ICON| `Crop data <https://crops.example.org/>`_ [`Meta <https://github.com/x/meta.yml>`_]
+
+Economics
+---------
+
+* |OK_ICON| `AI Career Threat Index <https://github.com/Jott2121/ai-career-threat-index>`_
+"""
+
+TABLE = """## Models
+| Country | Institution | Model | Link |
+|---|---|---|---|
+| Australia | Reserve Bank of Australia | MARTIN | https://www.rba.gov.au/publications/rdp/2019/ |
+| Chile | [BCCh](https://www.bcentral.cl) | MSEP | see site |
+
+<img src="https://img.example.org/logo.png"> ![badge](https://img.shields.io/x.svg)
+"""
+
+
+class ParseFormats(unittest.TestCase):
+    def test_rst_links_and_underlined_headings(self):
+        links = radar.parse_links(RST)
+        self.assertEqual(links["https://crops.example.org"]["section"], "Agriculture")
+        self.assertEqual(links["https://github.com/Jott2121/ai-career-threat-index"],
+                         {"text": "AI Career Threat Index", "section": "Economics"})
+
+    def test_bare_urls_in_tables_use_row_text(self):
+        links = radar.parse_links(TABLE)
+        row = links["https://www.rba.gov.au/publications/rdp/2019"]
+        self.assertEqual(row["section"], "Models")
+        self.assertIn("Reserve Bank of Australia", row["text"])
+        self.assertEqual(links["https://www.bcentral.cl"]["text"], "BCCh")
+
+    def test_images_are_not_links(self):
+        links = radar.parse_links(TABLE)
+        self.assertNotIn("https://img.example.org/logo.png", links)
+        self.assertNotIn("https://img.shields.io/x.svg", links)
+
+    def test_section_filter(self):
+        links = radar.filter_sections(radar.parse_links(RST), ["economics"])
+        self.assertEqual(list(links), ["https://github.com/Jott2121/ai-career-threat-index"])
+
+    def test_watch_entry_forms(self):
+        self.assertEqual(radar.watch_spec("o/r"), ("o/r", None, []))
+        self.assertEqual(radar.watch_spec({"repo": "o/r", "sections": ["Economics"], "exclude": ["apd-core"]}),
+                         ("o/r", ["Economics"], ["apd-core"]))
+
+    def test_exclude_drops_matching_urls(self):
+        links = radar.parse_links(RST)
+        kept = radar.exclude_urls(links, ["/meta.yml"])
+        self.assertNotIn("https://github.com/x/meta.yml", kept)
+        self.assertIn("https://crops.example.org", kept)
+
+
+class Retry(unittest.TestCase):
+    def test_search_retries_once_after_rate_limit(self):
+        import io, urllib.error
+        from unittest import mock
+        calls = []
+
+        def fake(req, timeout):
+            calls.append(req.full_url)
+            if len(calls) == 1:
+                raise urllib.error.HTTPError(req.full_url, 403, "rate limit", {}, io.BytesIO(b""))
+            return io.BytesIO(b'{"items": []}')
+
+        with mock.patch("urllib.request.urlopen", fake), mock.patch("time.sleep") as slept:
+            self.assertEqual(radar.gh("/search/repositories?q=x"), {"items": []})
+        self.assertEqual(len(calls), 2)
+        slept.assert_called_once()
+
+
 class MergeLinks(unittest.TestCase):
     def test_first_run_is_baseline(self):
         entry = radar.merge_watch(None, {"https://a": {"text": "a", "section": "S"}}, "2026-12-04")

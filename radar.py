@@ -25,7 +25,11 @@ API = "https://api.github.com"
 
 MD_LINK = re.compile(r"(?<!!)\[([^\[\]]*)\]\((https?://[^)\s]+)\)")
 HTML_LINK = re.compile(r"<a\s[^>]*href=\"(https?://[^\"]+)\"[^>]*>(.*?)</a>", re.I | re.S)
+RST_LINK = re.compile(r"`([^`<]*?)\s*<(https?://[^>\s]+)>`_{1,2}")
+IMAGE = re.compile(r"!\[[^\]]*\]\([^)]*\)")
+BARE_URL = re.compile(r"https?://[^\s<>()\[\]|`\"']+")
 HEADING = re.compile(r"^(#{1,6})\s+(.*?)\s*#*\s*$")
+RST_UNDERLINE = re.compile(r"^([-=~^*+\"'`#])\1{2,}\s*$")
 TAG = re.compile(r"<[^>]+>")
 
 
@@ -39,21 +43,53 @@ def clean(text):
 
 
 def parse_links(markdown):
-    """Return {url: {"text", "section"}} for every absolute link, with the nearest heading above it."""
+    """Return {url: {"text", "section"}} for every absolute link, with the nearest heading above it.
+
+    Reads Markdown links, HTML anchors, reStructuredText links and bare URLs (e.g. in tables);
+    headings may be Markdown (#) or reStructuredText (underlined). Images are skipped.
+    """
     links = {}
     section = ""
-    for line in markdown.splitlines():
+    lines = markdown.splitlines()
+    for i, line in enumerate(lines):
         m = HEADING.match(line)
         if m:
             section = clean(m.group(2))
             continue
-        found = [(u, t) for t, u in MD_LINK.findall(line)]
-        found += HTML_LINK.findall(line)
+        nxt = lines[i + 1] if i + 1 < len(lines) else ""
+        if line.strip() and not line[0].isspace() and RST_UNDERLINE.match(nxt) and len(nxt.strip()) >= len(line.strip()):
+            section = clean(line)
+            continue
+        rest = IMAGE.sub("", line)
+        found = [(u, t) for t, u in MD_LINK.findall(rest)]
+        found += HTML_LINK.findall(rest)
+        found += [(u, t) for t, u in RST_LINK.findall(rest)]
+        rest = TAG.sub("", RST_LINK.sub("", HTML_LINK.sub("", MD_LINK.sub("", rest))))
+        bare = [u.rstrip(".,;:*_") for u in BARE_URL.findall(rest)]
+        if bare:
+            row = " · ".join(c.strip() for c in BARE_URL.sub("", rest).split("|") if c.strip(" *-"))
+            found += [(u, row) for u in bare]
         for url, text in found:
             url = normalize(url)
             if url not in links:
                 links[url] = {"text": clean(text)[:200], "section": section}
     return links
+
+
+def watch_spec(entry):
+    """A watch entry is "owner/repo" or {"repo", "sections"?, "exclude"?}."""
+    if isinstance(entry, str):
+        return entry, None, []
+    return entry["repo"], entry.get("sections"), entry.get("exclude", [])
+
+
+def filter_sections(links, sections):
+    wanted = {s.casefold() for s in sections}
+    return {u: l for u, l in links.items() if l["section"].casefold() in wanted}
+
+
+def exclude_urls(links, patterns):
+    return {u: l for u, l in links.items() if not any(p in u for p in patterns)}
 
 
 def merge_watch(old, links, today):
@@ -125,8 +161,21 @@ def gh(path, accept="application/vnd.github+json"):
     token = os.environ.get("GITHUB_TOKEN")
     if token:
         req.add_header("Authorization", f"Bearer {token}")
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        body = resp.read().decode("utf-8")
+    for attempt in (1, 2):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                body = resp.read().decode("utf-8")
+            break
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 429) and attempt == 1:
+                time.sleep(61)  # secondary/search rate limit: wait for the next minute window
+                continue
+            raise
+        except OSError:  # dropped connection, timeout
+            if attempt == 1:
+                time.sleep(5)
+                continue
+            raise
     return body if "raw" in accept else json.loads(body)
 
 
@@ -151,25 +200,29 @@ def run_search(cfg, repos, today, errors):
         params = urllib.parse.urlencode({"q": full, "sort": "stars", "order": "desc", "per_page": 50})
         try:
             items = gh(f"/search/repositories?{params}")["items"]
-        except urllib.error.URLError as e:
+        except OSError as e:  # includes URLError, HTTPError and dropped connections
             errors.append(f"search '{q}': {e}")
             continue
         for item in items:
             merge_repo(repos, item, q, today)
         hits += len(items)
-        time.sleep(2.5)  # search API allows 30 requests per minute
+        time.sleep(3)  # search API allows 30 requests per minute
     return hits
 
 
 def run_watch(cfg, watch, today, errors):
-    for name in cfg["watch"]:
+    for spec in cfg["watch"]:
+        name, sections, exclude = watch_spec(spec)
         try:
             meta = gh(f"/repos/{name}")
             readme = gh(f"/repos/{name}/readme", accept="application/vnd.github.raw+json")
-        except urllib.error.URLError as e:
+        except OSError as e:
             errors.append(f"watch '{name}': {e}")
             continue
-        entry = merge_watch(watch.get(name), parse_links(readme), today)
+        links = exclude_urls(parse_links(readme), exclude)
+        if sections:
+            links = filter_sections(links, sections)
+        entry = merge_watch(watch.get(name), links, today)
         entry.update(
             url=meta["html_url"],
             description=meta.get("description") or "",

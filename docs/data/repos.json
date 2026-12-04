@@ -30,7 +30,8 @@
   "language": "",
   "pushed_at": "2026-09-30",
   "queries": [
-   "topic:economics topic:dataset"
+   "topic:economics topic:dataset",
+   "topic:open-data topic:economics"
   ],
   "stars": 32,
   "topics": [
@@ -79,6 +80,23 @@
   ],
   "url": "https://github.com/DavidBustamanteL/EconR"
  },
+ "LeanEconomics/LeanEconomics": {
+  "created_at": "2026-09-14",
+  "description": "Economic theory and the algorithms that solve economic models, formalised in Lean 4 against Mathlib",
+  "first_seen": "2026-12-04",
+  "language": "Lean",
+  "pushed_at": "2026-12-02",
+  "queries": [
+   "topic:macroeconomics"
+  ],
+  "stars": 51,
+  "topics": [
+   "economics",
+   "lean",
+   "macroeconomics"
+  ],
+  "url": "https://github.com/LeanEconomics/LeanEconomics"
+ },
  "VincenzoManto/HistWarDB": {
   "created_at": "2026-10-08",
   "description": "A Dynamic Wikidata-Based Historical War Dataset",
@@ -104,6 +122,60 @@
    "wikidata"
   ],
   "url": "https://github.com/VincenzoManto/HistWarDB"
+ },
+ "anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark": {
+  "created_at": "2026-12-01",
+  "description": "Benchmark for LLM agents on causal inference for antimicrobial stewardship programs: survival analysis, staggered difference-in-differences, heterogeneous treatment effects and mixed models on synthetic hospital data with known ground truth. Six Gemini models compared.",
+  "first_seen": "2026-12-04",
+  "language": "Python",
+  "pushed_at": "2026-12-01",
+  "queries": [
+   "topic:difference-in-differences"
+  ],
+  "stars": 24,
+  "topics": [
+   "antimicrobial-stewardship",
+   "benchmark",
+   "causal-inference",
+   "cox-regression",
+   "difference-in-differences",
+   "gemini",
+   "lifelines",
+   "llm-evaluation",
+   "meta-learners",
+   "mixed-effects-models",
+   "python",
+   "scikit-learn",
+   "statsmodels",
+   "survival-analysis"
+  ],
+  "url": "https://github.com/anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark"
+ },
+ "autorekt/autorekt": {
+  "created_at": "2026-11-02",
+  "description": "A CLI that gives AI agents market data from free public sources: prices, dollar liquidity, swap spreads, positioning, options gamma, prediction-market odds and news, as compact text.",
+  "first_seen": "2026-12-04",
+  "language": "Rust",
+  "pushed_at": "2026-12-04",
+  "queries": [
+   "topic:macroeconomics"
+  ],
+  "stars": 5,
+  "topics": [
+   "agent-tools",
+   "ai-agents",
+   "cli",
+   "crypto",
+   "finance",
+   "llm",
+   "macroeconomics",
+   "market-data",
+   "options",
+   "prediction-markets",
+   "quantitative-finance",
+   "rust"
+  ],
+  "url": "https://github.com/autorekt/autorekt"
  },
  "brycewang-stanford/p-hacking-skills": {
   "created_at": "2026-09-03",
@@ -135,7 +207,8 @@
   "language": "R",
   "pushed_at": "2026-11-24",
   "queries": [
-   "topic:econometrics"
+   "topic:econometrics",
+   "topic:difference-in-differences"
   ],
   "stars": 7,
   "topics": [
@@ -163,6 +236,30 @@
    "graduate-course"
   ],
   "url": "https://github.com/epge-classes/econometrics-fgv-2026"
+ },
+ "jerrydzj/state-dependent-twins": {
+  "created_at": "2026-10-19",
+  "description": "When do LLM digital twins beat supervised models on survey answers that move with external conditions? Preregistered first study: Llama 3.1 8B on the Michigan Surveys of Consumers.",
+  "first_seen": "2026-12-04",
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-11-23",
+  "queries": [
+   "topic:macroeconomics"
+  ],
+  "stars": 5,
+  "topics": [
+   "computational-social-science",
+   "consumer-sentiment",
+   "digital-twins",
+   "distribution-shift",
+   "llm",
+   "macroeconomics",
+   "preregistration",
+   "silicon-sampling",
+   "survey-research",
+   "synthetic-respondents"
+  ],
+  "url": "https://github.com/jerrydzj/state-dependent-twins"
  },
  "joshuaccchan/bayesian-macroeconometrics": {
   "created_at": "2026-09-01",
@@ -315,6 +412,26 @@
   ],
   "url": "https://github.com/lightmatmul/nba2k27-builder-dataset"
  },
+ "martex-dev/market-calendar": {
+  "created_at": "2026-08-24",
+  "description": "One day-by-day calendar merging US macro releases (FRED) and S&P 500 / Nasdaq-100 earnings (NASDAQ), ranked by impact.",
+  "first_seen": "2026-12-04",
+  "language": "TypeScript",
+  "pushed_at": "2026-09-25",
+  "queries": [
+   "topic:macroeconomics"
+  ],
+  "stars": 5,
+  "topics": [
+   "earnings",
+   "finance",
+   "macroeconomics",
+   "nextjs",
+   "stock-market",
+   "typescript"
+  ],
+  "url": "https://github.com/martex-dev/market-calendar"
+ },
  "mehmetsongur/Machine-Learning-in-Economics-and-Finance": {
   "created_at": "2026-10-28",
   "description": "Weekly materials for the Dicle University course Machine Learning in Economics and Finance: slides, lecture videos and code. Course taught in Turkish.",
@@ -334,6 +451,55 @@
    "python"
   ],
   "url": "https://github.com/mehmetsongur/Machine-Learning-in-Economics-and-Finance"
+ },
+ "mikkelpm/macro_econometrics": {
+  "created_at": "2026-10-29",
+  "description": "Course: Econometric Methods for Macroeconomics",
+  "first_seen": "2026-12-04",
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-10-30",
+  "queries": [
+   "topic:macroeconomics"
+  ],
+  "stars": 9,
+  "topics": [
+   "bayesian-inference",
+   "forecasting",
+   "lecture-notes",
+   "local-projection",
+   "macroeconometrics",
+   "macroeconomics",
+   "state-space-models",
+   "time-series",
+   "vector-autoregression"
+  ],
+  "url": "https://github.com/mikkelpm/macro_econometrics"
+ },
+ "samlazs/libre-terminal": {
+  "created_at": "2026-11-22",
+  "description": "Free, open-source market research terminal that runs on your own PC: 28 dashboards across equities, options, rates, credit, FX, commodities and macro, built on the OpenBB Platform",
+  "first_seen": "2026-12-04",
+  "language": "Python",
+  "pushed_at": "2026-12-04",
+  "queries": [
+   "topic:macroeconomics"
+  ],
+  "stars": 45,
+  "topics": [
+   "bloomberg-terminal",
+   "finance",
+   "fixed-income",
+   "local-first",
+   "macroeconomics",
+   "market-data",
+   "open-source",
+   "openbb",
+   "options",
+   "python",
+   "sec-filings",
+   "yield-curve"
+  ],
+  "url": "https://github.com/samlazs/libre-terminal"
  },
  "stemmatics/paneldx": {
   "created_at": "2026-08-25",
@@ -376,7 +542,10 @@
   "language": "Python",
   "pushed_at": "2026-12-02",
   "queries": [
-   "topic:econometrics"
+   "topic:econometrics",
+   "topic:economics topic:claude-code",
+   "topic:dsge",
+   "topic:macroeconomics"
   ],
   "stars": 12,
   "topics": [
@@ -407,7 +576,8 @@
    "topic:economics topic:dataset",
    "topic:economics-data",
    "topic:econometrics",
-   "economics data in:name,description"
+   "economics data in:name,description",
+   "topic:open-data topic:economics"
   ],
   "stars": 683,
   "topics": [
@@ -441,7 +611,8 @@
   "language": "Jupyter Notebook",
   "pushed_at": "2026-11-14",
   "queries": [
-   "topic:econometrics"
+   "topic:econometrics",
+   "topic:macroeconomics"
   ],
   "stars": 6,
   "topics": [
@@ -466,6 +637,27 @@
    "ucdp"
   ],
   "url": "https://github.com/unicat-42/seldon"
+ },
+ "usufalbaz/gdp-dashboard": {
+  "created_at": "2026-09-02",
+  "description": "Interactive macroeconomic time-series analytics engine and CAGR benchmarking platform powered by Streamlit, Plotly, and World Bank data.",
+  "first_seen": "2026-12-04",
+  "language": "Python",
+  "pushed_at": "2026-10-14",
+  "queries": [
+   "topic:macroeconomics"
+  ],
+  "stars": 7,
+  "topics": [
+   "data-visualization",
+   "macroeconomics",
+   "plotly",
+   "pytest",
+   "python",
+   "streamlit",
+   "world-bank"
+  ],
+  "url": "https://github.com/usufalbaz/gdp-dashboard"
  },
  "w4s7jksf68-ai/piet": {
   "created_at": "2026-10-12",
@@ -492,7 +684,8 @@
   "language": "Python",
   "pushed_at": "2026-11-20",
   "queries": [
-   "topic:computational-economics"
+   "topic:computational-economics",
+   "topic:structural-estimation"
   ],
   "stars": 8,
   "topics": [

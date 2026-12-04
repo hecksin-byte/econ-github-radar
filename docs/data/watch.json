@@ -1,4 +1,952 @@
 {
+ "JovaniPink/awesome-economic-data": {
+  "baseline_date": "2026-12-04",
+  "description": "Curated U.S.-focused high-frequency and alternative economic indicators, datasets, and methodology resources.",
+  "links": {
+   "https://adpemploymentreport.com": {
+    "first_seen": "2026-12-04",
+    "section": "Labor & Hiring",
+    "text": "ADP National Employment Report"
+   },
+   "https://api.usaspending.gov": {
+    "first_seen": "2026-12-04",
+    "section": "Public Finance, Procurement & Institutions",
+    "text": "USAspending API"
+   },
+   "https://apps.bea.gov/api/signup": {
+    "first_seen": "2026-12-04",
+    "section": "Portals",
+    "text": "BEA Data API"
+   },
+   "https://arxiv.org/abs/2402.09563": {
+    "first_seen": "2026-12-04",
+    "section": "Machine Learning and Economic Simulation",
+    "text": "ABIDES-Economist"
+   },
+   "https://arxiv.org/abs/2608.06020": {
+    "first_seen": "2026-12-04",
+    "section": "Machine Learning and Economic Simulation",
+    "text": "Economic World Models Systems Blueprint"
+   },
+   "https://blackmarble.gsfc.nasa.gov": {
+    "first_seen": "2026-12-04",
+    "section": "Remote Sensing & Alternative Data",
+    "text": "NASA Black Marble"
+   },
+   "https://carejobs.now/data": {
+    "first_seen": "2026-12-04",
+    "section": "Labor & Hiring",
+    "text": "CareJobs.Now Healthcare Job Pay"
+   },
+   "https://clockintoday.com/report": {
+    "first_seen": "2026-12-04",
+    "section": "Labor & Hiring",
+    "text": "ClockInToday No-Interview Jobs Dataset"
+   },
+   "https://data.open-contracting.org": {
+    "first_seen": "2026-12-04",
+    "section": "Public Finance, Procurement & Institutions",
+    "text": "Open Contracting Data Registry"
+   },
+   "https://data.sba.gov/dataset/7a-504-foia": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "SBA 7(a) and 504 Public Data"
+   },
+   "https://docs.db.nomics.world/web-api": {
+    "first_seen": "2026-12-04",
+    "section": "Portals",
+    "text": "DBnomics Web API"
+   },
+   "https://docs.doubleml.org/stable": {
+    "first_seen": "2026-12-04",
+    "section": "Machine Learning and Economic Simulation",
+    "text": "DoubleML"
+   },
+   "https://economictracker.org": {
+    "first_seen": "2026-12-04",
+    "section": "Composite Trackers",
+    "text": "Economic Tracker"
+   },
+   "https://eklitre.pk/data": {
+    "first_seen": "2026-12-04",
+    "section": "Prices & Inflation",
+    "text": "ek litre Pakistan Fuel Prices"
+   },
+   "https://eogdata.mines.edu/products/vnl": {
+    "first_seen": "2026-12-04",
+    "section": "Remote Sensing & Alternative Data",
+    "text": "VIIRS Nighttime Lights"
+   },
+   "https://fiscaldata.treasury.gov": {
+    "first_seen": "2026-12-04",
+    "section": "Public Finance, Procurement & Institutions",
+    "text": "U.S. Treasury Fiscal Data"
+   },
+   "https://fraser.stlouisfed.org": {
+    "first_seen": "2026-12-04",
+    "section": "Portals",
+    "text": "FRASER Economic History Archive"
+   },
+   "https://fred.stlouisfed.org/docs/api/fred/overview.html": {
+    "first_seen": "2026-12-04",
+    "section": "Portals",
+    "text": "FRED and ALFRED API"
+   },
+   "https://fred.stlouisfed.org/release?rid=736": {
+    "first_seen": "2026-12-04",
+    "section": "Prices & Inflation",
+    "text": "Visa Spending Momentum Index on FRED"
+   },
+   "https://fred.stlouisfed.org/series/IPG3221N": {
+    "first_seen": "2026-12-04",
+    "section": "Goods Flow & Logistics",
+    "text": "Paper and Paperboard Mills Industrial Production"
+   },
+   "https://fred.stlouisfed.org/series/PCU322211322211P": {
+    "first_seen": "2026-12-04",
+    "section": "Goods Flow & Logistics",
+    "text": "Corrugated and Solid Fiber Box Manufacturing PPI"
+   },
+   "https://fred.stlouisfed.org/series/T10Y2Y": {
+    "first_seen": "2026-12-04",
+    "section": "Market-Implied Macro",
+    "text": "10-Year Treasury Minus 2-Year Treasury"
+   },
+   "https://fred.stlouisfed.org/series/T10Y3M": {
+    "first_seen": "2026-12-04",
+    "section": "Market-Implied Macro",
+    "text": "10-Year Treasury Minus 3-Month Treasury"
+   },
+   "https://github.com/FreedomIntelligence/Awesome-Economic-World-Models": {
+    "first_seen": "2026-12-04",
+    "section": "Machine Learning and Economic Simulation",
+    "text": "Awesome Economic World Models"
+   },
+   "https://github.com/JovaniPink": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Economic Data & Indicators [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+    "text": "Jovani Pink"
+   },
+   "https://github.com/OpportunityInsights/EconomicTracker": {
+    "first_seen": "2026-12-04",
+    "section": "Composite Trackers",
+    "text": "Economic Tracker Data"
+   },
+   "https://github.com/TheEconomist/big-mac-data": {
+    "first_seen": "2026-12-04",
+    "section": "Prices & Inflation",
+    "text": "Big Mac Index Data"
+   },
+   "https://github.com/cwyalpha/Awesome-Machine-Learning-in-Economics-and-Finance": {
+    "first_seen": "2026-12-04",
+    "section": "Machine Learning and Economic Simulation",
+    "text": "Awesome Machine Learning in Economics and Finance"
+   },
+   "https://github.com/hiring-lab/indeed-wage-tracker": {
+    "first_seen": "2026-12-04",
+    "section": "Labor & Hiring",
+    "text": "Indeed Wage Tracker"
+   },
+   "https://github.com/py-why/EconML": {
+    "first_seen": "2026-12-04",
+    "section": "Machine Learning and Economic Simulation",
+    "text": "EconML"
+   },
+   "https://github.com/uinue2010/awesome-ai-research-writing-economics": {
+    "first_seen": "2026-12-04",
+    "section": "Learning & Methods",
+    "text": "AI Research Writing for Economics"
+   },
+   "https://globaldatatracker.com": {
+    "first_seen": "2026-12-04",
+    "section": "Portals",
+    "text": "Global Data Tracker"
+   },
+   "https://gss.norc.org/get-the-data.html": {
+    "first_seen": "2026-12-04",
+    "section": "Unpaid Work & Civic Life",
+    "text": "NORC General Social Survey"
+   },
+   "https://gusto.com/resources/gusto-insights/real-time-economic-data": {
+    "first_seen": "2026-12-04",
+    "section": "Labor & Hiring",
+    "text": "Gusto Real Time Economic Data"
+   },
+   "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "Treasury Interest Rate Statistics"
+   },
+   "https://huggingface.co/datasets/HarshitKZ/skill-salary-percentiles-global": {
+    "first_seen": "2026-12-04",
+    "section": "Labor & Hiring",
+    "text": "Fliar BI Global Salary Data by Skill and Role"
+   },
+   "https://huggingface.co/datasets/openfoodfacts/open-prices": {
+    "first_seen": "2026-12-04",
+    "section": "Prices & Inflation",
+    "text": "Open Prices"
+   },
+   "https://ideas.repec.org": {
+    "first_seen": "2026-12-04",
+    "section": "Portals",
+    "text": "IDEAS/RePEc"
+   },
+   "https://investors.firstcash.com": {
+    "first_seen": "2026-12-04",
+    "section": "Behavioral & Company Proxies",
+    "text": "FirstCash Investor Relations"
+   },
+   "https://invokely.ai/docs": {
+    "first_seen": "2026-12-04",
+    "section": "Portals",
+    "text": "Invokely"
+   },
+   "https://izikipizi.github.io/nizlo-msp-operations-resources/public-rmm-pricing-dataset.html": {
+    "first_seen": "2026-12-04",
+    "section": "Behavioral & Company Proxies",
+    "text": "RMM Pricing Transparency Dataset"
+   },
+   "https://lda.gov/api": {
+    "first_seen": "2026-12-04",
+    "section": "Public Finance, Procurement & Institutions",
+    "text": "Congressional Lobbying Disclosures API"
+   },
+   "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html": {
+    "first_seen": "2026-12-04",
+    "section": "Financial Markets & Returns",
+    "text": "Kenneth French Data Library"
+   },
+   "https://mymarketnews.ams.usda.gov/viewReport/3324": {
+    "first_seen": "2026-12-04",
+    "section": "Prices & Inflation",
+    "text": "USDA Advertised Grocery Prices"
+   },
+   "https://ocw.mit.edu/search/?d=Economics&s=department_course_numbers.sort_coursenum": {
+    "first_seen": "2026-12-04",
+    "section": "Learning & Methods",
+    "text": "MIT OpenCourseWare Economics"
+   },
+   "https://portwatch.imf.org/pages/data-and-methodology": {
+    "first_seen": "2026-12-04",
+    "section": "Trade & Shipping Rates",
+    "text": "IMF PortWatch"
+   },
+   "https://reboot-hub.com/pages/reboot-hub-data": {
+    "first_seen": "2026-12-04",
+    "section": "Behavioral & Company Proxies",
+    "text": "Reboot Hub Listed Drone Prices"
+   },
+   "https://site.manheim.com/en/services/consulting/used-vehicle-value-index.html": {
+    "first_seen": "2026-12-04",
+    "section": "Prices & Inflation",
+    "text": "Manheim Used Vehicle Value Index"
+   },
+   "https://squareup.com/us/en/the-bottom-line/tools/square-payroll-index": {
+    "first_seen": "2026-12-04",
+    "section": "Labor & Hiring",
+    "text": "Square Payroll Index"
+   },
+   "https://thepergolakit.com/pergola-price-index": {
+    "first_seen": "2026-12-04",
+    "section": "Prices & Inflation",
+    "text": "Pergola Price Index"
+   },
+   "https://truflation.com/marketplace/us-inflation-rate": {
+    "first_seen": "2026-12-04",
+    "section": "Prices & Inflation",
+    "text": "Truflation US Aggregate Inflation"
+   },
+   "https://www.aar.org/data-center": {
+    "first_seen": "2026-12-04",
+    "section": "Goods Flow & Logistics",
+    "text": "AAR Rail Traffic Data Center"
+   },
+   "https://www.aeaweb.org/articles?id=10.1257/aeri.20210422": {
+    "first_seen": "2026-12-04",
+    "section": "Remote Sensing & Alternative Data",
+    "text": "Using Satellite Imagery to Understand and Promote Sustainable Development"
+   },
+   "https://www.aeaweb.org/articles?id=10.1257/jep.31.2.87": {
+    "first_seen": "2026-12-04",
+    "section": "Machine Learning and Economic Simulation",
+    "text": "Machine Learning: An Applied Econometric Approach"
+   },
+   "https://www.apartmentlist.com/research/national-rent-data": {
+    "first_seen": "2026-12-04",
+    "section": "Housing & Shelter",
+    "text": "Apartment List National Rent Data"
+   },
+   "https://www.atlantafed.org/research-and-data/data/gdpnow": {
+    "first_seen": "2026-12-04",
+    "section": "Composite Trackers",
+    "text": "Atlanta Fed GDPNow"
+   },
+   "https://www.balticexchange.com/en/data-services/market-information0/indices.html": {
+    "first_seen": "2026-12-04",
+    "section": "Trade & Shipping Rates",
+    "text": "Baltic Exchange Indices"
+   },
+   "https://www.bea.gov/data/economic-accounts/regional": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "BEA Regional Economic Accounts"
+   },
+   "https://www.bea.gov/data/special-topics/household-production": {
+    "first_seen": "2026-12-04",
+    "section": "Unpaid Work & Civic Life",
+    "text": "BEA Household Production"
+   },
+   "https://www.bls.gov/cew/downloadable-data-files.htm": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "QCEW Data Files"
+   },
+   "https://www.bls.gov/developers": {
+    "first_seen": "2026-12-04",
+    "section": "Portals",
+    "text": "BLS Public Data API"
+   },
+   "https://www.bls.gov/jlt/jlt_statedata.htm": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "BLS State JOLTS"
+   },
+   "https://www.bls.gov/lau": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "BLS Local Area Unemployment Statistics"
+   },
+   "https://www.bls.gov/sae": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "BLS State and Area Employment"
+   },
+   "https://www.cassinfo.com/freight-audit-payment/cass-transportation-indexes/cass-freight-index": {
+    "first_seen": "2026-12-04",
+    "section": "Goods Flow & Logistics",
+    "text": "Cass Freight Index"
+   },
+   "https://www.census.gov/construction/bps/statemonthly.html": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "Building Permits by State"
+   },
+   "https://www.census.gov/construction/chars/index.html": {
+    "first_seen": "2026-12-04",
+    "section": "Housing & Shelter",
+    "text": "Census Characteristics of New Housing"
+   },
+   "https://www.census.gov/data/datasets/2023/demo/cps/cps-volunteer.html": {
+    "first_seen": "2026-12-04",
+    "section": "Unpaid Work & Civic Life",
+    "text": "Census Volunteering and Civic Life Supplement"
+   },
+   "https://www.census.gov/data/developers/data-sets/economic-indicators.html": {
+    "first_seen": "2026-12-04",
+    "section": "Portals",
+    "text": "Census Economic Indicators API"
+   },
+   "https://www.census.gov/data/developers/data-sets/qwi.html": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "Census Quarterly Workforce Indicators"
+   },
+   "https://www.census.gov/econ/bfs/data.html": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "Census Business Formation Statistics"
+   },
+   "https://www.census.gov/econ/qfr/historic.html": {
+    "first_seen": "2026-12-04",
+    "section": "Corporate Financials & Financial Accounts",
+    "text": "Census Quarterly Financial Report"
+   },
+   "https://www.census.gov/programs-surveys/acs/data/data-via-api.html": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "American Community Survey API"
+   },
+   "https://www.census.gov/programs-surveys/bds/data.API.html": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "Census Business Dynamics Statistics"
+   },
+   "https://www.census.gov/programs-surveys/cbp/data/datasets.html": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "Census County Business Patterns"
+   },
+   "https://www.census.gov/programs-surveys/sipp/data/datasets.html": {
+    "first_seen": "2026-12-04",
+    "section": "Household Financial Health",
+    "text": "Census Survey of Income and Program Participation"
+   },
+   "https://www.chicagofed.org/research/data/nfci/current-data": {
+    "first_seen": "2026-12-04",
+    "section": "Composite Trackers",
+    "text": "Chicago Fed National Financial Conditions Index"
+   },
+   "https://www.cmegroup.com/markets/metals/base/copper.html": {
+    "first_seen": "2026-12-04",
+    "section": "Prices & Inflation",
+    "text": "Copper Futures"
+   },
+   "https://www.conference-board.org/topics/help-wanted-online": {
+    "first_seen": "2026-12-04",
+    "section": "Labor & Hiring",
+    "text": "Conference Board-Lightcast Help Wanted OnLine"
+   },
+   "https://www.dallasfed.org/research/wei": {
+    "first_seen": "2026-12-04",
+    "section": "Composite Trackers",
+    "text": "Dallas Fed Weekly Economic Index"
+   },
+   "https://www.dat.com/trendlines": {
+    "first_seen": "2026-12-04",
+    "section": "Goods Flow & Logistics",
+    "text": "DAT Trendlines"
+   },
+   "https://www.economist.com/interactive/big-mac-index": {
+    "first_seen": "2026-12-04",
+    "section": "Prices & Inflation",
+    "text": "Big Mac Index"
+   },
+   "https://www.edx.org/learn/economics": {
+    "first_seen": "2026-12-04",
+    "section": "Learning & Methods",
+    "text": "edX Economics"
+   },
+   "https://www.eia.gov/analysis/requests/residential/utility": {
+    "first_seen": "2026-12-04",
+    "section": "Household Financial Health",
+    "text": "EIA Utility Disconnections"
+   },
+   "https://www.eia.gov/electricity/gridmonitor": {
+    "first_seen": "2026-12-04",
+    "section": "Composite Trackers",
+    "text": "EIA Hourly Electric Grid Monitor"
+   },
+   "https://www.eia.gov/electricity/sales_revenue_price": {
+    "first_seen": "2026-12-04",
+    "section": "Prices & Inflation",
+    "text": "EIA Electricity Prices and Bills"
+   },
+   "https://www.eia.gov/opendata/documentation.php": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "EIA API v2"
+   },
+   "https://www.ers.usda.gov/data-products/food-price-outlook": {
+    "first_seen": "2026-12-04",
+    "section": "Prices & Inflation",
+    "text": "USDA ERS Food Price Outlook"
+   },
+   "https://www.ezcorp.com/investor-relations": {
+    "first_seen": "2026-12-04",
+    "section": "Behavioral & Company Proxies",
+    "text": "EZCORP Investor Relations"
+   },
+   "https://www.fdic.gov/bank-data-guide/data-downloads": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "FDIC Data Downloads"
+   },
+   "https://www.fec.gov/data/browse-data/?tab=bulk-data": {
+    "first_seen": "2026-12-04",
+    "section": "Public Finance, Procurement & Institutions",
+    "text": "FEC Campaign Finance Bulk Data"
+   },
+   "https://www.federalreserve.gov/consumerscommunities/shed_data.htm": {
+    "first_seen": "2026-12-04",
+    "section": "Household Financial Health",
+    "text": "Federal Reserve SHED Data"
+   },
+   "https://www.federalreserve.gov/econres/scfindex.htm": {
+    "first_seen": "2026-12-04",
+    "section": "Household Financial Health",
+    "text": "Federal Reserve Survey of Consumer Finances"
+   },
+   "https://www.federalreserve.gov/releases/z1": {
+    "first_seen": "2026-12-04",
+    "section": "Corporate Financials & Financial Accounts",
+    "text": "Federal Reserve Financial Accounts Z.1"
+   },
+   "https://www.fema.gov/about/openfema/disaster-declarations-summaries": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "OpenFEMA Disaster Declarations"
+   },
+   "https://www.fhfa.gov/house-price-index?tab=HPI+Datasets": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "FHFA House Price Index Datasets"
+   },
+   "https://www.fibrebox.org/data-and-research": {
+    "first_seen": "2026-12-04",
+    "section": "Goods Flow & Logistics",
+    "text": "Fibre Box Association Data and Research"
+   },
+   "https://www.financialresearch.gov/short-term-funding-monitor/api": {
+    "first_seen": "2026-12-04",
+    "section": "Financial Markets & Returns",
+    "text": "OFR Short-Term Funding Monitor API"
+   },
+   "https://www.freightos.com/enterprise/terminal/freightos-baltic-index-global-container-pricing-index": {
+    "first_seen": "2026-12-04",
+    "section": "Trade & Shipping Rates",
+    "text": "Freightos Baltic Index"
+   },
+   "https://www.harperpetersen.com/container": {
+    "first_seen": "2026-12-04",
+    "section": "Trade & Shipping Rates",
+    "text": "Harpex"
+   },
+   "https://www.iata.org/en/publications/economics": {
+    "first_seen": "2026-12-04",
+    "section": "Trade & Shipping Rates",
+    "text": "IATA Economics"
+   },
+   "https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-statistics-zip-code-data-soi": {
+    "first_seen": "2026-12-04",
+    "section": "Household Financial Health",
+    "text": "IRS ZIP-Code Income Data"
+   },
+   "https://www.irs.gov/statistics/soi-tax-stats-migration-data": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "IRS Migration Data"
+   },
+   "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports": {
+    "first_seen": "2026-12-04",
+    "section": "Composite Trackers",
+    "text": "ISM PMI Reports"
+   },
+   "https://www.khanacademy.org/economics-finance-domain": {
+    "first_seen": "2026-12-04",
+    "section": "Learning & Methods",
+    "text": "Khan Academy Economics"
+   },
+   "https://www.nass.usda.gov/Quick_Stats": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "USDA NASS Quick Stats"
+   },
+   "https://www.ncdc.noaa.gov/cdo-web/webservices/v2": {
+    "first_seen": "2026-12-04",
+    "section": "Regional Economic Modeling Data",
+    "text": "NOAA Climate Data Online API"
+   },
+   "https://www.newyorkfed.org/markets/reference-rates": {
+    "first_seen": "2026-12-04",
+    "section": "Financial Markets & Returns",
+    "text": "New York Fed Reference Rates"
+   },
+   "https://www.newyorkfed.org/microeconomics/databank": {
+    "first_seen": "2026-12-04",
+    "section": "Household Financial Health",
+    "text": "New York Fed Consumer Data Bank"
+   },
+   "https://www.newyorkfed.org/research/capital_markets/ycfaq": {
+    "first_seen": "2026-12-04",
+    "section": "Market-Implied Macro",
+    "text": "New York Fed Yield Curve Model FAQ"
+   },
+   "https://www.open-contracting.org/resources/red-flags-in-public-procurement-a-guide-to-using-data-to-detect-and-mitigate-risks": {
+    "first_seen": "2026-12-04",
+    "section": "Learning & Methods",
+    "text": "Open Contracting Procurement Red Flags"
+   },
+   "https://www.opentable.com/c/state-of-industry": {
+    "first_seen": "2026-12-04",
+    "section": "Consumer Spending & Mobility",
+    "text": "OpenTable State of the Industry"
+   },
+   "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/ads": {
+    "first_seen": "2026-12-04",
+    "section": "Composite Trackers",
+    "text": "Philadelphia Fed ADS Index"
+   },
+   "https://www.pmi.spglobal.com/Public/Release/PressReleases": {
+    "first_seen": "2026-12-04",
+    "section": "Composite Trackers",
+    "text": "S&P Global US PMI Releases"
+   },
+   "https://www.portoflosangeles.org/business/statistics/container-statistics": {
+    "first_seen": "2026-12-04",
+    "section": "Goods Flow & Logistics",
+    "text": "Port of Los Angeles Container Statistics"
+   },
+   "https://www.sciencedirect.com/science/article/abs/pii/S2214804319304884": {
+    "first_seen": "2026-12-04",
+    "section": "Behavioral & Company Proxies",
+    "text": "Lipstick Effect Research"
+   },
+   "https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets": {
+    "first_seen": "2026-12-04",
+    "section": "Corporate Financials & Financial Accounts",
+    "text": "SEC Financial Statement Data Sets"
+   },
+   "https://www.sec.gov/data-research/sec-markets-data/form-n-port-data-sets": {
+    "first_seen": "2026-12-04",
+    "section": "Financial Markets & Returns",
+    "text": "SEC Form N-PORT Data Sets"
+   },
+   "https://www.tsa.gov/travel/passenger-volumes": {
+    "first_seen": "2026-12-04",
+    "section": "Consumer Spending & Mobility",
+    "text": "TSA Checkpoint Travel Numbers"
+   },
+   "https://www.worldbank.org/en/publication/worldwide-governance-indicators": {
+    "first_seen": "2026-12-04",
+    "section": "Public Finance, Procurement & Institutions",
+    "text": "Worldwide Governance Indicators"
+   },
+   "https://www.youtube.com/@Asianometry": {
+    "first_seen": "2026-12-04",
+    "section": "Technology and adjacent evidence review",
+    "text": "Asianometry"
+   },
+   "https://www.youtube.com/@AswathDamodaranonValuation": {
+    "first_seen": "2026-12-04",
+    "section": "Finance and economics",
+    "text": "Aswath Damodaran on Valuation"
+   },
+   "https://www.youtube.com/@BenFelixCSI": {
+    "first_seen": "2026-12-04",
+    "section": "Finance and economics",
+    "text": "Ben Felix"
+   },
+   "https://www.youtube.com/@MarginalRevolutionUniversity": {
+    "first_seen": "2026-12-04",
+    "section": "Finance and economics",
+    "text": "Marginal Revolution University"
+   },
+   "https://www.youtube.com/@MoneyMacro": {
+    "first_seen": "2026-12-04",
+    "section": "Finance and economics",
+    "text": "Money & Macro"
+   },
+   "https://www.youtube.com/@Pensioncraft": {
+    "first_seen": "2026-12-04",
+    "section": "Finance and economics",
+    "text": "PensionCraft"
+   },
+   "https://www.youtube.com/@SabineHossenfelder": {
+    "first_seen": "2026-12-04",
+    "section": "Technology and adjacent evidence review",
+    "text": "Sabine Hossenfelder"
+   },
+   "https://www.youtube.com/@ThePlainBagel": {
+    "first_seen": "2026-12-04",
+    "section": "Finance and economics",
+    "text": "The Plain Bagel"
+   },
+   "https://www.youtube.com/channel/UCASM0cgfkJxQ1ICmRilfHLw": {
+    "first_seen": "2026-12-04",
+    "section": "Finance and economics",
+    "text": "Patrick Boyle On Finance"
+   },
+   "https://www.zillow.com/research/data": {
+    "first_seen": "2026-12-04",
+    "section": "Housing & Shelter",
+    "text": "Zillow Data"
+   }
+  },
+  "pushed_at": "2026-12-03",
+  "stars": 5,
+  "url": "https://github.com/JovaniPink/awesome-economic-data"
+ },
+ "ajtgjmdjp/awesome-japan-finance-data": {
+  "baseline_date": "2026-12-04",
+  "description": "A curated list of open data sources, APIs, Python libraries, and MCP tools for Japanese financial and economic data",
+  "links": {
+   "https://asia.nikkei.com/rss": {
+    "first_seen": "2026-12-04",
+    "section": "Free RSS Feeds (Verified Working)",
+    "text": "**Nikkei Asia** · `` · English · Asian business (inc. Japan)"
+   },
+   "https://assets.wor.jp/rss/rdf/reuters/business.rdf": {
+    "first_seen": "2026-12-04",
+    "section": "Free RSS Feeds (Verified Working)",
+    "text": "**Reuters Japan - Business** · `` · Japanese · Financial/market journalism"
+   },
+   "https://awesome.re": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Japan Finance Data",
+    "text": ""
+   },
+   "https://creativecommons.org/publicdomain/zero/1.0": {
+    "first_seen": "2026-12-04",
+    "section": "License",
+    "text": ""
+   },
+   "https://disclosure.edinet-fsa.go.jp": {
+    "first_seen": "2026-12-04",
+    "section": "EDINET (Electronic Disclosure for Investors' NETwork)",
+    "text": "**URL**"
+   },
+   "https://disclosure.edinet-fsa.go.jp/api/v2": {
+    "first_seen": "2026-12-04",
+    "section": "EDINET (Electronic Disclosure for Investors' NETwork)",
+    "text": "**API Reference:**"
+   },
+   "https://edinetdb.com": {
+    "first_seen": "2026-12-04",
+    "section": "EDINET DB",
+    "text": "edinetdb.com"
+   },
+   "https://edinetdb.jp": {
+    "first_seen": "2026-12-04",
+    "section": "EDINET DB",
+    "text": "edinetdb.jp"
+   },
+   "https://edinetdb.jp/developers/docs/mcp-guide": {
+    "first_seen": "2026-12-04",
+    "section": "EDINET DB",
+    "text": "MCP Guide"
+   },
+   "https://edinetdb.jp/docs/api": {
+    "first_seen": "2026-12-04",
+    "section": "EDINET DB",
+    "text": "**API Reference:**"
+   },
+   "https://finance.yahoo.co.jp": {
+    "first_seen": "2026-12-04",
+    "section": "Yahoo Finance (via yfinance)",
+    "text": "**URL**"
+   },
+   "https://fxmacrodata.com/api-data-docs": {
+    "first_seen": "2026-12-04",
+    "section": "FXMacroData",
+    "text": "**URL**"
+   },
+   "https://github.com/BuffettCode/buffett-code-mcp-server": {
+    "first_seen": "2026-12-04",
+    "section": "BuffettCode",
+    "text": "buffett-code-mcp-server"
+   },
+   "https://github.com/BuffettCode/edinet_xbrl": {
+    "first_seen": "2026-12-04",
+    "section": "EDINET (Electronic Disclosure for Investors' NETwork)",
+    "text": "edinet_xbrl"
+   },
+   "https://github.com/DesSecurities/TimelyDisclosure": {
+    "first_seen": "2026-12-04",
+    "section": "TDNET (Timely Disclosure Network)",
+    "text": "TimelyDisclosure"
+   },
+   "https://github.com/J-Quants/JPXTokyoStockExchangePrediction": {
+    "first_seen": "2026-12-04",
+    "section": "Benchmarks & Datasets",
+    "text": "JPXTokyoStockExchangePrediction"
+   },
+   "https://github.com/J-Quants/jquants-api-client-python": {
+    "first_seen": "2026-12-04",
+    "section": "J-Quants API (JPX Official)",
+    "text": "jquants-api-client"
+   },
+   "https://github.com/SakanaAI/EDINET-Bench": {
+    "first_seen": "2026-12-04",
+    "section": "Benchmarks & Datasets",
+    "text": "EDINET-Bench"
+   },
+   "https://github.com/SakanaAI/edinet2dataset": {
+    "first_seen": "2026-12-04",
+    "section": "EDINET (Electronic Disclosure for Investors' NETwork)",
+    "text": "edinet2dataset"
+   },
+   "https://github.com/ajtgjmdjp/edinet-mcp": {
+    "first_seen": "2026-12-04",
+    "section": "EDINET (Electronic Disclosure for Investors' NETwork)",
+    "text": "edinet-mcp"
+   },
+   "https://github.com/ajtgjmdjp/estat-mcp": {
+    "first_seen": "2026-12-04",
+    "section": "e-Stat (政府統計の総合窓口)",
+    "text": "estat-mcp"
+   },
+   "https://github.com/ajtgjmdjp/jfinqa": {
+    "first_seen": "2026-12-04",
+    "section": "Benchmarks & Datasets",
+    "text": "jfinqa"
+   },
+   "https://github.com/ajtgjmdjp/stockprice-mcp": {
+    "first_seen": "2026-12-04",
+    "section": "MCP Tools",
+    "text": "stockprice-mcp"
+   },
+   "https://github.com/ajtgjmdjp/tdnet-disclosure-mcp": {
+    "first_seen": "2026-12-04",
+    "section": "MCP Tools",
+    "text": "tdnet-disclosure-mcp"
+   },
+   "https://github.com/ajtgjmdjp/xbrl-facts": {
+    "first_seen": "2026-12-04",
+    "section": "EDINET (Electronic Disclosure for Investors' NETwork)",
+    "text": "xbrl-facts"
+   },
+   "https://github.com/edinetdb/dexter-jp": {
+    "first_seen": "2026-12-04",
+    "section": "AI Agents",
+    "text": "dexter-jp"
+   },
+   "https://github.com/matthelmer/edinet-tools": {
+    "first_seen": "2026-12-04",
+    "section": "EDINET (Electronic Disclosure for Investors' NETwork)",
+    "text": "edinet-tools"
+   },
+   "https://github.com/punkpeye/awesome-mcp-servers": {
+    "first_seen": "2026-12-04",
+    "section": "Related Awesome Lists",
+    "text": "awesome-mcp-servers"
+   },
+   "https://github.com/ranaroussi/yfinance": {
+    "first_seen": "2026-12-04",
+    "section": "Yahoo Finance (via yfinance)",
+    "text": "yfinance"
+   },
+   "https://github.com/stefanangrick/BOJ": {
+    "first_seen": "2026-12-04",
+    "section": "Bank of Japan (BOJ) Statistical Data",
+    "text": "BOJ"
+   },
+   "https://github.com/taishi-i/awesome-japanese-nlp-resources": {
+    "first_seen": "2026-12-04",
+    "section": "Related Awesome Lists",
+    "text": "awesome-japanese-nlp-resources"
+   },
+   "https://github.com/wilsonfreitas/awesome-quant": {
+    "first_seen": "2026-12-04",
+    "section": "Related Awesome Lists",
+    "text": "awesome-quant"
+   },
+   "https://huggingface.co/datasets/ajtgjmdjp/jfinqa": {
+    "first_seen": "2026-12-04",
+    "section": "Benchmarks & Datasets",
+    "text": ""
+   },
+   "https://jpx-jquants.com": {
+    "first_seen": "2026-12-04",
+    "section": "J-Quants API (JPX Official)",
+    "text": "**URL**"
+   },
+   "https://jpx-jquants.com/termsofservice": {
+    "first_seen": "2026-12-04",
+    "section": "J-Quants API (JPX Official)",
+    "text": "利用規約"
+   },
+   "https://kabuken.intellics.ai": {
+    "first_seen": "2026-12-04",
+    "section": "MCP Tools",
+    "text": "Kabuken"
+   },
+   "https://modelcontextprotocol.io": {
+    "first_seen": "2026-12-04",
+    "section": "MCP Tools",
+    "text": "MCP (Model Context Protocol)"
+   },
+   "https://news.yahoo.co.jp/rss/topics/business.xml": {
+    "first_seen": "2026-12-04",
+    "section": "Free RSS Feeds (Verified Working)",
+    "text": "**Yahoo! News Japan - Business** · `` · Japanese · Business/economy headlines"
+   },
+   "https://pypi.org/project/edinet-mcp": {
+    "first_seen": "2026-12-04",
+    "section": "EDINET (Electronic Disclosure for Investors' NETwork)",
+    "text": ""
+   },
+   "https://pypi.org/project/estat-mcp": {
+    "first_seen": "2026-12-04",
+    "section": "e-Stat (政府統計の総合窓口)",
+    "text": ""
+   },
+   "https://pypi.org/project/jfinqa": {
+    "first_seen": "2026-12-04",
+    "section": "Benchmarks & Datasets",
+    "text": ""
+   },
+   "https://pypi.org/project/jquants-api-client": {
+    "first_seen": "2026-12-04",
+    "section": "J-Quants API (JPX Official)",
+    "text": ""
+   },
+   "https://pypi.org/project/jquants-derivatives": {
+    "first_seen": "2026-12-04",
+    "section": "J-Quants API (JPX Official)",
+    "text": "jquants-derivatives"
+   },
+   "https://stooq.com": {
+    "first_seen": "2026-12-04",
+    "section": "Stooq",
+    "text": "**URL**"
+   },
+   "https://toyokeizai.net/list/feed/rss": {
+    "first_seen": "2026-12-04",
+    "section": "Free RSS Feeds (Verified Working)",
+    "text": "**Toyokeizai Online** · `` · Japanese · Business analysis, corporate news"
+   },
+   "https://www.buffett-code.com": {
+    "first_seen": "2026-12-04",
+    "section": "BuffettCode",
+    "text": "**URL**"
+   },
+   "https://www.digital.go.jp/en/resources/open_data/public_data_license_v1.0": {
+    "first_seen": "2026-12-04",
+    "section": "EDINET (Electronic Disclosure for Investors' NETwork)",
+    "text": "PDL1.0"
+   },
+   "https://www.e-stat.go.jp": {
+    "first_seen": "2026-12-04",
+    "section": "e-Stat (政府統計の総合窓口)",
+    "text": "**URL**"
+   },
+   "https://www.e-stat.go.jp/api": {
+    "first_seen": "2026-12-04",
+    "section": "e-Stat (政府統計の総合窓口)",
+    "text": "**Auth** · API key (free registration at )"
+   },
+   "https://www.e-stat.go.jp/api/api-info": {
+    "first_seen": "2026-12-04",
+    "section": "e-Stat (政府統計の総合窓口)",
+    "text": "**API Reference:**"
+   },
+   "https://www.fsa.go.jp": {
+    "first_seen": "2026-12-04",
+    "section": "FSA (Financial Services Agency)",
+    "text": "**URL**"
+   },
+   "https://www.fsa.go.jp/en/rss.html": {
+    "first_seen": "2026-12-04",
+    "section": "FSA (Financial Services Agency)",
+    "text": "**RSS Feed:**"
+   },
+   "https://www.release.tdnet.info/inbs/I_main_00.html": {
+    "first_seen": "2026-12-04",
+    "section": "TDNET (Timely Disclosure Network)",
+    "text": "**URL**"
+   },
+   "https://www.stat-search.boj.or.jp": {
+    "first_seen": "2026-12-04",
+    "section": "Bank of Japan (BOJ) Statistical Data",
+    "text": "**URL**"
+   },
+   "https://www.stat-search.boj.or.jp/info/dload_en.html": {
+    "first_seen": "2026-12-04",
+    "section": "Bank of Japan (BOJ) Statistical Data",
+    "text": "**Data Catalog:**"
+   },
+   "https://www3.nhk.or.jp/rss/news/cat5.xml": {
+    "first_seen": "2026-12-04",
+    "section": "Free RSS Feeds (Verified Working)",
+    "text": "**NHK - Economy** · `` · Japanese · CPI, BOJ, trade data coverage"
+   }
+  },
+  "pushed_at": "2026-11-29",
+  "stars": 23,
+  "url": "https://github.com/ajtgjmdjp/awesome-japan-finance-data"
+ },
  "antontarasenko/awesome-economics": {
   "baseline_date": "2026-12-04",
   "description": "A curated collection of links for economists",
@@ -192,6 +1140,11 @@
     "first_seen": "2026-12-04",
     "section": "Software",
     "text": "Software for Researchers: New Data and Applications"
+   },
+   "https://creativecommons.org/publicdomain/zero/1.0": {
+    "first_seen": "2026-12-04",
+    "section": "License",
+    "text": ""
    },
    "https://cse.google.com/cse/publicurl?cx=002720237717066476899:e55ib8o11ka": {
     "first_seen": "2026-12-04",
@@ -508,13 +1461,981 @@
   "stars": 1790,
   "url": "https://github.com/antontarasenko/awesome-economics"
  },
+ "awelist/awesome-economics": {
+  "baseline_date": "2026-12-04",
+  "description": "A curated list of datasets, tools, models, institutions, and learning resources for economics.",
+  "links": {
+   "http://creativecommons.org/licenses/by-sa/4.0": {
+    "first_seen": "2026-12-04",
+    "section": "License",
+    "text": ""
+   },
+   "https://buymeacoffee.com/brandonhimpfen": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Economics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)",
+    "text": ""
+   },
+   "https://cran.r-project.org/web/views/Econometrics.html": {
+    "first_seen": "2026-12-04",
+    "section": "Econometrics & Modeling",
+    "text": "R econometrics packages"
+   },
+   "https://data.oecd.org": {
+    "first_seen": "2026-12-04",
+    "section": "Macroeconomics",
+    "text": "OECD Data"
+   },
+   "https://data.un.org": {
+    "first_seen": "2026-12-04",
+    "section": "Economic Data Sources",
+    "text": "UN Data"
+   },
+   "https://data.worldbank.org": {
+    "first_seen": "2026-12-04",
+    "section": "Macroeconomics",
+    "text": "World Bank Data"
+   },
+   "https://doi.org/10.5281/zenodo.19673332": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Economics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)",
+    "text": ""
+   },
+   "https://ec.europa.eu/eurostat": {
+    "first_seen": "2026-12-04",
+    "section": "Economic Data Sources",
+    "text": "Eurostat"
+   },
+   "https://economics.stackexchange.com": {
+    "first_seen": "2026-12-04",
+    "section": "Foundations & References",
+    "text": "Economics Stack Exchange"
+   },
+   "https://eulerpool.com/developers": {
+    "first_seen": "2026-12-04",
+    "section": "Economic Data Sources",
+    "text": "Eulerpool"
+   },
+   "https://exptdata.org": {
+    "first_seen": "2026-12-04",
+    "section": "Microeconomics",
+    "text": "Experimental Economics Database"
+   },
+   "https://fred.stlouisfed.org": {
+    "first_seen": "2026-12-04",
+    "section": "Macroeconomics",
+    "text": "FRED"
+   },
+   "https://ggplot2.tidyverse.org": {
+    "first_seen": "2026-12-04",
+    "section": "Visualization & Analysis Tools",
+    "text": "ggplot2"
+   },
+   "https://github.com/JuliaEconomics": {
+    "first_seen": "2026-12-04",
+    "section": "Computational Economics",
+    "text": "JuliaEconomics"
+   },
+   "https://github.com/brandonhimpfen/awesome-data-analytics": {
+    "first_seen": "2026-12-04",
+    "section": "Related Awesome Lists",
+    "text": "Awesome Data Analytics"
+   },
+   "https://github.com/brandonhimpfen/awesome-data-science": {
+    "first_seen": "2026-12-04",
+    "section": "Related Awesome Lists",
+    "text": "Awesome Data Science"
+   },
+   "https://github.com/brandonhimpfen/awesome-public-policy": {
+    "first_seen": "2026-12-04",
+    "section": "Related Awesome Lists",
+    "text": "Awesome Public Policy"
+   },
+   "https://github.com/brandonhimpfen/awesome-statistics": {
+    "first_seen": "2026-12-04",
+    "section": "Related Awesome Lists",
+    "text": "Awesome Statistics"
+   },
+   "https://github.com/brandonhimpfen/support": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Economics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)",
+    "text": ""
+   },
+   "https://github.com/jessegrabowski/py-econ": {
+    "first_seen": "2026-12-04",
+    "section": "Computational Economics",
+    "text": "PyEcon"
+   },
+   "https://github.com/sponsors/brandonhimpfen": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Economics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)",
+    "text": ""
+   },
+   "https://gretl.sourceforge.net": {
+    "first_seen": "2026-12-04",
+    "section": "Econometrics & Modeling",
+    "text": "Gretl"
+   },
+   "https://ipums.org": {
+    "first_seen": "2026-12-04",
+    "section": "Economic Data Sources",
+    "text": "IPUMS"
+   },
+   "https://ko-fi.com/brandonhimpfen": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Economics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)",
+    "text": ""
+   },
+   "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html": {
+    "first_seen": "2026-12-04",
+    "section": "Financial & Monetary Economics",
+    "text": "Fama-French Data Library"
+   },
+   "https://mru.org": {
+    "first_seen": "2026-12-04",
+    "section": "Learning Resources",
+    "text": "Marginal Revolution University"
+   },
+   "https://ocw.mit.edu/courses/economics": {
+    "first_seen": "2026-12-04",
+    "section": "Learning Resources",
+    "text": "MIT OpenCourseWare – Economics"
+   },
+   "https://ourworldindata.org": {
+    "first_seen": "2026-12-04",
+    "section": "Policy & Development Economics",
+    "text": "Our World in Data"
+   },
+   "https://pandas.pydata.org": {
+    "first_seen": "2026-12-04",
+    "section": "Visualization & Analysis Tools",
+    "text": "pandas"
+   },
+   "https://people.stanford.edu/shapiro": {
+    "first_seen": "2026-12-04",
+    "section": "Microeconomics",
+    "text": "IO Economics Resources"
+   },
+   "https://plotly.com": {
+    "first_seen": "2026-12-04",
+    "section": "Visualization & Analysis Tools",
+    "text": "Plotly"
+   },
+   "https://quantecon.org": {
+    "first_seen": "2026-12-04",
+    "section": "Computational Economics",
+    "text": "QuantEcon"
+   },
+   "https://sites.google.com/site/econometricsacademy": {
+    "first_seen": "2026-12-04",
+    "section": "Learning Resources",
+    "text": "Econometrics Academy"
+   },
+   "https://wid.world": {
+    "first_seen": "2026-12-04",
+    "section": "Policy & Development Economics",
+    "text": "World Inequality Database"
+   },
+   "https://www.aeaweb.org/journals/jep": {
+    "first_seen": "2026-12-04",
+    "section": "Foundations & References",
+    "text": "Journal of Economic Perspectives"
+   },
+   "https://www.aiddata.org": {
+    "first_seen": "2026-12-04",
+    "section": "Policy & Development Economics",
+    "text": "AidData"
+   },
+   "https://www.bis.org/statistics": {
+    "first_seen": "2026-12-04",
+    "section": "Financial & Monetary Economics",
+    "text": "BIS Statistics"
+   },
+   "https://www.bls.gov": {
+    "first_seen": "2026-12-04",
+    "section": "Economic Data Sources",
+    "text": "Bureau of Labor Statistics"
+   },
+   "https://www.bls.gov/cex": {
+    "first_seen": "2026-12-04",
+    "section": "Microeconomics",
+    "text": "Consumer Expenditure Survey"
+   },
+   "https://www.core-econ.org": {
+    "first_seen": "2026-12-04",
+    "section": "Foundations & References",
+    "text": "CORE-Econ"
+   },
+   "https://www.crsp.org": {
+    "first_seen": "2026-12-04",
+    "section": "Financial & Monetary Economics",
+    "text": "CRSP"
+   },
+   "https://www.dynare.org": {
+    "first_seen": "2026-12-04",
+    "section": "Computational Economics",
+    "text": "Dynare"
+   },
+   "https://www.eviews.com": {
+    "first_seen": "2026-12-04",
+    "section": "Econometrics & Modeling",
+    "text": "EViews"
+   },
+   "https://www.facebook.com/awesomelists": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Economics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)",
+    "text": ""
+   },
+   "https://www.federalreserve.gov/econres.htm": {
+    "first_seen": "2026-12-04",
+    "section": "Financial & Monetary Economics",
+    "text": "Federal Reserve Publications"
+   },
+   "https://www.imf.org/en/Data": {
+    "first_seen": "2026-12-04",
+    "section": "Macroeconomics",
+    "text": "IMF Data"
+   },
+   "https://www.nber.org": {
+    "first_seen": "2026-12-04",
+    "section": "Foundations & References",
+    "text": "NBER"
+   },
+   "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Economics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)",
+    "text": ""
+   },
+   "https://www.povertyactionlab.org": {
+    "first_seen": "2026-12-04",
+    "section": "Policy & Development Economics",
+    "text": "J-PAL"
+   },
+   "https://www.quotelinks.com/api/credit-market-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economic Data Sources",
+    "text": "Quotelinks Credit Market Data"
+   },
+   "https://www.rug.nl/ggdc/productivity/pwt": {
+    "first_seen": "2026-12-04",
+    "section": "Macroeconomics",
+    "text": "Penn World Table"
+   },
+   "https://www.stata.com": {
+    "first_seen": "2026-12-04",
+    "section": "Econometrics & Modeling",
+    "text": "Stata"
+   },
+   "https://www.statsmodels.org": {
+    "first_seen": "2026-12-04",
+    "section": "Econometrics & Modeling",
+    "text": "Statsmodels"
+   },
+   "https://www.tableau.com": {
+    "first_seen": "2026-12-04",
+    "section": "Visualization & Analysis Tools",
+    "text": "Tableau"
+   },
+   "https://x.com/ListsAwesome": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Economics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)",
+    "text": ""
+   }
+  },
+  "pushed_at": "2026-11-29",
+  "stars": 19,
+  "url": "https://github.com/awelist/awesome-economics"
+ },
+ "awesomedata/awesome-public-datasets": {
+  "baseline_date": "2026-12-04",
+  "description": "A topic-centric list of HQ open datasets.",
+  "links": {
+   "http://atlas.cid.harvard.edu": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "The Atlas of Economic Complexity"
+   },
+   "http://atlas.media.mit.edu/en": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "The Observatory of Economic Complexity"
+   },
+   "http://econ.sciences-po.fr/thierry-mayer/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "SciencesPo World Trade Gravity Datasets"
+   },
+   "http://hdr.undp.org/en": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "UN Human Development Reports"
+   },
+   "http://longtermproductivity.com/download.html": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Long-Term Productivity Database - The Long-Term Productivity database was created as a [...]"
+   },
+   "http://www.asiaklems.net/data/archive.asp": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Asian KLEMS - Asia KLEMS is an Asian regional research consortium to promote building [...]"
+   },
+   "http://www.barrolee.com": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Barro-Lee Education Attainment - Barro-Lee Educational Attainment Data from 1950 to 2010. [...]"
+   },
+   "http://www.jedh.org": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Joint External Debt Data Hub"
+   },
+   "https://aicostbudget.com/en/datasets/ai-api-pricing": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "AICostBudget AI API Pricing Dataset - Prices for more than 120 LLM and AI API models from 13 [...]"
+   },
+   "https://api.nwc-advisory.com/docs": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Property Comps — Comparable Property Sales Across 11 Global Markets - Free API providing 44M+ [...]"
+   },
+   "https://baanscope.com/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Bangkok Off-Plan Housing Pipeline - Aggregate data on residential construction underway in [...]"
+   },
+   "https://backend.dehnbostele.workers.dev/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Open Jobs - 3.1 million open job postings from 65,000 company career sites, crawled nightly, [...]"
+   },
+   "https://besteor.co/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "BestEOR Global Employment and EOR Provider Dataset - Two CSV and JSON datasets for cross- [...]"
+   },
+   "https://bigdataexplained.com/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Cloud Data Warehouse Pricing - List prices for cloud data warehouse compute and storage [...]"
+   },
+   "https://chopstickcompass.com/prices/soup-dumplings": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Chinese Restaurant Dumpling Menu Prices, US (Chopstick Compass Dumpling Price Index) - [...]"
+   },
+   "https://cid.ucdavis.edu/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "The Center for International Data"
+   },
+   "https://comtradeplus.un.org": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "UN Commodity Trade Statistics - The United Nations Comtrade database aggregates detailed [...]"
+   },
+   "https://coworkingview.com/en/tools/price-index#price-index-downloads": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "CoworkingView European Coworking Price Index - Open dataset of flexible-office and coworking [...]"
+   },
+   "https://data.aseanstats.org": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "ASEAN Stats - The ASEANstatsDataPortal was first launched in June 2018. The Portal is [...]"
+   },
+   "https://data.bis.org": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "BIS Financial Database - The files contain the same data as in the BIS Statistics Explorer [...]"
+   },
+   "https://data.worldbank.org/topic/21": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "International Trade Statistics - The new link contains trade based on filtered search on the [...]"
+   },
+   "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/JH1JUA": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "US Tariff Announcement Database (USTAD)"
+   },
+   "https://dataverse.harvard.edu/dataverse/atlas": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Harvard Atlas of Economic Complexity - A database for people to explore global trade flows [...]"
+   },
+   "https://db.nomics.world": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "DBnomics – the world's economic database - Aggregates hundreds of millions of time series [...]"
+   },
+   "https://doi.org/10.5281/zenodo.22017250": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "SupPrice-Index - monthly price index for dietary supplements in German online retail - [...]"
+   },
+   "https://doi.org/10.5281/zenodo.22650198": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Say-on-Pay Vote Results, US Public Companies - Shareholder advisory votes on executive [...]"
+   },
+   "https://doi.org/10.5281/zenodo.22774984": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "The Factory Census (U.S. manufacturing facilities) - Quarterly count of U.S. manufacturing [...]"
+   },
+   "https://doi.org/10.5281/zenodo.24132080": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Cyprus Home Asking Prices by City, Type and Bedrooms (monthly) - Monthly asking prices of [...]"
+   },
+   "https://dubaidiligence.com/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Dubai Land Department Registered Property Prices - Registered residential sale prices and [...]"
+   },
+   "https://dupedex.com/research/fragrance-dupe-market-census-2026/#data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Fragrance Dupe Catalogue Census - Aggregate catalogue statistics for six fragrance clone [...]"
+   },
+   "https://efotw.org/economic-freedom/dataset?geozone=world&page=dataset&min-year=2&max-year=0&filter=0": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Economic Freedom of the World Data"
+   },
+   "https://euklems.eu/query": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "EUKLEMS - EU KLEMS is an industry level, growth and productivity research project. EU KLEMS [...]"
+   },
+   "https://euroflation.com/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "euroflation European inflation, interest rate and housing data - Tidy CSV files of official [...]"
+   },
+   "https://financeratecalc.com/data-catalog.html": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "FHA Mortgage Denial Data (US Federal Record) - Institution-level, metro-level, state-level [...]"
+   },
+   "https://franchisefactsreport.com/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "US Franchise FDD Disclosure Statistics - Per-brand headline facts from 450+ officially [...]"
+   },
+   "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "AI Tools Pricing and Free Tier Limits - Daily-exported dataset of 116 AI tools (as of [...]"
+   },
+   "https://github.com/APVentureEngine/warn-act-notices": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "US WARN Act Layoff Notices (normalized, daily-updated) - US WARN Act layoff notices from 24 [...]"
+   },
+   "https://github.com/AdamDudley/hddhunt-price-index": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "HDD Price Index - An open dataset tracking the cheapest new internal 3.5\" SATA hard-drive [...]"
+   },
+   "https://github.com/Alessandro114/world-company-database": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "World Company Database - 250M+ company records from 50+ countries with revenue, employees, [...]"
+   },
+   "https://github.com/AlonDrilich/tld-renewal-prices": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Domain Renewal Prices (First Year vs Renewal by TLD) - First-year registration and yearly [...]"
+   },
+   "https://github.com/ConorsCode/open-jobs-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Open Jobs Data - Open job postings collected daily from the public APIs of nine applicant [...]"
+   },
+   "https://github.com/Finbie-Side-Projects/tyllus-import-evidence-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Tyllus U.S. Import Evidence Change Radar - A maintained, source-linked collection of U.S. [...]"
+   },
+   "https://github.com/Genie-Artificiel/ai-video-price-history": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "AI Video, Avatar and Voice Tool Pricing History (2024-2026) - 128 dated observations of the [...]"
+   },
+   "https://github.com/Jott2121/ai-career-threat-index": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "AI Career Threat Index - An open dataset scoring 76 professions on AI displacement risk [...]"
+   },
+   "https://github.com/Kayvan-Zahiri/state-of-ats-2026": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "State of ATS 2026 — Verified Employer ATS Dataset - Which applicant tracking system (ATS) [...]"
+   },
+   "https://github.com/Muntasir-11/ai-tool-pricing-database": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "AI Tool Pricing Database - Published pricing for AI tools, one row per tool, plan, billing [...]"
+   },
+   "https://github.com/Pinlyx/turkey-business-digital-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Turkey Business Digital Presence - Website, phone, email and social media presence for [...]"
+   },
+   "https://github.com/Simpix/researched-prices": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "VPS and Proxy List Prices by Country - Public list prices for VPS/VDS hosting and paid [...]"
+   },
+   "https://github.com/Wangxian111/xaudaily-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "xaudaily Gold and Macro Market Readings - Daily readings for gold and macro markets with the [...]"
+   },
+   "https://github.com/bilaliftikhar2430-ux/equipment-financing-rate-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Equipment Financing Rate Data - Aggregate commercial equipment financing rate and estimated [...]"
+   },
+   "https://github.com/checkdutyrates/us-tariff-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "US Tariff Data (HTS, additional duties by country, EU import duties by origin) - Flat CSV and [...]"
+   },
+   "https://github.com/clouddress/recentprofit-official-savings-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "RecentProfit Official Brand Savings Data - A dated U.S. consumer-savings dataset covering 33 [...]"
+   },
+   "https://github.com/droopboop/upwork-jobs-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Upwork Jobs Data - Monthly aggregates of new job posts on the Upwork freelance marketplace. [...]"
+   },
+   "https://github.com/ies86/shortlist-price-index": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Shortlist Price Index - Monthly snapshots of entry-level list prices for software and [...]"
+   },
+   "https://github.com/jbbksam-ctrl/vpsticker-promo-radar": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "VPS Price Snapshot - Published monthly and annual prices for virtual private server (VPS) [...]"
+   },
+   "https://github.com/kesar/thailand-housing-prices": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Thailand Housing Prices - Thailand and Bangkok residential property price indexes as clean, [...]"
+   },
+   "https://github.com/leadgenro/caen-romania": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "CAEN Romania Rev.2 to Rev.3 Crosswalk - Romania's official economic activity classification [...]"
+   },
+   "https://github.com/lttxzmj/proofstack-dataset": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Indie Software Revenue & Pricing Disclosures - An open dataset of 45+ small/indie software [...]"
+   },
+   "https://github.com/marfa77/dubai-dld-monthly-stats": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Dubai Land Department Monthly Sales Statistics by Area - Monthly aggregates of registered [...]"
+   },
+   "https://github.com/metrocoloadvisory/metro-colo-data/tree/main": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Metro Colo Advisory Open Data (US Data Center Power, Cost and Copper Landline Retirement) - A [...]"
+   },
+   "https://github.com/mixseomin/us-coin-melt-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "US Coin Metal Content & Melt Values - Fine precious-metal and base-metal content of common US [...]"
+   },
+   "https://github.com/mustafa654/profitvana-fee-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Profitvana Global Fee Index - An open dataset of the published seller and payment fees of 31 [...]"
+   },
+   "https://github.com/nils44344/india-cost-index": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "India Cost Index 2026 - Middle-Class Milestones (PaisaTools) - What 40 milestones of a [...]"
+   },
+   "https://github.com/nsamman/curatorsearch-salary-archive": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Curatorial Pay Archive — advertised salaries in museum and curatorial job postings - Every [...]"
+   },
+   "https://github.com/onyx-digital-holdings/us-employer-cost-dataset": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "US Employer Cost Dataset 2026-2027 (Hiring Cost Atlas) - Every official input behind the cost [...]"
+   },
+   "https://github.com/promo2you-lab/official-offers-dataset": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Official Offers Dataset - Offers that consumer brands publish on their own websites, one row [...]"
+   },
+   "https://github.com/raspberry-tips/rpi-prices-lifecycle": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Raspberry Pi Official List Prices and Production Lifecycle (2012-2026) - Every official US [...]"
+   },
+   "https://github.com/rentlimit/us-fair-market-rents": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "US Fair Market Rents FY2027 by County (HUD, verified) - One CSV row per US county (3,268 rows [...]"
+   },
+   "https://github.com/ryzendigo/usefulhq-used-price-index": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "usefulHQ Used Price Index - A daily index of secondhand consumer prices in the United States, [...]"
+   },
+   "https://github.com/schoolofcities/tariffs": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Mapping Tariffs - The purpose of this project is to assess the potential effects and impacts [...]"
+   },
+   "https://github.com/shiftdylson1/marbella-price-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Marbella Price Data - Open datasets of consumer prices on the Marbella (Spain) beachfront, [...]"
+   },
+   "https://github.com/silentdirectivellc-hub/ebay-sold-comps": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "eBay Sold Comps - 570 completed (sold) eBay listings across 9 secondhand collectible [...]"
+   },
+   "https://github.com/sjdfi0wjvosdju9/job-salary-open-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Job Postings With Published Salary Ranges - A global, per-posting dataset: 8,000+ live job [...]"
+   },
+   "https://github.com/snipeworkapp-oss/upwork-market-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Upwork Market Index - Weekly Freelance Job Market Statistics - Weekly aggregate statistics of [...]"
+   },
+   "https://github.com/softdevfz/hermes-resale-index": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Hermès Resale Index (monthly open dataset) - Monthly CSV snapshots of pre-owned Hermès [...]"
+   },
+   "https://github.com/softdevfz/polymarket-kalshi-price-gaps": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Polymarket vs Kalshi price gaps (daily open dataset) - Daily CSV snapshots comparing all-in [...]"
+   },
+   "https://github.com/sujeito-operator/gumroad-market-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Gumroad Digital Product Demand - 8,311 products, 4,532 sellers, 316 with real unit sales - A [...]"
+   },
+   "https://github.com/thegoldbarometer/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "The Gold Barometer - A daily gold buying-conditions score (0 to 100) for the US market, built [...]"
+   },
+   "https://github.com/veinpsycoo/us-utility-connection-fees": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "US Utility Connection Fees - A compiled dataset of 1794 utility connection fee records across [...]"
+   },
+   "https://github.com/vidneat/regional-price-index-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Regional Price Index - Digital Subscription Prices by Country - Local list prices of digital [...]"
+   },
+   "https://github.com/yumaheymans/startupperks-open-dataset?utm_source=awesome_public_datasets&utm_medium=listing&utm_campaign=open-dataset": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "StartupPerks Startup Benefits Dataset - A catalog of 1,058 advertised startup benefit [...]"
+   },
+   "https://gpucloudcompare.com/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Cloud GPU Price Index - An open dataset tracking daily public list prices for cloud GPU [...]"
+   },
+   "https://h1b.report/open-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "US H-1B / LCA Open Data (Cleaned) - Cleaned aggregate tables derived from US Department of [...]"
+   },
+   "https://huggingface.co/datasets/fact-den/indeed-job-postings-2026": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Indeed Job Postings Sample Dataset (2026) - Structured Indeed job postings with parsed [...]"
+   },
+   "https://huggingface.co/datasets/iBlessi/ddr5-ram-price-observations-2026": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "DDR5 RAM Price Observations 2026 - Dated cost-per-gigabyte observations for 32GB (2x16GB) [...]"
+   },
+   "https://huggingface.co/datasets/iBlessi/hdd-price-index-8tb": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "HDD Price Index - Dated Cost per Terabyte for 8TB Drives (2026) - Dated cost-per-terabyte [...]"
+   },
+   "https://humanoidstore.co/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Humanoid Robots You Can Buy, Prices, Delivered Costs and Specs - One row per humanoid robot [...]"
+   },
+   "https://inforumecon.com": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "INFORUM - Interindustry Forecasting at the University of Maryland"
+   },
+   "https://jobshifu.com/research": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "JobShifu Job Posting Research - Aggregate statistics from a live crawl of more than one [...]"
+   },
+   "https://jobtether.com/research": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "India Live Job Postings 2026 - Aggregate tables from a snapshot of 29,815 live job postings [...]"
+   },
+   "https://landedspec.com/methodology/#research-assets": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "LandedSpec Construction-Import Decision Registers - Three open CSV registers for [...]"
+   },
+   "https://mostexpensivewatches.net/api": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Most Expensive Watches Auction Records - Documented luxury-watch auction results — 1,156 [...]"
+   },
+   "https://mycoffeeexplorer.com/reference/coffee-statistics-2026": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Specialty Coffee Bag Price Index (The Specialty Bag Index) - Public specialty coffee retail- [...]"
+   },
+   "https://ntaccounts.org/web/nta/show/Browse%20database#H-zfl0oo": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "National Transfer Accounts - The goal of the National Transfer Accounts (NTA) project is to [...]"
+   },
+   "https://opencorporates.com": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "OpenCorporates Database of Companies in the World"
+   },
+   "https://ourworldindata.org": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Our World in Data"
+   },
+   "https://packrift.github.io/packaging-optimization-benchmark-corpus": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Packrift Packaging Optimization Benchmark Corpus - Public packaging product benchmark corpus [...]"
+   },
+   "https://paycrunch.co/best-paying-states.html": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "PayCrunch Best-Paying States by Occupation - Annual wages for 824 detailed US occupations, [...]"
+   },
+   "https://projectcostestimator.com/api-docs": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Project Cost Estimator - Website Cost Data - An open dataset of real-world website and web- [...]"
+   },
+   "https://rawhoneyguide.com/price-data/honey-price-index.csv": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Honey Price Index (USDA-derived US honey prices) - Downloadable CSV of US honey prices [...]"
+   },
+   "https://realcryptosignals.com/research/enforcement-actions": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "US Enforcement Actions Against Crypto Trading-Signal Fraud - A structured, primary-source- [...]"
+   },
+   "https://reboot-hub.com/pages/reboot-hub-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "DJI Drone Specs and Pre-Owned Listed Price Index - A Q3 2026 baseline containing 43 aircraft [...]"
+   },
+   "https://restoreradar.com/restoration-market-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "RestoreRadar U.S. Emergency Restoration Provider Market Data (10-Metro Aggregates) - Metro- [...]"
+   },
+   "https://richardcieplechowicz.com/tampa-bay-data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Tampa Bay Housing Studies by ZCTA 2020-2024 - Three linked housing studies covering 132 Tampa [...]"
+   },
+   "https://scouly.com/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "SBA Loan Maturity Wall - An open dataset computing the maturity year of 66,307 SBA 7(a)/504 [...]"
+   },
+   "https://smoothquotes.com/price-index": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "SmoothQuotes Home Services Price Index - Mix-adjusted price index for U.S. home services [...]"
+   },
+   "https://statisticsoftheworld.com": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Statistics of the World, Global Economic Data for 217 Countries - 335 economic, demographic, [...]"
+   },
+   "https://statorigin.org": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "StatOrigin Industry Statistics - An open database of about 5,500 industry statistics across [...]"
+   },
+   "https://techrole.ru/open-data-daily": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "TechRole Index Russian IT Labor Market Dataset - An updated 180-day transformed dataset of [...]"
+   },
+   "https://thepergolakit.com/pergola-price-index": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Pergola Price Index - Quarterly index of US pergola kit list prices. Edition 1 (Q4 2026) [...]"
+   },
+   "https://vantovault.com/library/down-payment-assistance-duplex": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Van to Vault DPA Survey - Down Payment Assistance in 83 U.S. Metros - A hand-checked 2026 [...]"
+   },
+   "https://vantovault.com/library/foothold-score": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Van to Vault Foothold - Rent-vs-Own Screening Data for 83 U.S. Metros - The dataset behind [...]"
+   },
+   "https://voicedapp.co/datasets": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "US Wage Atlas - Pay Band Width and Price-Adjusted Pay by Occupation and Metro Area - Two [...]"
+   },
+   "https://wagelark.com/highest-paying-jobs-without-a-degree": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "WageLark Highest-Paying Occupations Without a Bachelor's Degree - Every occupation WageLark [...]"
+   },
+   "https://wandergrade.com/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Price Levels by Country - Price level and purchasing power for 173 countries, computed by [...]"
+   },
+   "https://web.archive.org/web/20260425065427/https://www.freit.org/TradeResources/TradeData.php": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Jon Haveman International Trade Data Links (Archived at Wayback) - at least some of the [...]"
+   },
+   "https://whatledto.com/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "What Led To Timelines - 27 living timelines of long-running US economic, policy and [...]"
+   },
+   "https://www.aeaweb.org/resources/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "American Economic Association (AEA)"
+   },
+   "https://www.aluminium-china.com/api/prices/today.csv": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "China Aluminum Daily Prices (direct to csv) - Daily CSV snapshots of China-focused aluminum [...]"
+   },
+   "https://www.apo-tokyo.org/wedo/productivity-measurement": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Asian Productivity Organization (APO) - The AEPM provides a graphic dashboard view of [...]"
+   },
+   "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele.asp": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "CEPII Database - A database of the world economy, through its country and region profiles, in [...]"
+   },
+   "https://www.historicalstatistics.org": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Historical MacroEconomic Statistics"
+   },
+   "https://www.kaggle.com/datasets/russellyapp/uk-supermarket-prices-daily-212-item-basket": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "UK Supermarket Prices: Daily 212-Item Basket - One row per product per retailer per day for a [...]"
+   },
+   "https://www.nasdisks.com/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "NAS Drive Data - An open dataset of 140+ NAS and enterprise hard drives covering full [...]"
+   },
+   "https://www.prop-metrics.com": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Prop-Metrics — U.S. ZIP-Code-Level Real Estate Analytics Dataset - A comprehensive dataset [...]"
+   },
+   "https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Maddison Project Database - The Maddison Project Database provides information on comparative [...]"
+   },
+   "https://www.rug.nl/ggdc/historicaldevelopment/na": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Historical National Accounts - The datahub on Comparative Historical National Accounts [...]"
+   },
+   "https://www.rug.nl/ggdc/productivity/pwt/?lang=en": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Penn World Table - PWT version 10.0 is a database with information on relative levels of [...]"
+   },
+   "https://www.rug.nl/ggdc/valuechain/wiod": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "World Input-Output Database - World Input-Output Tables and underlying data, covering 43 [...]"
+   },
+   "https://www.simsima.io/en/esim-price-index/data": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "eSIM Price Index - Daily observed retail prices for travel eSIM data plans, covering roughly [...]"
+   },
+   "https://www.tariffstool.com/developers": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "Tariffs Tool - Free JSON API for current US import tariff and customs-duty rates by country [...]"
+   },
+   "https://www.worldklems.net/wkanalytical": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "World KLEMS - Analytical KLEMS-type data sets for a broad set of countries around the world. [...]"
+   },
+   "https://znajdznajem.pl/raporty": {
+    "first_seen": "2026-12-04",
+    "section": "Economics",
+    "text": "ZnajdzNajem Polish Rental Price Index - Open dataset of long-term residential rental market [...]"
+   }
+  },
+  "pushed_at": "2026-12-03",
+  "stars": 80640,
+  "url": "https://github.com/awesomedata/awesome-public-datasets"
+ },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
   "baseline_date": "2026-12-04",
   "description": "🔬 A curated collection of 23,000+ agent skills for reproducible empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖 8 大社会科学学科的可复现实证研究，支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP, the team behind StatsPAI.",
   "links": {
+   "https://awesome.re": {
+    "first_seen": "2026-12-04",
+    "section": "",
+    "text": ""
+   },
    "https://copaper.ai": {
     "first_seen": "2026-12-04",
     "section": "📈 项目历程",
+    "text": ""
+   },
+   "https://creativecommons.org/licenses/by-sa/4.0": {
+    "first_seen": "2026-12-04",
+    "section": "",
     "text": ""
    },
    "https://github.com/CuellarC05/vera-economic-intelligence": {
@@ -619,8 +2540,18 @@
    },
    "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills": {
     "first_seen": "2026-12-04",
-    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
-    "text": "⭐ 本仓库"
+    "section": "",
+    "text": ""
+   },
+   "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills.git": {
+    "first_seen": "2026-12-04",
+    "section": "手动安装（两种，任选其一）",
+    "text": "git clone --recurse-submodules"
+   },
+   "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/actions/workflows/validate-catalog.yml": {
+    "first_seen": "2026-12-04",
+    "section": "",
+    "text": ""
    },
    "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/commits/main": {
     "first_seen": "2026-12-04",
@@ -659,8 +2590,8 @@
    },
    "https://github.com/brycewang-stanford/StatsPAI": {
     "first_seen": "2026-12-04",
-    "section": "Auto-Empirical Research Skills (AERS)",
-    "text": "StatsPAI"
+    "section": "",
+    "text": ""
    },
    "https://github.com/brycewang-stanford/awesome-econometric-books-with-code": {
     "first_seen": "2026-12-04",
@@ -906,6 +2837,11 @@
     "first_seen": "2026-12-04",
     "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
     "text": "zirui-song/claude-skills"
+   },
+   "https://scorecard.dev/viewer/?uri=github.com/brycewang-stanford/Auto-Empirical-Research-Skills": {
+    "first_seen": "2026-12-04",
+    "section": "",
+    "text": ""
    }
   },
   "pushed_at": "2026-12-02",
@@ -916,6 +2852,11 @@
   "baseline_date": "2026-12-04",
   "description": "Journal-specific Claude Code/Codex skill packs for AER, QJE, Nature, Cell, 管理世界, 经济研究 & 200+ more: what each journal expects on topic fit, identification, tables and referee responses. ｜ 覆盖主流期刊的 Claude Code/Codex 期刊技能包：各刊在选题、识别策略、表格规范与审稿回复上的要求。",
   "links": {
+   "https://awesome.re": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Journal Skills (AJS)",
+    "text": ""
+   },
    "https://charteredabs.org/academic-journal-guide/academic-journal-guide-2024": {
     "first_seen": "2026-12-04",
     "section": "🚧 待办 —— 下一梯队扩展",
@@ -976,10 +2917,20 @@
     "section": "🔗 相关项目",
     "text": "academic-writing-agents"
    },
+   "https://github.com/anthropics/claude-code": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Journal Skills (AJS)",
+    "text": ""
+   },
    "https://github.com/brycewang-stanford/AER-skills": {
     "first_seen": "2026-12-04",
     "section": "社会科学 · 英文顶刊 —— 深度独立包",
     "text": "AER-skills"
+   },
+   "https://github.com/brycewang-stanford/AER-skills.git": {
+    "first_seen": "2026-12-04",
+    "section": "方式 B —— 手动拷贝",
+    "text": "git clone"
    },
    "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills": {
     "first_seen": "2026-12-04",
@@ -988,8 +2939,18 @@
    },
    "https://github.com/brycewang-stanford/StatsPAI": {
     "first_seen": "2026-12-04",
-    "section": "👥 维护团队",
-    "text": "StatsPAI"
+    "section": "Awesome Journal Skills (AJS)",
+    "text": ""
+   },
+   "https://github.com/brycewang-stanford/awesome-journal-skills": {
+    "first_seen": "2026-12-04",
+    "section": "✅ 投稿前打磨：先跑一遍机检，再让\"审稿人\"挑刺",
+    "text": "/plugin marketplace add"
+   },
+   "https://github.com/brycewang-stanford/awesome-journal-skills.git": {
+    "first_seen": "2026-12-04",
+    "section": "🗂 仓库结构",
+    "text": "git clone"
    },
    "https://github.com/hanlulong/econ-paper-review-skill": {
     "first_seen": "2026-12-04",
@@ -1075,6 +3036,630 @@
   "pushed_at": "2026-12-02",
   "stars": 1501,
   "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
+ },
+ "brycewang-stanford/awesome-econometric-books-with-code": {
+  "baseline_date": "2026-12-04",
+  "description": "Econometrics textbooks with code, and a Python version of each in StatsPAI, checked against Stata",
+  "links": {
+   "http://www.econometrics-stata.com": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "*计量经济学及 Stata 应用*"
+   },
+   "http://www.econometrics-stata.com/col.jsp?id=101": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "数据与程序"
+   },
+   "http://www.principlesofeconometrics.com/poe5/poe5.html": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "*Principles of Econometrics*"
+   },
+   "http://www.upfie.net": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "*Using Python for Introductory Econometrics*"
+   },
+   "http://www.urfie.net": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "*Using R for Introductory Econometrics*"
+   },
+   "https://aeturrell.github.io/coding-for-economists": {
+    "first_seen": "2026-12-04",
+    "section": "经济学编程及相关教材",
+    "text": "*Coding for Economists*"
+   },
+   "https://arxiv.org/abs/2305.18793": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "*A First Course in Causal Inference*"
+   },
+   "https://avehtari.github.io/ROS-Examples": {
+    "first_seen": "2026-12-04",
+    "section": "经济学编程及相关教材",
+    "text": "*Regression and Other Stories*"
+   },
+   "https://bookdown.org/ccolonescu/RPoE4": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "*Principles of Econometrics with R*"
+   },
+   "https://books.core-econ.org/doing-economics/index.html": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "*Doing Economics*"
+   },
+   "https://cameron.econ.ucdavis.edu/mmabook/mma.html": {
+    "first_seen": "2026-12-04",
+    "section": "微观计量与面板数据",
+    "text": "*Microeconometrics: Methods and Applications*"
+   },
+   "https://cameron.econ.ucdavis.edu/mmabook/mmaprograms.html": {
+    "first_seen": "2026-12-04",
+    "section": "微观计量与面板数据",
+    "text": "程序"
+   },
+   "https://causalml-book.org": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "*Applied Causal Inference Powered by ML and AI*"
+   },
+   "https://cran.r-project.org/package=AER": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "AER"
+   },
+   "https://cran.r-project.org/package=micsr": {
+    "first_seen": "2026-12-04",
+    "section": "微观计量与面板数据",
+    "text": "micsr"
+   },
+   "https://cran.r-project.org/package=pder": {
+    "first_seen": "2026-12-04",
+    "section": "微观计量与面板数据",
+    "text": "pder"
+   },
+   "https://cran.r-project.org/package=plm": {
+    "first_seen": "2026-12-04",
+    "section": "微观计量与面板数据",
+    "text": "plm"
+   },
+   "https://cran.r-project.org/package=wooldridge": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "R"
+   },
+   "https://doi.org/10.7910/DVN/ZX3VEV": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "代码与数据"
+   },
+   "https://economics.mit.edu/people/faculty/josh-angrist/mhe-data-archive": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "MHE Data Archive"
+   },
+   "https://faculty.chicagobooth.edu/ruey-s-tsay/research/an-introduction-to-analysis-of-financial-data-with-r": {
+    "first_seen": "2026-12-04",
+    "section": "金融计量经济学",
+    "text": "*An Introduction to Analysis of Financial Data with R*"
+   },
+   "https://faculty.chicagobooth.edu/ruey-s-tsay/research/analysis-of-financial-time-series-3rd-edition": {
+    "first_seen": "2026-12-04",
+    "section": "时间序列与预测",
+    "text": "*Analysis of Financial Time Series*"
+   },
+   "https://gabors-data-analysis.com": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "*Data Analysis for Business, Economics, and Policy*"
+   },
+   "https://geographicdata.science/book": {
+    "first_seen": "2026-12-04",
+    "section": "经济学编程及相关教材",
+    "text": "*Geographic Data Science with Python*"
+   },
+   "https://github.com/AlessiaPaccagnini/Macroeconometrics_book": {
+    "first_seen": "2026-12-04",
+    "section": "时间序列与预测",
+    "text": "代码与数据"
+   },
+   "https://github.com/CausalAIBook/MetricsMLNotebooks": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "notebooks"
+   },
+   "https://github.com/NickCH-K/causaldata": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "causaldata"
+   },
+   "https://github.com/bashtage/python-introduction": {
+    "first_seen": "2026-12-04",
+    "section": "经济学编程及相关教材",
+    "text": "代码"
+   },
+   "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills": {
+    "first_seen": "2026-12-04",
+    "section": "StatsPAI ecosystem",
+    "text": "Auto-Empirical-Research-Skills"
+   },
+   "https://github.com/brycewang-stanford/Awesome-Journal-Skills": {
+    "first_seen": "2026-12-04",
+    "section": "StatsPAI ecosystem",
+    "text": "Awesome-Journal-Skills"
+   },
+   "https://github.com/brycewang-stanford/Free-Research-Crew": {
+    "first_seen": "2026-12-04",
+    "section": "StatsPAI ecosystem",
+    "text": "Free-Research-Crew"
+   },
+   "https://github.com/brycewang-stanford/Paper-WorkFlow": {
+    "first_seen": "2026-12-04",
+    "section": "StatsPAI ecosystem",
+    "text": "Paper-WorkFlow"
+   },
+   "https://github.com/brycewang-stanford/StatsPAI": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome 计量经济学教材 —— 附 StatsPAI 的 Python 版",
+    "text": ""
+   },
+   "https://github.com/brycewang-stanford/StatsPAI/issues": {
+    "first_seen": "2026-12-04",
+    "section": "参与贡献",
+    "text": "StatsPAI"
+   },
+   "https://github.com/brycewang-stanford/awesome-econometric-books-in-Python.git": {
+    "first_seen": "2026-12-04",
+    "section": "快速开始",
+    "text": "git clone"
+   },
+   "https://github.com/brycewang-stanford/awesome-econometric-books-in-Python/actions/workflows/parity.yml": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome 计量经济学教材 —— 附 StatsPAI 的 Python 版",
+    "text": ""
+   },
+   "https://github.com/brycewang-stanford/awesome-econometric-books-with-code": {
+    "first_seen": "2026-12-04",
+    "section": "StatsPAI ecosystem",
+    "text": "awesome-econometric-books-with-code"
+   },
+   "https://github.com/brycewang-stanford/p-hacking-skills": {
+    "first_seen": "2026-12-04",
+    "section": "StatsPAI ecosystem",
+    "text": "p-hacking-skills"
+   },
+   "https://github.com/brycewang-stanford/stata-code": {
+    "first_seen": "2026-12-04",
+    "section": "StatsPAI ecosystem",
+    "text": "stata-code"
+   },
+   "https://github.com/brycewang-stanford/statspai-book": {
+    "first_seen": "2026-12-04",
+    "section": "StatsPAI ecosystem",
+    "text": "statspai-book"
+   },
+   "https://github.com/ccolonescu/PoEdata": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "数据"
+   },
+   "https://github.com/danielbr2/U.FIE": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "代码"
+   },
+   "https://github.com/gabors-data-analysis/da_case_studies": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "代码"
+   },
+   "https://github.com/gdsbook/book": {
+    "first_seen": "2026-12-04",
+    "section": "经济学编程及相关教材",
+    "text": "代码"
+   },
+   "https://github.com/intro-stat-learning/ISLP": {
+    "first_seen": "2026-12-04",
+    "section": "经济学编程及相关教材",
+    "text": "ISLP"
+   },
+   "https://github.com/jeremylhour/ml4econometrics": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "代码"
+   },
+   "https://github.com/jrfiedler/causal_inference_python_code": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "Python"
+   },
+   "https://github.com/kosukeimai/qss": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "*Quantitative Social Science*"
+   },
+   "https://github.com/matheusfacure/causal-inference-in-python-code": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "代码"
+   },
+   "https://github.com/matheusfacure/python-causality-handbook": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "代码"
+   },
+   "https://github.com/mca91/EconometricsWithR": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "代码"
+   },
+   "https://github.com/nickpoison/astsa": {
+    "first_seen": "2026-12-04",
+    "section": "时间序列与预测",
+    "text": "astsa"
+   },
+   "https://github.com/nickpoison/tsa5": {
+    "first_seen": "2026-12-04",
+    "section": "时间序列与预测",
+    "text": "*Time Series Analysis and Its Applications: With R Examples*"
+   },
+   "https://github.com/osmdogan/datasets": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "数据"
+   },
+   "https://github.com/r-causal/causal-inference-in-R": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "代码"
+   },
+   "https://github.com/rdpackages-replication/CIT_2020_CUP": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "Foundations"
+   },
+   "https://github.com/rdpackages-replication/CIT_2024_CUP": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "Extensions"
+   },
+   "https://github.com/robjhyndman/fpp3": {
+    "first_seen": "2026-12-04",
+    "section": "时间序列与预测",
+    "text": "fpp3"
+   },
+   "https://github.com/scunning1975/mixtape": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "代码"
+   },
+   "https://github.com/tidy-finance/website": {
+    "first_seen": "2026-12-04",
+    "section": "金融计量经济学",
+    "text": "代码"
+   },
+   "https://github.com/vikjam/mostly-harmless-replication": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "社区版"
+   },
+   "https://github.com/ycroissant/micsr_book": {
+    "first_seen": "2026-12-04",
+    "section": "微观计量与面板数据",
+    "text": "全书源文件"
+   },
+   "https://jupytext.readthedocs.io": {
+    "first_seen": "2026-12-04",
+    "section": "Python 版：StatsPAI",
+    "text": "jupytext"
+   },
+   "https://matheusfacure.github.io/python-causality-handbook": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "*Causal Inference for the Brave and True*"
+   },
+   "https://miguelhernan.org/s/Rcode_WhatIf_part2.zip": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "R"
+   },
+   "https://miguelhernan.org/s/nhefs.dta": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "nhefs.dta"
+   },
+   "https://miguelhernan.org/s/stata_part2.zip": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "Stata"
+   },
+   "https://miguelhernan.org/whatifbook": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "*Causal Inference: What If*"
+   },
+   "https://mixtape.scunning.com": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "*Causal Inference: The Mixtape*"
+   },
+   "https://osmdogan.github.io/Python_Book": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "*Introduction to Econometrics with Python*"
+   },
+   "https://otexts.com/fpp3": {
+    "first_seen": "2026-12-04",
+    "section": "时间序列与预测",
+    "text": "*Forecasting: Principles and Practice*"
+   },
+   "https://otexts.com/fpppy": {
+    "first_seen": "2026-12-04",
+    "section": "时间序列与预测",
+    "text": "*the Pythonic Way*"
+   },
+   "https://people.orie.cornell.edu/davidr/SDAFE2": {
+    "first_seen": "2026-12-04",
+    "section": "金融计量经济学",
+    "text": "*Statistics and Data Analysis for Financial Engineering*"
+   },
+   "https://press.princeton.edu/isbn/9780691264172": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "*Causal Inference with Differences-in-Differences*"
+   },
+   "https://pup-assets.s3.amazonaws.com/public/resources/9780691152844/Mastering-Metrics-All-Data-Files.zip": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "全部数据"
+   },
+   "https://pypi.org/project/wooldridge": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "Python"
+   },
+   "https://quantecon.org/lectures": {
+    "first_seen": "2026-12-04",
+    "section": "经济学编程及相关教材",
+    "text": "*QuantEcon Lectures*"
+   },
+   "https://rdpackages.github.io/references/Cattaneo-Idrobo-Titiunik_2020_CUP.pdf": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "Foundations"
+   },
+   "https://rdpackages.github.io/references/Cattaneo-Idrobo-Titiunik_2024_CUP.pdf": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "Extensions"
+   },
+   "https://remlapmot.github.io/cibookex-r": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "Murray 版"
+   },
+   "https://sites.google.com/view/microeconometricswithr": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "网站"
+   },
+   "https://stats.oarc.ucla.edu/stata/examples/eacspd": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "UCLA OARC 例题"
+   },
+   "https://theeffectbook.net": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "各章正文"
+   },
+   "https://users.ssc.wisc.edu/~behansen/econometrics": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "*Econometrics*"
+   },
+   "https://users.ssc.wisc.edu/~behansen/econometrics/Econometrics%20Data.zip": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "全部数据"
+   },
+   "https://users.ssc.wisc.edu/~behansen/econometrics/Econometrics%20Programs.zip": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "全部程序"
+   },
+   "https://users.ssc.wisc.edu/~behansen/probability": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "*Probability and Statistics for Economists*"
+   },
+   "https://www.cambridge.org/features/economics/brooks": {
+    "first_seen": "2026-12-04",
+    "section": "金融计量经济学",
+    "text": "*Introductory Econometrics for Finance*"
+   },
+   "https://www.damianclarke.net/books/microeconometrics": {
+    "first_seen": "2026-12-04",
+    "section": "微观计量与面板数据",
+    "text": "*Applied Microeconometrics*"
+   },
+   "https://www.degruyterbrill.com/document/isbn/9783111572802/html": {
+    "first_seen": "2026-12-04",
+    "section": "时间序列与预测",
+    "text": "*Macroeconometrics*"
+   },
+   "https://www.econometrics-with-r.org": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "*Econometrics with R*"
+   },
+   "https://www.kevinsheppard.com/teaching/python/notes": {
+    "first_seen": "2026-12-04",
+    "section": "经济学编程及相关教材",
+    "text": "*Introduction to Python for Econometrics, Statistics and Data Analysis*"
+   },
+   "https://www.masteringmetrics.com": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "*Mastering 'Metrics*"
+   },
+   "https://www.masteringmetrics.com/resources": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "每张表一个 do 文件包"
+   },
+   "https://www.mostlyharmlesseconometrics.com": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "*Mostly Harmless Econometrics*"
+   },
+   "https://www.oreilly.com/library/view/causal-inference-in/9781098140243": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "*Causal Inference in Python*"
+   },
+   "https://www.princeton.edu/~mwatson/Stock-Watson_4E/Stock-Watson-Resources-4e.html": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "复现文件"
+   },
+   "https://www.r-causal.org": {
+    "first_seen": "2026-12-04",
+    "section": "因果推断与政策评估",
+    "text": "*Causal Inference in R*"
+   },
+   "https://www.routledge.com/Learning-Microeconometrics-with-R/Adams/p/book/9780367255381": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "*Learning Microeconometrics with R*"
+   },
+   "https://www.stata-press.com/data/imeus2.html": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "数据"
+   },
+   "https://www.stata-press.com/data/itsus1r.html": {
+    "first_seen": "2026-12-04",
+    "section": "时间序列与预测",
+    "text": "数据"
+   },
+   "https://www.stata-press.com/data/ivrm2.html": {
+    "first_seen": "2026-12-04",
+    "section": "微观计量与面板数据",
+    "text": "数据"
+   },
+   "https://www.stata-press.com/data/mlmus4.html": {
+    "first_seen": "2026-12-04",
+    "section": "微观计量与面板数据",
+    "text": "数据"
+   },
+   "https://www.stata-press.com/data/mus2.html": {
+    "first_seen": "2026-12-04",
+    "section": "微观计量与面板数据",
+    "text": "do 文件与数据"
+   },
+   "https://www.stata-press.com/data/mus2/mus2.zip": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "mus2.zip"
+   },
+   "https://www.stata.com/bookstore/econometric-analysis-cross-section-panel-data": {
+    "first_seen": "2026-12-04",
+    "section": "微观计量与面板数据",
+    "text": "*Econometric Analysis of Cross Section and Panel Data*"
+   },
+   "https://www.stata.com/bookstore/interpreting-visualizing-regression-models": {
+    "first_seen": "2026-12-04",
+    "section": "微观计量与面板数据",
+    "text": "*Interpreting and Visualizing Regression Models Using Stata*"
+   },
+   "https://www.stata.com/bookstore/introduction-econometrics": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "*Introduction to Econometrics*"
+   },
+   "https://www.stata.com/bookstore/introduction-to-time-series-using-stata": {
+    "first_seen": "2026-12-04",
+    "section": "时间序列与预测",
+    "text": "*Introduction to Time Series Using Stata*"
+   },
+   "https://www.stata.com/bookstore/introductory-econometrics": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "*Introductory Econometrics: A Modern Approach*"
+   },
+   "https://www.stata.com/bookstore/microeconometrics-stata": {
+    "first_seen": "2026-12-04",
+    "section": "微观计量与面板数据",
+    "text": "*Microeconometrics Using Stata*"
+   },
+   "https://www.stata.com/bookstore/modern-econometrics-stata": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "*An Introduction to Modern Econometrics Using Stata*"
+   },
+   "https://www.stata.com/bookstore/multilevel-longitudinal-modeling-stata": {
+    "first_seen": "2026-12-04",
+    "section": "微观计量与面板数据",
+    "text": "*Multilevel and Longitudinal Modeling Using Stata*"
+   },
+   "https://www.stata.com/bookstore/regression-models-categorical-dependent-variables": {
+    "first_seen": "2026-12-04",
+    "section": "微观计量与面板数据",
+    "text": "*Regression Models for Categorical Dependent Variables Using Stata*"
+   },
+   "https://www.stata.com/bookstore/using-stata-for-principles-of-econometrics": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "*Using Stata for Principles of Econometrics*"
+   },
+   "https://www.stata.com/texts/eacsap": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "Stata 数据"
+   },
+   "https://www.stata.com/texts/s4poe5": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "文件"
+   },
+   "https://www.stata.com/texts/s4poe5/s4poe5_dofiles.zip": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "全部 do 文件"
+   },
+   "https://www.stata.com/texts/s4poe5/s4poe5_statadata.zip": {
+    "first_seen": "2026-12-04",
+    "section": "优先清单：已翻译为 StatsPAI 的教材",
+    "text": "全部 Stata 数据"
+   },
+   "https://www.statlearning.com": {
+    "first_seen": "2026-12-04",
+    "section": "经济学编程及相关教材",
+    "text": "*An Introduction to Statistical Learning*"
+   },
+   "https://www.tidy-finance.org": {
+    "first_seen": "2026-12-04",
+    "section": "金融计量经济学",
+    "text": "*Tidy Finance with R* / *with Python*"
+   },
+   "https://www.wiley.com/en-us/Panel+Data+Econometrics+with+R-p-9781118949160": {
+    "first_seen": "2026-12-04",
+    "section": "微观计量与面板数据",
+    "text": "*Panel Data Econometrics with R*"
+   },
+   "https://www.zeileis.org/teaching/AER": {
+    "first_seen": "2026-12-04",
+    "section": "入门与综合计量经济学",
+    "text": "*Applied Econometrics with R*"
+   }
+  },
+  "pushed_at": "2026-12-03",
+  "stars": 3,
+  "url": "https://github.com/brycewang-stanford/awesome-econometric-books-with-code"
  },
  "brycewang-stanford/lit-review-agent-tools": {
   "baseline_date": "2026-12-04",
@@ -1424,6 +4009,789 @@
   "pushed_at": "2026-11-30",
   "stars": 64,
   "url": "https://github.com/brycewang-stanford/lit-review-agent-tools"
+ },
+ "dkgaraujo/OpenSourcedMacroModels": {
+  "baseline_date": "2026-12-04",
+  "description": "A best-efforts collection of open-sourced macroeconomic models run by central banks and other official sector agencies (ie, ministries of economy)",
+  "links": {
+   "https://circabc.europa.eu/ui/group/671d465b-0752-4a2e-906c-a3effd2340ba/library/b9482682-d5a0-47a1-9281-bc7d8a214629": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "European Union · European Commission · Output gap model · WinRATS"
+   },
+   "https://github.com/DGTresor/Opale": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "France · French Ministry of Economics and Finance · Modèle Opale · Troll"
+   },
+   "https://github.com/DGTresor/Opale/blob/master/LICENSE": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "France · French Ministry of Economics and Finance · Modèle Opale · Troll"
+   },
+   "https://github.com/DGTresor/Opale/blob/master/doc/Document_de_travail_Opale__2017_.pdf": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "France · French Ministry of Economics and Finance · Modèle Opale · Troll"
+   },
+   "https://github.com/DGTresor/Saphir": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "France · French Ministry of Economics and Finance · Modèle Saphir · SAS"
+   },
+   "https://github.com/DGTresor/Saphir/blob/master/LICENSE": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "France · French Ministry of Economics and Finance · Modèle Saphir · SAS"
+   },
+   "https://github.com/DREAM-DK/MAKRO": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Denmark · Ministry of Finance · MAKRO · Deterministic perfect forecast model · GAMS · MIT License"
+   },
+   "https://github.com/FRBNY-DSGE/DSGE.jl": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "USA · Federal Reserve Bank of New York (FRBNY) · Dynamic stochastic general equilibrium (DSGE) · Julia · BSD-3-Clause License"
+   },
+   "https://github.com/InseeFr/Mesange": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "France · French Ministry of Economics and Finance · Mésange · DSGE · Troll"
+   },
+   "https://github.com/InseeFr/Mesange/raw/master/Document%20de%20travail%20Mesange%202017.pdf": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "France · French Ministry of Economics and Finance · Mésange · DSGE · Troll"
+   },
+   "https://github.com/JohannesPfeifer/DSGE_mod": {
+    "first_seen": "2026-12-04",
+    "section": "Other related resources",
+    "text": "⭐️"
+   },
+   "https://github.com/PSLmodels/OG-Core": {
+    "first_seen": "2026-12-04",
+    "section": "Other related resources",
+    "text": "`OG-Core`"
+   },
+   "https://github.com/PSLmodels/OG-Core/blob/master/LICENSE.md": {
+    "first_seen": "2026-12-04",
+    "section": "Other related resources",
+    "text": "CC0 1.0 Universal Summary"
+   },
+   "https://github.com/PSLmodels/OG-UK": {
+    "first_seen": "2026-12-04",
+    "section": "Other related resources",
+    "text": "`OG-UK`"
+   },
+   "https://github.com/PSLmodels/OG-UK/blob/main/LICENSE.md": {
+    "first_seen": "2026-12-04",
+    "section": "Other related resources",
+    "text": "CC0 1.0 Universal Summary"
+   },
+   "https://github.com/PSLmodels/OG-USA": {
+    "first_seen": "2026-12-04",
+    "section": "Other related resources",
+    "text": "`OG-USA`"
+   },
+   "https://github.com/PSLmodels/OG-USA/blob/master/LICENSE.md": {
+    "first_seen": "2026-12-04",
+    "section": "Other related resources",
+    "text": "CC0 1.0 Universal Summary"
+   },
+   "https://github.com/PSLmodels/Tax-Calculator": {
+    "first_seen": "2026-12-04",
+    "section": "Other related resources",
+    "text": "`Tax-Calculator`"
+   },
+   "https://github.com/bancaditalia/BeforeIT.jl": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Italy · Bank of Italy · Behavioural agent-based economic forecasting · Agent-based model · Julia"
+   },
+   "https://github.com/bancaditalia/BeforeIT.jl/blob/main/LICENSE": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Italy · Bank of Italy · Behavioural agent-based economic forecasting · Agent-based model · Julia"
+   },
+   "https://github.com/bancaditalia/BeforeIT.jl/blob/main/docs/src/index.md": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Italy · Bank of Italy · Behavioural agent-based economic forecasting · Agent-based model · Julia"
+   },
+   "https://github.com/bancaditalia/black-it": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Italy · Bank of Italy · Black-box abm calibration kit · Agent-based model · Python"
+   },
+   "https://github.com/bancaditalia/black-it/blob/main/LICENSE": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Italy · Bank of Italy · Black-box abm calibration kit · Agent-based model · Python"
+   },
+   "https://github.com/bancaditalia/black-it/blob/main/docs/description.md": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Italy · Bank of Italy · Black-box abm calibration kit · Agent-based model · Python"
+   },
+   "https://github.com/dkgaraujo/OpenSourcedMacroModels/pulls": {
+    "first_seen": "2026-12-04",
+    "section": "Objective",
+    "text": "here"
+   },
+   "https://github.com/european-central-bank/BEAR-toolbox": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Euro Area · European Central Bank (ECB) · Bayesian Estimation, Analysis and Regression toolbox (BEAR) · Bayesian vector autoregression (VAR) · Matlab · Custom end-user license agreement"
+   },
+   "https://github.com/shade-econ/nber-workshop-2022": {
+    "first_seen": "2026-12-04",
+    "section": "Other related resources",
+    "text": "⭐️"
+   },
+   "https://helda.helsinki.fi/bof/bitstream/handle/123456789/14144/BoF_DP_1616.pdf": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Aino 2.0"
+   },
+   "https://helda.helsinki.fi/bof/copyright": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Finland · Bank of Finland · Aino · DSGE · (v2.0) · Matlab/Octave + Dynare · . Note: current version (no code available) is"
+   },
+   "https://helda.helsinki.fi/bof/handle/123456789/14144": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Finland · Bank of Finland · Aino · DSGE · (v2.0) · Matlab/Octave + Dynare · . Note: current version (no code available) is"
+   },
+   "https://helda.helsinki.fi/bof/handle/123456789/17442": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Aino 3.0"
+   },
+   "https://libertystreeteconomics.newyorkfed.org/2015/12/the-frbny-dsge-model-meets-julia": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Blog post"
+   },
+   "https://obr.uk/download/obr-macroeconomic-model-code": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "UK · HM Treasury and Office for Budget Responsibility · OBR model · Large-scale macro-econometric model · EViews · Last paragraph of"
+   },
+   "https://obr.uk/forecasts-in-depth/obr-macroeconomic-model": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "this page"
+   },
+   "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4755247": {
+    "first_seen": "2026-12-04",
+    "section": "OpenSourcedMacroModels",
+    "text": "SSRN version"
+   },
+   "https://policyengine.github.io/openfisca-uk": {
+    "first_seen": "2026-12-04",
+    "section": "Other related resources",
+    "text": "`OpenFisca-UK`"
+   },
+   "https://pslmodels.github.io/OG-Core": {
+    "first_seen": "2026-12-04",
+    "section": "Other related resources",
+    "text": "`OG-Core` documentation"
+   },
+   "https://pslmodels.github.io/OG-UK": {
+    "first_seen": "2026-12-04",
+    "section": "Other related resources",
+    "text": "`OG-UK` documentation"
+   },
+   "https://pslmodels.github.io/OG-USA": {
+    "first_seen": "2026-12-04",
+    "section": "Other related resources",
+    "text": "`OG-USA` documentation"
+   },
+   "https://pslmodels.org": {
+    "first_seen": "2026-12-04",
+    "section": "Other related resources",
+    "text": "Policy Simulation Library"
+   },
+   "https://raw.githubusercontent.com/InseeFr/Mesange/master/LICENSE.txt": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "France · French Ministry of Economics and Finance · Mésange · DSGE · Troll"
+   },
+   "https://twitter.com/DouglasKGAraujo": {
+    "first_seen": "2026-12-04",
+    "section": "Objective",
+    "text": "Twitter"
+   },
+   "https://www.bankofengland.co.uk/ccbs/applied-bayesian-econometrics-for-central-bankers-updated-2017": {
+    "first_seen": "2026-12-04",
+    "section": "Other related resources",
+    "text": "⭐️"
+   },
+   "https://www.bcentral.cl/documents/33528/2246274/Uso_de_modelos_en_el_BCCh_2020.pdf/08cdce8e-7344-4af8-01a3-93c0dc7f39db?t=1586968478573": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Chile · Banco Central de Chile · MSEP · Semi-structural model · Matlab/Octave + Dynare · Same as for the website · Section 3.3.1 of"
+   },
+   "https://www.bcentral.cl/documents/33528/2246274/sec3_3_1_structural_domestic_MSEP.zip/1d5236d2-4db2-b687-bd73-08a09fb5b316?t=1586981365357": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Chile · Banco Central de Chile · MSEP · Semi-structural model · Matlab/Octave + Dynare · Same as for the website · Section 3.3.1 of"
+   },
+   "https://www.bcentral.cl/documents/33528/2246274/sec3_3_2_structural_domestic_XMAS.zip/726db955-2713-c7d5-9ed8-9ef65eef7475?t=1586981406890": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Chile · Banco Central de Chile · XMAS · DSGE · Matlab/Octave + Dynare · Same as for the website · Section 3.3.2 of"
+   },
+   "https://www.bis.org/ifc/publ/ifcb64_17_rh.pdf": {
+    "first_seen": "2026-12-04",
+    "section": "OpenSourcedMacroModels",
+    "text": "IFC Bulletin version"
+   },
+   "https://www.bmwi.de/Redaktion/DE/Downloads/G/ergaenzende-unterlagen-zu-den-berechnungsgrundlagen-fuer-die-bestimmung-des-gesamtwirtschaftlichen-produktionspotenzials.html": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Germany · Federal Ministry for Economic Affairs and Climate Action · Production function methodology · EViews · Same as for the website"
+   },
+   "https://www.bmwi.de/Redaktion/DE/Downloads/G/ergaenzende-unterlagen-zu-den-berechnungsgrundlagen-fuer-die-bestimmung-des-gesamtwirtschaftlichen-produktionspotenzials.zip?__blob=publicationFile&v=14": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Germany · Federal Ministry for Economic Affairs and Climate Action · Production function methodology · EViews · Same as for the website"
+   },
+   "https://www.boj.or.jp/en/research/wps_rev/wps_2019/data/wp19e07.zip": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Japan · Bank of Japan · Quarterly Japanese Economic Model (Q-JEM) · Large-scale semi-structural model · EViews and Python · Custom, found in \"Disclaimer.pdf\""
+   },
+   "https://www.boj.or.jp/en/research/wps_rev/wps_2019/wp19e07.htm": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Japan · Bank of Japan · Quarterly Japanese Economic Model (Q-JEM) · Large-scale semi-structural model · EViews and Python · Custom, found in \"Disclaimer.pdf\""
+   },
+   "https://www.cb.is/library/Skraarsafn---EN/Working-Papers/WP82_net": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Iceland · Central Bank of Iceland · Quarterly Macroeconomic Model (QMM) · Structural econometric model · Not clear"
+   },
+   "https://www.cb.is/monetary-policy/central-bank-of-iceland-economic-forecasts": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Iceland · Central Bank of Iceland · Quarterly Macroeconomic Model (QMM) · Structural econometric model · Not clear"
+   },
+   "https://www.cb.is/other/copyright": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Iceland · Central Bank of Iceland · Quarterly Macroeconomic Model (QMM) · Structural econometric model · Not clear"
+   },
+   "https://www.federalreserve.gov/econres/edo-model-package.htm": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "USA · Federal Reserve Board · Estimated Dynamic Optimization (EDO) Model · DSGE · Matlab/Octave + Dynare · Same as for the website"
+   },
+   "https://www.federalreserve.gov/econres/edo-models-about.htm": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "USA · Federal Reserve Board · Estimated Dynamic Optimization (EDO) Model · DSGE · Matlab/Octave + Dynare · Same as for the website"
+   },
+   "https://www.federalreserve.gov/econres/us-models-about.htmPython": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "USA · Federal Reserve Board · FRB/US · Large-scale, general equilibrium model · EViews, Python · Same as for the website · Eviews version:  version:"
+   },
+   "https://www.federalreserve.gov/econres/us-models-package.htm": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "USA · Federal Reserve Board · FRB/US · Large-scale, general equilibrium model · EViews, Python · Same as for the website · Eviews version:  version:"
+   },
+   "https://www.federalreserve.gov/econres/us-models-python.htm": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "USA · Federal Reserve Board · FRB/US · Large-scale, general equilibrium model · EViews, Python · Same as for the website · Eviews version:  version:"
+   },
+   "https://www.macromodelbase.com": {
+    "first_seen": "2026-12-04",
+    "section": "Other related resources",
+    "text": "⭐️"
+   },
+   "https://www.rba.gov.au/publications/rdp/2019/2019-07.html": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Australia · Reserve Bank of Australia · MARTIN · Economy-wide model based on error-correction equations · (click on \"supplementary information\") · EViews · \"Disclaimer\" section at · Model described in"
+   },
+   "https://www.rba.gov.au/publications/rdp/2019/2019-07/read-me.html": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Australia · Reserve Bank of Australia · MARTIN · Economy-wide model based on error-correction equations · (click on \"supplementary information\") · EViews · \"Disclaimer\" section at · Model described in"
+   },
+   "https://www.riksbank.se/contentassets/e01d64fc644b462cb345ba0f4c85cf24/ramsesii_dynarecode_occasionalpaperno12.zip": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Sweden · Riksbank · Ramses II · Dynamic stochastic general equilibrium (DSGE) · Matlab/Octave + Dynare · Same as for the website"
+   },
+   "https://www.riksbank.se/sv/press-och-publicerat/publikationer/working-paper-series/occasional-paper-series/no.-12-ramses-ii--model-description": {
+    "first_seen": "2026-12-04",
+    "section": "Official sector models",
+    "text": "Sweden · Riksbank · Ramses II · Dynamic stochastic general equilibrium (DSGE) · Matlab/Octave + Dynare · Same as for the website"
+   }
+  },
+  "pushed_at": "2025-07-16",
+  "stars": 206,
+  "url": "https://github.com/dkgaraujo/OpenSourcedMacroModels"
+ },
+ "handsome-rich/Awesome-Auto-Research-Tools": {
+  "baseline_date": "2026-12-04",
+  "description": "A curated collection of automated research tools, covering literature search, paper reading, experiment management, and code generation to help researchers accelerate their workflow.",
+  "links": {
+   "https://arxiv.org/abs/2402.14207": {
+    "first_seen": "2026-12-04",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "Stanford. NAACL 2024. LLM-powered knowledge curation system that generates full-length Wikipedia-like articles with citations. Supports human-AI collaboration through Co-STORM (EMNLP 2024). [[paper]]("
+   },
+   "https://arxiv.org/abs/2404.17605": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "Technion. NEJM AI 2025. Turns research datasets into transparent, traceable, and verifiable manuscripts, with agents for analysis, interpretation, literature search, and writing. [[paper]]() · Tools: "
+   },
+   "https://arxiv.org/abs/2408.06292": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "Sakana AI. Nature 2026. Template-based scientific discovery system that automates idea generation, coding, experiments, manuscript writing, and paper review. [[paper]]() · Tools: Custom (templates, La"
+   },
+   "https://arxiv.org/abs/2409.13740": {
+    "first_seen": "2026-12-04",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "FutureHouse. Agentic RAG for scientific literature and local documents, with iterative retrieval, contextual summarization, citations, and support for PDF text, tables, figures, and equations. [[paper"
+   },
+   "https://arxiv.org/abs/2411.14199": {
+    "first_seen": "2026-12-04",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "University of Washington and Ai2. Nature 2026. Retrieval-augmented scientific question answering with self-reflective generation and source-grounded citations; releases inference, retriever, and OpenS"
+   },
+   "https://arxiv.org/abs/2501.04227": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "AMD and Johns Hopkins. EMNLP 2025 Findings. End-to-end autonomous research workflow with specialized agents for literature review, experimentation, and report writing. [[paper]]() · Tools: Custom mult"
+   },
+   "https://arxiv.org/abs/2502.05957": {
+    "first_seen": "2026-12-04",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "HKU. AutoAgent-based deep research assistant with browser and file workflows, configurable LiteLLM backends, and support for both function-calling and non-function-calling models. [[AutoAgent paper]]("
+   },
+   "https://arxiv.org/abs/2502.13138": {
+    "first_seen": "2026-12-04",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "Weco AI. Open-source reference implementation of AIDE. Searches a tree of candidate ML programs, using execution results and a user-defined metric to guide drafting, debugging, and improvement. [[pape"
+   },
+   "https://arxiv.org/abs/2504.08066": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "Sakana AI. Nature 2026. Template-free scientific discovery system using progressive agentic tree search to generate hypotheses, run experiments, analyze results, and write manuscripts. [[paper]]() · T"
+   },
+   "https://arxiv.org/abs/2504.17192": {
+    "first_seen": "2026-12-04",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "KAIST. ICLR 2026. Converts machine-learning papers into runnable codebases through planning, analysis, and generation agents. [[paper]]() · Tools: Multi-agent planning, analysis, and code generation; "
+   },
+   "https://arxiv.org/abs/2505.13400": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "FutureHouse. Nature 2026. Multi-agent system for scientific discovery, coordinating literature research, data analysis, and experimental planning. [[paper]]() · Tools: Multi-agent scientific discovery"
+   },
+   "https://arxiv.org/abs/2505.14738": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "Microsoft. Research and development agents for data science, quant factor/model evolution, Kaggle automation, paper-to-code implementation, and LLM fine-tuning. [[paper]]() · Tools: Custom + **LiteLLM"
+   },
+   "https://arxiv.org/abs/2505.18705": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "HKU. NeurIPS 2025 Spotlight. Fully autonomous system covering literature review, hypothesis generation, algorithm implementation, and manuscript preparation. [[paper]]() · Tools: Custom + **LiteLLM**,"
+   },
+   "https://arxiv.org/abs/2505.21497": {
+    "first_seen": "2026-12-04",
+    "section": "✍️ Academic Writing & Communication",
+    "text": "NeurIPS 2025. Converts a paper PDF into an editable academic poster (`.pptx`). Also provides a lightweight coding-agent skill for preparing poster-ready content. [[paper]]() · Tools: Multi-agent pipel"
+   },
+   "https://arxiv.org/abs/2506.18959": {
+    "first_seen": "2026-12-04",
+    "section": "📋 Awesome Lists & Surveys",
+    "text": "Curated collection of agentic deep research products, open-source implementations, research papers, benchmarks, and applications; includes a position paper on reasoning-driven search. [[paper]]()"
+   },
+   "https://arxiv.org/abs/2509.06917": {
+    "first_seen": "2026-12-04",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "Stanford. Nature 2026. Turns research papers and their codebases into MCP servers and reusable skills, exposing scientific methods, data, and workflows as callable tools. [[paper]]() · Tools: Agent Sk"
+   },
+   "https://arxiv.org/abs/2509.26603": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "Westlake University. ICLR 2026. Local-first autonomous research studio. Findings Memory + Bayesian optimization orchestrate baseline reproduction → branched experiments → LaTeX paper drafts. [[paper]]"
+   },
+   "https://arxiv.org/abs/2510.24701": {
+    "first_seen": "2026-12-04",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "Alibaba. Open-weight Tongyi-DeepResearch-30B-A3B model for long-horizon information seeking, with ReAct and IterResearch-based heavy inference modes. [[paper]]() · Tools: Custom (ReAct, IterResearch, "
+   },
+   "https://arxiv.org/abs/2512.07921": {
+    "first_seen": "2026-12-04",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "HKU. Coding agent for research reproduction and software engineering. Its Paper2Code workflow carries papers and reference repositories through planning, implementation, and experiment-based verificat"
+   },
+   "https://arxiv.org/abs/2601.20833": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "Its Idea2Story module builds a literature knowledge graph, retrieves research patterns, and refines raw ideas into structured research stories through anchored multi-agent review. [[paper]]() · Tools:"
+   },
+   "https://arxiv.org/abs/2601.23265": {
+    "first_seen": "2026-12-04",
+    "section": "✍️ Academic Writing & Communication",
+    "text": "Peking University and Google. ICML 2026 Spotlight. Reference-driven academic illustration framework with Retriever, Planner, Stylist, Visualizer, and Critic agents. Iteratively generates diagrams and "
+   },
+   "https://arxiv.org/abs/2602.08990": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "Shanghai AI Lab. InternAgent-1.5 coordinates hypothesis generation, experiments, scientific paper reproduction, and deep research, with persistent memory across discovery runs. [[paper]]() · Tools: Cu"
+   },
+   "https://arxiv.org/abs/2603.08127": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "Self-evolving research assistant with six sub-agents for planning, research, coding, debugging, analysis, and writing; persistent memory and reusable skills across CLI/TUI, WebUI, and messaging channe"
+   },
+   "https://arxiv.org/abs/2603.20278": {
+    "first_seen": "2026-12-04",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "University of Waterloo and Texas A&M. EMNLP 2026. Open deep-research training and inference recipe releasing the OpenResearcher-30B-A3B model, 96K agent trajectories, browser tools, and benchmark eval"
+   },
+   "https://arxiv.org/abs/2604.01658": {
+    "first_seen": "2026-12-04",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "COLM 2026. Infrastructure for autoresearch-style experiment loops. Parallel coding agents share findings and reusable skills, while graders evaluate attempts; supports multi-island exploration and mig"
+   },
+   "https://arxiv.org/abs/2605.03042": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "Research workflow skills with independent cross-model review loops, persistent research memory, idea discovery, experiment automation, proof audits, and paper writing; also available as a standalone C"
+   },
+   "https://arxiv.org/abs/2605.10813": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "End-to-end idea-to-paper pipeline with real local or SLURM experiments; Evo mode adapts reusable skills, memory, and routing across research runs. [[paper]]() · Tools: Nine-stage pipeline, Evo skills/"
+   },
+   "https://arxiv.org/abs/2605.20025": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "UNC-Chapel Hill. 23-stage autonomous or human-in-the-loop research pipeline: idea → literature → domain-specific experiments → multi-agent review → LaTeX paper, with six intervention modes. [[paper]]("
+   },
+   "https://arxiv.org/abs/2605.31468": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "Peking University. Memory-centric research system spanning literature review, ideation, experiments, analysis, and writing, with guided method iteration and separate Codex/OpenCode preview branches. ["
+   },
+   "https://arxiv.org/abs/2609.00065": {
+    "first_seen": "2026-12-04",
+    "section": "🔧 Research Skills & Plugin Collections",
+    "text": "177 scientific and research skills covering biology, chemistry, medicine, physics, engineering, Earth science, data analysis, and scientific communication, with reusable guidance for packages, databas"
+   },
+   "https://arxiv.org/abs/2610.00074": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "Local AI co-scientist for literature, data analysis, code execution, figures, and reports, with 177 scientific skills and a hash-chained lab notebook that records executed steps and artifacts. [[paper"
+   },
+   "https://arxiv.org/abs/2610.18933": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "Sakana AI. Treats coding agents as scientists: starting from a `task.md`, they propose ideas, run experiments, and iterate against the task rubric; the pipeline then runs baselines and ablations, a se"
+   },
+   "https://awesome.re": {
+    "first_seen": "2026-12-04",
+    "section": "",
+    "text": ""
+   },
+   "https://github.com/AgentAlphaAGI/Idea2Paper": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "Idea2Paper"
+   },
+   "https://github.com/Aider-AI/aider": {
+    "first_seen": "2026-12-04",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "Aider"
+   },
+   "https://github.com/AkariAsai/OpenScholar": {
+    "first_seen": "2026-12-04",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "OpenScholar"
+   },
+   "https://github.com/Alibaba-NLP/DeepResearch": {
+    "first_seen": "2026-12-04",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "Tongyi DeepResearch"
+   },
+   "https://github.com/DavidZWZ/Awesome-Deep-Research": {
+    "first_seen": "2026-12-04",
+    "section": "📋 Awesome Lists & Surveys",
+    "text": "Awesome-Deep-Research"
+   },
+   "https://github.com/EvoScientist/EvoScientist": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "EvoScientist"
+   },
+   "https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills": {
+    "first_seen": "2026-12-04",
+    "section": "🔧 Research Skills & Plugin Collections",
+    "text": "OpenClaw-Medical-Skills"
+   },
+   "https://github.com/Future-House/paper-qa": {
+    "first_seen": "2026-12-04",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "PaperQA2"
+   },
+   "https://github.com/Future-House/robin": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "Robin"
+   },
+   "https://github.com/Galaxy-Dawn/claude-scholar": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "claude-scholar"
+   },
+   "https://github.com/HKUDS/AI-Researcher": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "AI-Researcher"
+   },
+   "https://github.com/HKUDS/Auto-Deep-Research": {
+    "first_seen": "2026-12-04",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "Auto-Deep-Research"
+   },
+   "https://github.com/HKUDS/ClawTeam": {
+    "first_seen": "2026-12-04",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "ClawTeam"
+   },
+   "https://github.com/HKUDS/DeepCode": {
+    "first_seen": "2026-12-04",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "DeepCode"
+   },
+   "https://github.com/Human-Agent-Society/CORAL": {
+    "first_seen": "2026-12-04",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "CORAL"
+   },
+   "https://github.com/InternScience/InternAgent": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "InternAgent"
+   },
+   "https://github.com/K-Dense-AI/k-dense-byok": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "K-Dense BYOK"
+   },
+   "https://github.com/K-Dense-AI/scientific-agent-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🔧 Research Skills & Plugin Collections",
+    "text": "scientific-agent-skills"
+   },
+   "https://github.com/LearningCircuit/local-deep-research": {
+    "first_seen": "2026-12-04",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "local-deep-research"
+   },
+   "https://github.com/MLSysOps/MLE-agent": {
+    "first_seen": "2026-12-04",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "MLE-agent"
+   },
+   "https://github.com/OpenHands/OpenHands": {
+    "first_seen": "2026-12-04",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "OpenHands"
+   },
+   "https://github.com/OpenRaiser/NanoResearch": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "NanoResearch"
+   },
+   "https://github.com/Orchestra-Research/AI-Research-SKILLs": {
+    "first_seen": "2026-12-04",
+    "section": "🔧 Research Skills & Plugin Collections",
+    "text": "AI-Research-SKILLs"
+   },
+   "https://github.com/PKU-DAIR/AutoSci": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "AutoSci"
+   },
+   "https://github.com/Paper2Poster/Paper2Poster": {
+    "first_seen": "2026-12-04",
+    "section": "✍️ Academic Writing & Communication",
+    "text": "Paper2Poster"
+   },
+   "https://github.com/ResearAI/DeepScientist": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "DeepScientist"
+   },
+   "https://github.com/SWE-agent/SWE-agent": {
+    "first_seen": "2026-12-04",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "SWE-agent"
+   },
+   "https://github.com/SWE-agent/mini-swe-agent": {
+    "first_seen": "2026-12-04",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "mini-swe-agent"
+   },
+   "https://github.com/SakanaAI/AI-Scientist": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "AI-Scientist"
+   },
+   "https://github.com/SakanaAI/AI-Scientist-v2": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "AI-Scientist-v2"
+   },
+   "https://github.com/SakanaAI/AI-Scientist-v3": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "AI-Scientist-v3"
+   },
+   "https://github.com/SamuelSchmidgall/AgentLaboratory": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "Agent Laboratory"
+   },
+   "https://github.com/SkyworkAI/DeepResearchAgent": {
+    "first_seen": "2026-12-04",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "DeepResearchAgent"
+   },
+   "https://github.com/TIGER-AI-Lab/OpenResearcher": {
+    "first_seen": "2026-12-04",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "OpenResearcher"
+   },
+   "https://github.com/Technion-Kishony-lab/data-to-paper": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "data-to-paper"
+   },
+   "https://github.com/WecoAI/aideml": {
+    "first_seen": "2026-12-04",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "AIDE"
+   },
+   "https://github.com/ai4s-research/awesome-ai-for-science": {
+    "first_seen": "2026-12-04",
+    "section": "📋 Awesome Lists & Surveys",
+    "text": "awesome-ai-for-science"
+   },
+   "https://github.com/aiming-lab/AutoResearchClaw": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "AutoResearchClaw"
+   },
+   "https://github.com/assafelovic/gpt-researcher": {
+    "first_seen": "2026-12-04",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "GPT Researcher"
+   },
+   "https://github.com/bytedance/deer-flow": {
+    "first_seen": "2026-12-04",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "DeerFlow"
+   },
+   "https://github.com/dwzhu-pku/PaperBanana": {
+    "first_seen": "2026-12-04",
+    "section": "✍️ Academic Writing & Communication",
+    "text": "PaperBanana"
+   },
+   "https://github.com/going-doer/Paper2Code": {
+    "first_seen": "2026-12-04",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "Paper2Code"
+   },
+   "https://github.com/jmiao24/Paper2Agent": {
+    "first_seen": "2026-12-04",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "Paper2Agent"
+   },
+   "https://github.com/kaixindelele/ChatPaper": {
+    "first_seen": "2026-12-04",
+    "section": "✍️ Academic Writing & Communication",
+    "text": "ChatPaper"
+   },
+   "https://github.com/karpathy/autoresearch": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "autoresearch"
+   },
+   "https://github.com/langchain-ai/open_deep_research": {
+    "first_seen": "2026-12-04",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "Open Deep Research"
+   },
+   "https://github.com/microsoft/RD-Agent": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "RD-Agent"
+   },
+   "https://github.com/nishiwen1214/ChatReviewer": {
+    "first_seen": "2026-12-04",
+    "section": "✍️ Academic Writing & Communication",
+    "text": "ChatReviewer"
+   },
+   "https://github.com/snap-stanford/Biomni": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "Biomni"
+   },
+   "https://github.com/stanford-oval/storm": {
+    "first_seen": "2026-12-04",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "STORM"
+   },
+   "https://github.com/tmgthb/Autonomous-Agents": {
+    "first_seen": "2026-12-04",
+    "section": "📋 Awesome Lists & Surveys",
+    "text": "Autonomous-Agents"
+   },
+   "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "ARIS"
+   },
+   "https://github.com/webfuse-com/awesome-autoresearch": {
+    "first_seen": "2026-12-04",
+    "section": "📋 Awesome Lists & Surveys",
+    "text": "awesome-autoresearch"
+   },
+   "https://github.com/zi-yue-1129/DATAGEN": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "DATAGEN"
+   },
+   "https://www.biorxiv.org/content/10.1101/2025.05.30.656746": {
+    "first_seen": "2026-12-04",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "Stanford. General-purpose biomedical AI agent that autonomously executes research tasks across biology and medicine, combining LLM reasoning, retrieval, and tool/code use. [[paper]]() · Tools: Custom "
+   },
+   "https://www.star-history.com/?repos=karpathy%2Fautoresearch%2CSakanaAI%2FAI-Scientist%2Cmicrosoft%2FRD-Agent%2Caiming-lab%2FAutoResearchClaw%2Ckaixindelele%2FChatPaper%2Csnap-stanford%2FBiomni%2CEvoScientist%2FEvoScientist%2CResearAI%2FDeepScientist%2CInternScience%2FInternAgent%2Cbytedance%2Fdeer-flow%2Cstanford-oval%2Fstorm%2Cassafelovic%2Fgpt-researcher%2CAlibaba-NLP%2FDeepResearch%2CLearningCircuit%2Flocal-deep-research%2CPKU-DAIR%2FAutoSci%2COpenRaiser%2FNanoResearch%2Cgoing-doer%2FPaper2Code%2CFuture-House%2Frobin&type=date": {
+    "first_seen": "2026-12-04",
+    "section": "📈 Star History",
+    "text": "View the interactive Star History chart"
+   }
+  },
+  "pushed_at": "2026-11-30",
+  "stars": 1321,
+  "url": "https://github.com/handsome-rich/Awesome-Auto-Research-Tools"
  },
  "hanlulong/awesome-ai-for-economists": {
   "baseline_date": "2026-12-04",
@@ -2076,43 +5444,48 @@
    },
    "https://github.com/hanlulong/AI-research-setup": {
     "first_seen": "2026-12-04",
-    "section": "Coding Tools for Economists",
-    "text": "**AI-research-setup**"
+    "section": "Awesome AI for Economists [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+    "text": "> [ai-research-setup]:"
+   },
+   "https://github.com/hanlulong/awesome-ai-for-economists/commits/main": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome AI for Economists [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+    "text": ""
    },
    "https://github.com/hanlulong/econ-auto-research": {
     "first_seen": "2026-12-04",
-    "section": "Autonomous Research Agents",
-    "text": "**Econ Auto Research**"
+    "section": "Awesome AI for Economists [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+    "text": "> [econ-auto-research]:"
    },
    "https://github.com/hanlulong/econ-paper-review-skill": {
     "first_seen": "2026-12-04",
-    "section": "Agent Skills for Economists",
-    "text": "**Econ Paper Review Skill**"
+    "section": "Awesome AI for Economists [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+    "text": "> [econ-paper-review-skill]:"
    },
    "https://github.com/hanlulong/econ-slides-skill": {
     "first_seen": "2026-12-04",
-    "section": "Agent Skills for Economists",
-    "text": "**Econ Slides Skill**"
+    "section": "Awesome AI for Economists [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+    "text": "> [econ-slides-skill]:"
    },
    "https://github.com/hanlulong/econ-writing-skill": {
     "first_seen": "2026-12-04",
-    "section": "Agent Skills for Economists",
-    "text": "**Econ Writing Skill**"
+    "section": "Awesome AI for Economists [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+    "text": "> [econ-writing-skill]:"
    },
    "https://github.com/hanlulong/openecon-data": {
     "first_seen": "2026-12-04",
-    "section": "MCP Servers for Economic Data",
-    "text": "**OpenEcon Data**"
+    "section": "Awesome AI for Economists [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+    "text": "> [openecon-data]:"
    },
    "https://github.com/hanlulong/overleaf-sync-now": {
     "first_seen": "2026-12-04",
-    "section": "Academic Writing and LaTeX",
-    "text": "**overleaf-sync-now**"
+    "section": "Awesome AI for Economists [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+    "text": "> [overleaf-sync-now]:"
    },
    "https://github.com/hanlulong/stata-mcp": {
     "first_seen": "2026-12-04",
-    "section": "Coding Tools for Economists",
-    "text": "**Stata-MCP**"
+    "section": "Awesome AI for Economists [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+    "text": "> [stata-mcp]:"
    },
    "https://github.com/hiring-lab/ai-tracker": {
     "first_seen": "2026-12-04",
@@ -2553,6 +5926,11 @@
     "first_seen": "2026-12-04",
     "section": "Spatial, Satellite and Alternative Data",
     "text": "Clay Foundation Model"
+   },
+   "https://makeapullrequest.com": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome AI for Economists [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+    "text": ""
    },
    "https://markusacademy.substack.com/p/ai-for-economic-theorists-and-mathematicians": {
     "first_seen": "2026-12-04",
@@ -3108,6 +6486,11 @@
     "section": "Sports",
     "text": "Trouble with the Curve: Predicting Future MLB Players Using Scouting Reports"
    },
+   "https://arxiv.org/abs/2406.09490": {
+    "first_seen": "2026-12-04",
+    "section": "Media and Text",
+    "text": "Newswire"
+   },
    "https://baseballsavant.mlb.com/statcast_search": {
     "first_seen": "2026-12-04",
     "section": "Sports",
@@ -3622,6 +7005,11 @@
     "first_seen": "2026-12-04",
     "section": "Education",
     "text": "Trends in International Mathematics and Science Study (TIMSS)"
+   },
+   "https://tvnews.stanford.edu/data": {
+    "first_seen": "2026-12-04",
+    "section": "Media and Text",
+    "text": "Stanford’s Cable TV News Analyzer"
    },
    "https://ukdataservice.ac.uk/help/other-data-providers/international-data/national-statistics-institutes": {
     "first_seen": "2026-12-04",
@@ -4222,6 +7610,11 @@
     "first_seen": "2026-12-04",
     "section": "Mobility and Migration",
     "text": "The Radius of Economic Opportunity: Evidence from Migration and Local Labor Markets"
+   },
+   "https://x.com/MelissaLDell/status/1806760404389179483": {
+    "first_seen": "2026-12-04",
+    "section": "Media and Text",
+    "text": "Newswire"
    }
   },
   "pushed_at": "2026-12-01",
