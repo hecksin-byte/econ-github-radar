@@ -19,6 +19,9 @@
  "watch": [
   "toddrjones/datasets",
   "hanlulong/awesome-ai-for-economists",
-  "antontarasenko/awesome-economics"
+  "antontarasenko/awesome-economics",
+  "brycewang-stanford/Auto-Empirical-Research-Skills",
+  "brycewang-stanford/Awesome-Journal-Skills",
+  "brycewang-stanford/lit-review-agent-tools"
  ]
 }
