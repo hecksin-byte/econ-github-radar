@@ -22,6 +22,7 @@ from xml.sax.saxutils import escape
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "docs" / "data"
 API = "https://api.github.com"
+KST = dt.timezone(dt.timedelta(hours=9))
 
 MD_LINK = re.compile(r"(?<!!)\[([^\[\]]*)\]\((https?://[^)\s]+)\)")
 HTML_LINK = re.compile(r"<a\s[^>]*href=\"(https?://[^\"]+)\"[^>]*>(.*?)</a>", re.I | re.S)
@@ -161,7 +162,7 @@ def build_feed(repos, watch, site, limit=100):
     items.sort(key=lambda i: (i[0], i[1]), reverse=True)
 
     def pub(day):
-        return email.utils.format_datetime(dt.datetime.fromisoformat(day).replace(tzinfo=dt.timezone.utc))
+        return email.utils.format_datetime(dt.datetime.fromisoformat(day).replace(tzinfo=KST))
 
     out = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0"><channel>',
            "<title>Econ GitHub Radar</title>", f"<link>{escape(site)}</link>",
@@ -251,9 +252,16 @@ def run_watch(cfg, watch, today, errors):
         watch[name] = entry
 
 
+def today_kst(now=None):
+    """Return the Seoul calendar date for the current time or an aware datetime."""
+    if now is None:
+        now = dt.datetime.now(KST)
+    return now.astimezone(KST).date().isoformat()
+
+
 def main():
     cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
-    today = dt.date.today().isoformat()
+    today = today_kst()
     errors = []
     repos = load("repos.json", {})
     watch = load("watch.json", {})

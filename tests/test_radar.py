@@ -1,3 +1,4 @@
+import datetime as dt
 import unittest
 
 import radar
@@ -109,6 +110,14 @@ class Retry(unittest.TestCase):
         slept.assert_called_once()
 
 
+class RunDate(unittest.TestCase):
+    def test_scheduled_run_is_the_day_after_the_baseline_in_seoul(self):
+        baseline = dt.datetime(2026, 12, 4, 2, 57, tzinfo=dt.timezone.utc)
+        scheduled = dt.datetime(2026, 12, 4, 21, 17, tzinfo=dt.timezone.utc)
+        self.assertEqual(radar.today_kst(baseline), "2026-12-04")
+        self.assertEqual(radar.today_kst(scheduled), "2026-12-05")
+
+
 class MergeLinks(unittest.TestCase):
     def test_first_run_is_baseline(self):
         entry = radar.merge_watch(None, {"https://a": {"text": "a", "section": "S"}}, "2026-12-04")
@@ -185,6 +194,7 @@ class Feed(unittest.TestCase):
         self.assertIn("<title>[새 저장소] o/r</title>", xml)
         self.assertIn("econ &amp; data", xml)
         self.assertIn("<title>[a/list › Labor] New data</title>", xml)
+        self.assertIn("<pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>", xml)
         self.assertNotIn("https://old", xml)
         self.assertLess(xml.index("New data"), xml.index("o/r"))  # newest first
 
