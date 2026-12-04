@@ -143,6 +143,36 @@ class MergeRepos(unittest.TestCase):
         self.assertEqual(r["queries"], ["topic:economics", "economists in:description"])
 
 
+class Hidden(unittest.TestCase):
+    def repos(self):
+        return {
+            "a/nba": {"queries": ["topic:econometrics"], "description": "basketball"},
+            "b/mag": {"queries": ["economists in:name,description"], "description": "The Economist reader"},
+            "c/mag2": {"queries": ["economists in:name,description", "topic:economics"],
+                       "description": "The Economist data"},
+            "d/ok": {"queries": ["economists in:name,description"], "description": "tools for economists"},
+        }
+
+    def test_hide_list_and_magazine_rule(self):
+        repos = self.repos()
+        radar.mark_hidden(repos, ["A/NBA"])
+        self.assertTrue(repos["a/nba"]["hidden"])
+        self.assertTrue(repos["b/mag"]["hidden"])     # keyword-only hit naming the magazine
+        self.assertFalse(repos["c/mag2"]["hidden"])   # also found by a topic query: keep
+        self.assertFalse(repos["d/ok"]["hidden"])
+
+    def test_unhiding_when_removed_from_list(self):
+        repos = self.repos()
+        radar.mark_hidden(repos, ["a/nba"])
+        radar.mark_hidden(repos, [])
+        self.assertFalse(repos["a/nba"]["hidden"])
+
+    def test_feed_skips_hidden(self):
+        repos = {"o/r": {"url": "u", "description": "d", "stars": 7, "topics": [], "first_seen": "2026-12-04",
+                         "created_at": "2026-12-01", "hidden": True}}
+        self.assertNotIn("o/r", radar.build_feed(repos, {}, "https://x/"))
+
+
 class Feed(unittest.TestCase):
     def test_feed_has_new_repos_and_new_links_but_not_baseline_links(self):
         repos = {"o/r": {"url": "https://github.com/o/r", "description": "econ & data", "stars": 7,

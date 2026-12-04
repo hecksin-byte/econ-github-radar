@@ -1,0 +1,682 @@
+[
+ {
+  "url": "http://ocw.mit.edu/courses/economics",
+  "title": "MIT OCW Economics",
+  "note": "Over 100 courses covering all major fields of economics. Courses include prerequisites, recommended textbooks, lecture slides, and assignments. Undergraduate and graduate programs.",
+  "category": "Studying › Courses",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://www.khanacademy.org/economics-finance-domain",
+  "title": "Khan Academy: Economics",
+  "note": "Elementary topics.",
+  "category": "Studying › Courses",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://cse.google.com/cse/publicurl?cx=002720237717066476899:e55ib8o11ka",
+  "title": "Academic Search",
+  "note": "Search across `.edu` and other educational domains. These materials are more reliable than the big Internet.",
+  "category": "Studying › Useful Materials",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://economics.stackexchange.com/questions/35/what-are-the-foundational-equations-of-economics",
+  "title": "Foundational Equations of Economics",
+  "note": "These equations show principles behind \"thinking like an economist\". Graduate textbooks put these equiations in context.",
+  "category": "Studying › Useful Materials",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://www.igmchicago.org/igm-economic-experts-panel",
+  "title": "IGM Economic Experts Panel",
+  "note": "Top economists reflect on policy-related issues. Some answers contain useful details.",
+  "category": "Studying › Useful Materials",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://rfe.org",
+  "title": "AEA Resources for Economists",
+  "note": "A list of useful links maintained by the American Economic Association.",
+  "category": "Studying › Useful Materials",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://repec.org",
+  "title": "RePEc",
+  "note": "Web services for economic researchers: bibliography, blog aggregator, new working papers, software.",
+  "category": "Research › Portals",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://research.stlouisfed.org/resources.html",
+  "title": "Federal Reserve Bank of St. Louis: Web Services",
+  "note": "A list of helpful services.",
+  "category": "Research › Portals",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://ideas.repec.org",
+  "title": "IDEAS RePEc",
+  "note": "The largest database of economics publications (2,000,000 items). Searching through papers is easier with Google: ``site:ideas.repec.org <search term>``. Index sources mentioned below.",
+  "category": "Research › Articles and Working Papers",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://nber.org/papers.html",
+  "title": "NBER",
+  "note": "Working papers by major researchers. Many of these papers get published in peer-reviewed journal.",
+  "category": "Research › Articles and Working Papers",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://ssrn.com/en/index.cfm/ern",
+  "title": "SSRN Economics",
+  "note": "Working papers, no journal publications.",
+  "category": "Research › Articles and Working Papers",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://scholar.google.com",
+  "title": "Google Scholar",
+  "note": "Searching academic literature in general. Features author pages and citation counters. If you look for economic writings only, IDEAS would be more powerful.",
+  "category": "Research › Articles and Working Papers",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://research.stlouisfed.org/fred2",
+  "title": "FRED2",
+  "note": "380,000 (macro) time series from 80 sources. Supports plugins for importing data into Excel, Stata, R, and others. Has a mobile app.",
+  "category": "Research › Data",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://data.worldbank.org",
+  "title": "World Bank Data",
+  "note": "International macro time series. Has data import plugins.",
+  "category": "Research › Data",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://www.imf.org/en/Data",
+  "title": "IMF Data",
+  "note": "The standard reference for macro data.",
+  "category": "Research › Data",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://www.quandl.com",
+  "title": "Quandl",
+  "note": "Aggregate financial and economic data from multiple sources. Some data vendors sell their data via this service. Good integration with statistical software.",
+  "category": "Research › Data",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://sites.google.com/site/medevecon/devecondata",
+  "title": "MEDevEcon",
+  "note": "Data related to development economics.",
+  "category": "Research › Data",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://sites.google.com/site/davesmant/various/data-sets-sources",
+  "title": "Monetary Economics: Data Sources",
+  "note": "Overview of macro data sources.",
+  "category": "Research › Data",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://cse.google.com/cse/publicurl?cx=002720237717066476899:v2wv26idk7m",
+  "title": "Dataset Search Engine",
+  "note": "Google-based search over 200 data sources, including those mentioned here. You can use Google [search operators](http://www.googleguide.com/advanced_operators_reference.html) here.",
+  "category": "Research › Data",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://opendata.stackexchange.com",
+  "title": "StackExchange Open Data",
+  "note": "If you haven't found the data you were looking for, you can ask it here.",
+  "category": "Research › Data",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://www.reddit.com/r/datasets",
+  "title": "Reddit /r/datasets",
+  "note": "One more place to request datasets.",
+  "category": "Research › Data",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://www.latex-project.org",
+  "title": "LaTeX",
+  "note": "Economists write in LaTeX because it handles mathematics and references better than Word or LibreOffice. If you write regularly, LaTeX is worth learning.",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://www.ctan.org/pkg/beamer?lang=en",
+  "title": "Beamer",
+  "note": "A LaTeX class for presentations.",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://www.texample.net/tikz/examples",
+  "title": "TikZ",
+  "note": "An extension for drawing graphs. A [how-to](http://cremeronline.com/LaTeX/minimaltikz.pdf) and a [manual](http://www.texample.net/media/pgf/builds/pgfmanualCVS2012-11-04.pdf).",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://www.lyx.org",
+  "title": "LyX",
+  "note": "A free and simple editor for LaTeX.",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://www.zotero.org",
+  "title": "Zotero",
+  "note": "Bibliography management. Also install (a) Zotero browser plugin to import papers from RePEc to your library; (b) Zotero-LyX plugin to cite literature easily.",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://git-scm.com/downloads",
+  "title": "Git",
+  "note": "A version control system. Useful if you want to revert changes done months ago or collaborate with other authors. DropBox also has version control, but Git is more explicit. A [short intro](http://rogerdudler.github.io/git-guide/). Or use [GitHub Desktop](https://desktop.github.com/) if you like it simple.",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://www.mendeley.com",
+  "title": "Mendeley",
+  "note": "Bibliography management. Support synchronization on multiple plateforms: Mac, Windows, Ipad, Phone...",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://www.stata.com",
+  "title": "Stata",
+  "note": "An industry standard for statistical computations in economics. Free alternatives:",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://ipython.org",
+  "title": "IPython",
+  "note": "A Python-based environment. Econometric analysis is done with free packages: statsmodels, SciPy, NumPy, pandas.",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://www.rstudio.com",
+  "title": "RStudio",
+  "note": "An R-based environment. R is the standard language among statisticians, so the R repositories often contain specialized libraries not available in other languages.",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://www.mathworks.com/products/matlab",
+  "title": "Matlab",
+  "note": "An industry standard for modeling and numerical optimization in economics. Free alternatives:",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://www.gnu.org/software/octave",
+  "title": "Octave",
+  "note": "",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://julialang.org",
+  "title": "Julia",
+  "note": "High-level dynamic programming language designed to address the needs of high-performance numerical analysis and computational science.",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://www.wolfram.com/mathematica",
+  "title": "Mathematica",
+  "note": "Symbolic computations. Free alternative",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://www.sagemath.org",
+  "title": "Sage",
+  "note": "",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://julialang.org",
+  "title": "Julia",
+  "note": "An open source scientific computing softerware.",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com",
+  "title": "GitHub",
+  "note": "A repository for code and data. Publishing research here is not a common practice, but it's more convenient that alternatives (university home page, DropBox, etc.).",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://pages.github.com",
+  "title": "GitHub Pages",
+  "note": "Simple static websites.",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://git-lfs.github.com",
+  "title": "GitHub LFS",
+  "note": "Large file storage.",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://ipython.org",
+  "title": "IPython Notebooks",
+  "note": "An interactive alternative to LaTeX and Word. See examples how notebooks look like in [data-science-ipython-notebooks](https://github.com/donnemartin/data-science-ipython-notebooks) and [the gallery](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks).",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://economics.stackexchange.com/questions/5853/most-common-programs-used-by-economists",
+  "title": "Most common programs used by Economists",
+  "note": "A community-managed list of common software.",
+  "category": "Research › Software",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://stats.stackexchange.com/questions/2910/how-to-efficiently-manage-a-statistical-analysis-project",
+  "title": "How to efficiently manage a statistical analysis project?",
+  "note": "",
+  "category": "Research › Useful Materials",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://ideas.repec.org/top/top.person.all.html",
+  "title": "Top Authors",
+  "note": "",
+  "category": "Research › Useful Materials",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://ideas.repec.org/top/top.inst.nbcites.html",
+  "title": "Economic Institutions",
+  "note": "",
+  "category": "Research › Useful Materials",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://ideas.repec.org/top/top.item.nbcites.html",
+  "title": "Research Items",
+  "note": "",
+  "category": "Research › Useful Materials",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://logec.repec.org/scripts/itemstat.pf?type=redif-software",
+  "title": "Software Items",
+  "note": "",
+  "category": "Research › Useful Materials",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://econacademics.org",
+  "title": "EconAcademics.org",
+  "note": "",
+  "category": "Discussions",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://economistsview.typepad.com",
+  "title": "Economist's View",
+  "note": "Mark Thoma",
+  "category": "Discussions",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://delong.typepad.com",
+  "title": "Grasping Reality",
+  "note": "Brad DeLong",
+  "category": "Discussions",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://marginalrevolution.com",
+  "title": "Marginal Revolution",
+  "note": "Tyler Cowen and Alex Tabarrok",
+  "category": "Discussions",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://www.voxeu.org",
+  "title": "VOX CEPR",
+  "note": "Members of CEPR",
+  "category": "Discussions",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://cse.google.com/cse/publicurl?cx=002720237717066476899:i_zfef5fawa",
+  "title": "Economics Blog Search",
+  "note": "A Google-based search service for aforementioned blogs.",
+  "category": "Discussions",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://www.aeaweb.org/rfe/showCat.php?cat_id=96",
+  "title": "AEA Blog Directory",
+  "note": "The list of major economic blogs.",
+  "category": "Discussions",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://economics.stackexchange.com",
+  "title": "StackExchange Economics",
+  "note": "A Q&A website where you can ask and answer questions.",
+  "category": "Discussions",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://www.reddit.com/r/GoodEconomics",
+  "title": "/r/GoodEconomics/",
+  "note": "Selected pieces on economic issues.",
+  "category": "Discussions",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://www.reddit.com/r/EconPapers",
+  "title": "/r/EconPapers/",
+  "note": "Discussing economic papers.",
+  "category": "Discussions",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://discord.gg/n9V7hjNtPV",
+  "title": "Academic Economics",
+  "note": "A community with rooms to discuss economics and help members with exercises",
+  "category": "Discussions",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://www.topuniversities.com/university-rankings/university-subject-rankings/2016/economics-econometrics#sorting=rank+region=+country=+faculty=+stars=false+search=",
+  "title": "QS World University Rankings by Subject 2016 - Economics & Econometrics",
+  "note": "",
+  "category": "Career › Undergraduate",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://www.aeaweb.org/joe",
+  "title": "Job Openings for Economists",
+  "note": "The job board by the American Economic Association.",
+  "category": "Career › Faculty",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://econjobmarket.org/positions",
+  "title": "Econ Jobs Postings",
+  "note": "List of academic job openings.",
+  "category": "Career › Faculty",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/davidrpugh",
+  "title": "davidrpugh",
+  "note": "Institute for New Economic Thinking, Oxford Martin School; Oxford Mathematical Institute, Oxford, UK.",
+  "category": "Economics on GitHub › Economists",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/gboehl",
+  "title": "gboehl",
+  "note": "Universität Bonn, Bonn, Germany.",
+  "category": "Economics on GitHub › Economists",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/hmgaudecker",
+  "title": "hmgaudecker",
+  "note": "Universität Bonn, Bonn, Germany.",
+  "category": "Economics on GitHub › Economists",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/jesusfv",
+  "title": "jesusfv",
+  "note": "",
+  "category": "Economics on GitHub › Economists",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/jstac",
+  "title": "jstac",
+  "note": "Australian National University, Canberra, Australia.",
+  "category": "Economics on GitHub › Economists",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/mwt",
+  "title": "mwt",
+  "note": "Northwestern University, USA",
+  "category": "Economics on GitHub › Economists",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/nathanlane",
+  "title": "nathanlane",
+  "note": "Institute for International Economic Studies, Stockholm, Sweden.",
+  "category": "Economics on GitHub › Economists",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/nealbob",
+  "title": "nealbob",
+  "note": "Australian National University, Canberra, Australia.",
+  "category": "Economics on GitHub › Economists",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/robertdkirkby",
+  "title": "robertdkirkby",
+  "note": "",
+  "category": "Economics on GitHub › Economists",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/trickvi",
+  "title": "trickvi",
+  "note": "Hagstofa Íslands, Iceland.",
+  "category": "Economics on GitHub › Economists",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/EconForge",
+  "title": "EconForge",
+  "note": "Team around Pablo Winant providing packages to solve economic models.",
+  "category": "Economics on GitHub › Projects",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/philschatz/economics-book",
+  "title": "economics-book",
+  "note": "Economics Textbook (Openstax).",
+  "category": "Economics on GitHub › Projects",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/gboehl/econpizza",
+  "title": "econpizza",
+  "note": "Toolbox to solve and simulate nonlinear models with heterogeneous agents.",
+  "category": "Economics on GitHub › Projects",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/rsvp/fecon235",
+  "title": "fecon235",
+  "note": "Computational tools for financial economics, Python code base and tutorials using Jupyter notebooks, includes data retrieval, graphics, and optimization.",
+  "category": "Economics on GitHub › Projects",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/gboehl/macro_puzzles",
+  "title": "macro_puzzles",
+  "note": "A list of puzzles in macroeconomics.",
+  "category": "Economics on GitHub › Projects",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/gboehl/pydsge",
+  "title": "pydsge",
+  "note": "Tools to solve, filter, and estimate DSGE models with occasionally binding constraints.",
+  "category": "Economics on GitHub › Projects",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/davidrpugh/pyeconomics",
+  "title": "pyeconomics",
+  "note": "Computational economics in Python.",
+  "category": "Economics on GitHub › Projects",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/QuantEcon",
+  "title": "QuantEcon",
+  "note": "A library for quantitative economics.",
+  "category": "Economics on GitHub › Projects",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/jstac/quantecon_nyu_2016",
+  "title": "quantecon_nyu_2016",
+  "note": "Topics in Computational Economics",
+  "category": "Economics on GitHub › Projects",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/vfitoolkit",
+  "title": "VFI Toolkit",
+  "note": "Matlab toolkit for Value Function Iteration on GPU.",
+  "category": "Economics on GitHub › Projects",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://github.com/davidrpugh/zice-2014",
+  "title": "zice-2014",
+  "note": "Course materials for Zurich Initiative for Computational Economics (ZICE) 2014.",
+  "category": "Economics on GitHub › Projects",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://devecondata.blogspot.com",
+  "title": "Deveconodata Blogspot",
+  "note": "Development economics datasets. Updated regularly.",
+  "category": "Links Sent by Readers",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "http://economics-games.com",
+  "title": "Economics Games",
+  "note": "Free online classroom games for teaching economics.",
+  "category": "Links Sent by Readers",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ },
+ {
+  "url": "https://www.intelligenteconomist.com/top-economics-blogs-2016",
+  "title": "Top 100 Economics Blogs",
+  "note": "Links to popular economics blogs, with brief descriptions.",
+  "category": "Links Sent by Readers",
+  "source": "antontarasenko/awesome-economics (CC0 1.0)",
+  "added": "2026-12-04"
+ }
+]

@@ -16,7 +16,12 @@
 | `docs/feed.xml` | RSS 피드: https://hecksin-byte.github.io/econ-github-radar/feed.xml |
 | `.github/workflows/radar.yml` | 매일 06:17 KST 실행 |
 
+- **추천 목록**: 사용자가 승인한 항목만 모은 목록(`docs/curated.json`). 첫 씨앗은 `antontarasenko/awesome-economics`(CC0 1.0)에서 2026-12-04에 살아 있던 링크 85개다.
+
 ## 바꾸는 법
+
+- 관련 없는 저장소를 숨기려면 `config.json`의 `hide`에 `owner/repo`를 한 줄 더합니다. 키워드 검색으로만 잡힌 저장소 가운데 The Economist·magazine이 이름이나 설명에 든 것은 자동으로 숨깁니다.
+- 추천 목록에 넣으려면 사이트에서 `추천에 추가`를 누릅니다. 줄이 복사되고 GitHub 편집기가 열리면, 마지막 `]` 바로 앞에 붙여 넣고 `note`에 한 줄 설명을 쓴 뒤 커밋합니다.
 
 - 검색어나 감시 목록을 바꾸려면 `config.json`을 고쳐 커밋합니다. 다음 실행부터 반영됩니다.
 - 바로 돌리려면 Actions 탭에서 `daily radar` → `Run workflow`를 누릅니다.

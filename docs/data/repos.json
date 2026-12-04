@@ -3,6 +3,7 @@
   "created_at": "2026-09-06",
   "description": "R package for evaluating continuous predictions and their quantified uncertainty using complementary performance metrics and diagnostic visualisations, including Taylor, solar, and target diagrams.",
   "first_seen": "2026-12-04",
+  "hidden": true,
   "language": "R",
   "pushed_at": "2026-09-21",
   "queries": [
@@ -27,6 +28,7 @@
   "created_at": "2026-09-30",
   "description": "Global App Store Price Index & Regional Subscription Pricing Dataset",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "",
   "pushed_at": "2026-09-30",
   "queries": [
@@ -52,6 +54,7 @@
   "created_at": "2026-09-09",
   "description": "calibre recipe for The Economist that fetches through your own Chromium over the DevTools Protocol",
   "first_seen": "2026-12-04",
+  "hidden": true,
   "language": "Python",
   "pushed_at": "2026-11-25",
   "queries": [
@@ -65,6 +68,7 @@
   "created_at": "2026-09-26",
   "description": "EconR is a developing R package for econometric estimation with a consistent interface and model-specific missing-data handling.",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "R",
   "pushed_at": "2026-11-27",
   "queries": [
@@ -84,6 +88,7 @@
   "created_at": "2026-09-14",
   "description": "Economic theory and the algorithms that solve economic models, formalised in Lean 4 against Mathlib",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "Lean",
   "pushed_at": "2026-12-02",
   "queries": [
@@ -101,6 +106,7 @@
   "created_at": "2026-10-08",
   "description": "A Dynamic Wikidata-Based Historical War Dataset",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "Python",
   "pushed_at": "2026-10-22",
   "queries": [
@@ -127,6 +133,7 @@
   "created_at": "2026-12-01",
   "description": "Benchmark for LLM agents on causal inference for antimicrobial stewardship programs: survival analysis, staggered difference-in-differences, heterogeneous treatment effects and mixed models on synthetic hospital data with known ground truth. Six Gemini models compared.",
   "first_seen": "2026-12-04",
+  "hidden": true,
   "language": "Python",
   "pushed_at": "2026-12-01",
   "queries": [
@@ -155,6 +162,7 @@
   "created_at": "2026-11-02",
   "description": "A CLI that gives AI agents market data from free public sources: prices, dollar liquidity, swap spreads, positioning, options gamma, prediction-market odds and news, as compact text.",
   "first_seen": "2026-12-04",
+  "hidden": true,
   "language": "Rust",
   "pushed_at": "2026-12-04",
   "queries": [
@@ -181,6 +189,7 @@
   "created_at": "2026-09-03",
   "description": "How fast can a coding agent p-hack? Measured: on known-zero data, realistic searches manufacture p<.05 on 33-97% of null draws, in ~1 second each. Instrumented specification-search engine + 11 Claude Code skills for econometric designs; every search leaves a verifiable ledger and an honest p-value. Research and teaching use only.",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "Python",
   "pushed_at": "2026-12-02",
   "queries": [
@@ -204,6 +213,7 @@
   "created_at": "2026-10-30",
   "description": "Chained difference-in-differences for complete and incomplete panels (R version)",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "R",
   "pushed_at": "2026-11-24",
   "queries": [
@@ -224,6 +234,7 @@
   "created_at": "2026-09-23",
   "description": "Source code for the first half of Econometrics I, taught at FGV in 2026 by Raul Riva.",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "JavaScript",
   "pushed_at": "2026-11-12",
   "queries": [
@@ -241,6 +252,7 @@
   "created_at": "2026-10-19",
   "description": "When do LLM digital twins beat supervised models on survey answers that move with external conditions? Preregistered first study: Llama 3.1 8B on the Michigan Surveys of Consumers.",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "Jupyter Notebook",
   "pushed_at": "2026-11-23",
   "queries": [
@@ -265,6 +277,7 @@
   "created_at": "2026-09-01",
   "description": "Sample chapters and code (MATLAB, R, Python) for 'Bayesian Macroeconometrics: Methods and Applications' by Joshua Chan (Chapman & Hall/CRC, 2027)",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "R",
   "pushed_at": "2026-11-30",
   "queries": [
@@ -293,6 +306,7 @@
   "created_at": "2026-11-19",
   "description": "Replication code and evaluation data for 'Can a Language Model Write Like an Economist?' (31-page working paper, Dec 2026)",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "Python",
   "pushed_at": "2026-12-01",
   "queries": [
@@ -314,6 +328,7 @@
   "created_at": "2026-09-18",
   "description": "Record linkage for economists: write the match rule in plain English, get a probability per pair, audit it, cite it. Python, CLI, Stata and R.",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "Python",
   "pushed_at": "2026-10-18",
   "queries": [
@@ -334,6 +349,7 @@
   "created_at": "2026-09-05",
   "description": "Learn causal inference by changing the world. Guided lessons and a sandbox with confounders, mediators, colliders, and six estimators, live in the browser",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "JavaScript",
   "pushed_at": "2026-12-03",
   "queries": [
@@ -366,6 +382,7 @@
   "created_at": "2026-10-28",
   "description": "High-performance, memory-safe, and open-source statistical analysis package in 100% pure Safe Rust",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "Rust",
   "pushed_at": "2026-12-02",
   "queries": [
@@ -396,6 +413,7 @@
   "created_at": "2026-08-24",
   "description": "Measured rules data behind NBA 2K27's MyPLAYER builder: attribute ceilings, overall-rating pricing, badge requirements and token economics, cap-breaker gains, takeover predicates, and the animation glossary. Captured by calling the game's own rules engine.",
   "first_seen": "2026-12-04",
+  "hidden": true,
   "language": "",
   "pushed_at": "2026-08-26",
   "queries": [
@@ -416,6 +434,7 @@
   "created_at": "2026-08-24",
   "description": "One day-by-day calendar merging US macro releases (FRED) and S&P 500 / Nasdaq-100 earnings (NASDAQ), ranked by impact.",
   "first_seen": "2026-12-04",
+  "hidden": true,
   "language": "TypeScript",
   "pushed_at": "2026-09-25",
   "queries": [
@@ -436,6 +455,7 @@
   "created_at": "2026-10-28",
   "description": "Weekly materials for the Dicle University course Machine Learning in Economics and Finance: slides, lecture videos and code. Course taught in Turkish.",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "Jupyter Notebook",
   "pushed_at": "2026-11-17",
   "queries": [
@@ -456,6 +476,7 @@
   "created_at": "2026-10-29",
   "description": "Course: Econometric Methods for Macroeconomics",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "Jupyter Notebook",
   "pushed_at": "2026-10-30",
   "queries": [
@@ -479,6 +500,7 @@
   "created_at": "2026-11-22",
   "description": "Free, open-source market research terminal that runs on your own PC: 28 dashboards across equities, options, rates, credit, FX, commodities and macro, built on the OpenBB Platform",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "Python",
   "pushed_at": "2026-12-04",
   "queries": [
@@ -505,6 +527,7 @@
   "created_at": "2026-08-25",
   "description": "Validate longitudinal dataset as what it claims to be. Entity-key verification, leakage detection, cumulative-counter traps and naive baselines, as a library, a CLI and a CI gate.",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "Python",
   "pushed_at": "2026-11-29",
   "queries": [
@@ -539,6 +562,7 @@
   "created_at": "2026-11-01",
   "description": "Economic modeling studio: 157 specialist agents and 114 skills for gap, DSGE, CGE, trade, climate and other econometric models. Also lets you work with each model as a plug-and-play lego set.",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "Python",
   "pushed_at": "2026-12-02",
   "queries": [
@@ -569,6 +593,7 @@
   "created_at": "2026-10-09",
   "description": "Free datasets for economics and social science research: 150+ curated sources on crime, census, education, health, time use, sports, demography, labor economics, economic history, weather, crashes, and more.",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "",
   "pushed_at": "2026-12-01",
   "queries": [
@@ -579,7 +604,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 683,
+  "stars": 682,
   "topics": [
    "applied-microeconomics",
    "awesome-list",
@@ -608,6 +633,7 @@
   "created_at": "2026-11-07",
   "description": "Out-of-sample probabilistic forecasting of armed conflicts, currency crises & banking crises across 174 countries (EN / RU) · Селдон: прогноз войн и кризисов",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "Jupyter Notebook",
   "pushed_at": "2026-11-14",
   "queries": [
@@ -642,6 +668,7 @@
   "created_at": "2026-09-02",
   "description": "Interactive macroeconomic time-series analytics engine and CAGR benchmarking platform powered by Streamlit, Plotly, and World Bank data.",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "Python",
   "pushed_at": "2026-10-14",
   "queries": [
@@ -663,6 +690,7 @@
   "created_at": "2026-10-12",
   "description": "PIET + CoBrA — a free, offline, Stata-syntax-compatible econometrics tool (GPL-3.0-or-later): desktop app + C++ engine",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "C++",
   "pushed_at": "2026-12-03",
   "queries": [
@@ -681,6 +709,7 @@
   "created_at": "2026-10-30",
   "description": "Computational Economics: a free Python course on market power. Moment matching, one oligopoly economy, estimation, parallel and GPU computing. Every unit runs in Google Colab.",
   "first_seen": "2026-12-04",
+  "hidden": false,
   "language": "Python",
   "pushed_at": "2026-11-20",
   "queries": [

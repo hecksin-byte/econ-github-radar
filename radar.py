@@ -127,10 +127,29 @@ def merge_repo(repos, item, query, today):
     return repos
 
 
+KEYWORD_QUERIES = {"economists in:name,description", "economics data in:name,description"}
+MAGAZINE = re.compile(r"the economist\b|magazine", re.I)
+
+
+def mark_hidden(repos, hide):
+    """Flag repos to leave out of the page and feed. They stay in repos.json so they are not re-added.
+
+    Hidden: names in config "hide", and repos found only by keyword queries whose name or
+    description mentions the magazine (The Economist).
+    """
+    hide = {h.casefold() for h in hide}
+    for name, r in repos.items():
+        keyword_only = not set(r["queries"]) - KEYWORD_QUERIES
+        r["hidden"] = name.casefold() in hide or (
+            keyword_only and bool(MAGAZINE.search(name + " " + r["description"])))
+
+
 def build_feed(repos, watch, site, limit=100):
     """RSS 2.0 feed of new repositories and links added to watched lists after their baseline."""
     items = []
     for name, r in repos.items():
+        if r.get("hidden"):
+            continue
         items.append((r["first_seen"], f"[새 저장소] {name}", r["url"], f"repo:{name}",
                       f"★ {r['stars']} · 만든 날 {r['created_at']} · {r['description']}"))
     for name, w in watch.items():
@@ -239,6 +258,7 @@ def main():
     repos = load("repos.json", {})
     watch = load("watch.json", {})
     hits = run_search(cfg, repos, today, errors)
+    mark_hidden(repos, cfg.get("hide", []))
     run_watch(cfg, watch, today, errors)
     save("repos.json", repos)
     save("watch.json", watch)

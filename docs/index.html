@@ -32,6 +32,10 @@
   .new { color:var(--new); font-weight:600; font-size:12px; margin-left:6px; }
   .removed { opacity:.6; text-decoration: line-through; }
   .empty { color:var(--muted); padding:24px 0; }
+  .add { float:right; font:inherit; font-size:12px; color:var(--muted); background:none; border:1px solid var(--line); border-radius:6px; padding:1px 8px; cursor:pointer; }
+  .add:hover { color:var(--accent); border-color:var(--accent); }
+  h2.cat { font-size:14px; color:var(--muted); font-weight:600; margin:20px 0 8px; }
+  .toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); max-width:90vw; background:var(--fg); color:var(--bg); padding:10px 14px; border-radius:8px; font-size:13px; }
   footer { color:var(--muted); font-size:13px; margin-top:32px; }
   footer a { color: var(--accent); }
 </style>
@@ -44,6 +48,7 @@
     <button role="tab" data-tab="repos" aria-selected="true">새 저장소</button>
     <button role="tab" data-tab="links" aria-selected="false">목록에 추가된 항목</button>
     <button role="tab" data-tab="watch" aria-selected="false">감시 목록</button>
+    <button role="tab" data-tab="curated" aria-selected="false">추천 목록</button>
   </nav>
   <div class="tools">
     <input id="q" type="search" placeholder="이름·설명·주제로 거르기">
@@ -73,13 +78,47 @@ let D = null, tab = "repos";
 function daysAgo(n) { const d = new Date(); d.setDate(d.getDate() - n); return d.toISOString().slice(0, 10); }
 function matches(text, q) { return !q || text.toLowerCase().includes(q); }
 
+const EDIT_URL = "https://github.com/hecksin-byte/econ-github-radar/edit/main/docs/curated.json";
+let PENDING = [];
+
+function addButton(entry) {
+  PENDING.push(entry);
+  return `<button class="add" data-i="${PENDING.length - 1}" title="추천 목록에 넣을 줄을 복사하고 GitHub 편집기를 엽니다">추천에 추가</button>`;
+}
+
+function curate(entry) {
+  const line = ",\n " + JSON.stringify({ ...entry, added: new Date().toISOString().slice(0, 10) });
+  navigator.clipboard.writeText(line).then(() => {
+    const t = document.createElement("div");
+    t.className = "toast";
+    t.textContent = "복사했습니다. 열린 편집기에서 마지막 ] 바로 앞에 붙여 넣고, note에 한 줄 설명을 쓴 뒤 Commit 하세요.";
+    document.body.appendChild(t);
+    setTimeout(() => t.remove(), 6000);
+    window.open(EDIT_URL, "_blank", "noopener");
+  });
+}
+
+function renderCurated(q) {
+  const rows = D.curated.filter(c => matches([c.url, c.title, c.note, c.category].join(" "), q));
+  $("#count").textContent = `${rows.length}개 항목 (사용자가 승인한 목록, 첫 씨앗: ${esc(D.curated[0]?.source || "")})`;
+  const groups = {};
+  rows.forEach(c => (groups[c.category || "기타"] ||= []).push(c));
+  return Object.entries(groups).map(([cat, items]) => `<h2 class="cat">${esc(cat)}</h2>` + items.map(c => `
+    <div class="item">
+      <a class="name" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>
+      ${c.note ? `<div class="desc">${esc(c.note)}</div>` : ""}
+      <div class="meta">추가 ${esc(c.added)} · 출처 ${esc(c.source)}</div>
+    </div>`).join("")).join("");
+}
+
 function renderRepos(q, since, sort) {
   const rows = Object.entries(D.repos)
-    .filter(([n, r]) => r.created_at >= since && matches([n, r.description, r.topics.join(" "), r.language].join(" "), q))
+    .filter(([n, r]) => !r.hidden && r.created_at >= since && matches([n, r.description, r.topics.join(" "), r.language].join(" "), q))
     .sort((a, b) => sort === "stars" ? b[1].stars - a[1].stars : b[1].created_at.localeCompare(a[1].created_at) || b[1].stars - a[1].stars);
   $("#count").textContent = `${rows.length}개 저장소 (만든 날짜 기준, 별 ${D.meta.min_stars}개 이상)`;
   return rows.map(([n, r]) => `
     <div class="item">
+      ${addButton({ url: r.url, title: n, note: r.description, category: "", source: "radar: " + r.queries.join(" / ") })}
       <a class="name" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(n)}</a>
       ${r.first_seen >= daysAgo(2) ? '<span class="new">NEW</span>' : ""}
       <div class="meta">★ ${r.stars} · 만든 날 ${esc(r.created_at)} · 마지막 푸시 ${esc(r.pushed_at)}${r.language ? " · " + esc(r.language) : ""}</div>
@@ -100,6 +139,7 @@ function renderLinks(q, since) {
   if (!rows.length) return `<div class="empty">아직 새로 추가된 항목이 없습니다. 감시 목록의 README에 링크가 추가되면 여기에 나타납니다.</div>`;
   return rows.map(r => `
     <div class="item${r.removed ? " removed" : ""}">
+      ${addButton({ url: r.url, title: r.text || r.url, note: "", category: r.section || "", source: "list: " + r.repo })}
       <a class="name" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.text || r.url)}</a>
       <div class="meta">${esc(r.repo)}${r.section ? " › " + esc(r.section) : ""} · 발견 ${esc(r.first_seen)}${r.removed ? " · 삭제됨 " + esc(r.removed) : ""}</div>
       <div class="meta">${esc(r.url)}</div>
@@ -125,10 +165,17 @@ function render() {
   const q = $("#q").value.trim().toLowerCase();
   const since = daysAgo(+$("#days").value);
   $("#sort").style.display = tab === "repos" ? "" : "none";
-  $("#days").style.display = tab === "watch" ? "none" : "";
+  $("#days").style.display = tab === "watch" || tab === "curated" ? "none" : "";
+  PENDING = [];
   $("#list").innerHTML = tab === "repos" ? renderRepos(q, since, $("#sort").value)
-    : tab === "links" ? renderLinks(q, since) : renderWatch(q);
+    : tab === "links" ? renderLinks(q, since)
+    : tab === "curated" ? renderCurated(q) : renderWatch(q);
 }
+
+$("#list").addEventListener("click", e => {
+  const b = e.target.closest(".add");
+  if (b) curate(PENDING[+b.dataset.i]);
+});
 
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
   tab = b.dataset.tab;
@@ -137,9 +184,9 @@ document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
 });
 ["q", "days", "sort"].forEach(id => $("#" + id).addEventListener("input", render));
 
-Promise.all(["repos", "watch", "meta"].map(n => fetch(`data/${n}.json`, { cache: "no-store" }).then(r => r.json())))
-  .then(([repos, watch, meta]) => {
-    D = { repos, watch, meta };
+Promise.all(["data/repos", "data/watch", "data/meta", "curated"].map(n => fetch(`${n}.json`, { cache: "no-store" }).then(r => r.json())))
+  .then(([repos, watch, meta, curated]) => {
+    D = { repos, watch, meta, curated };
     const when = new Date(meta.last_run).toLocaleString("ko-KR", { timeZone: "Asia/Seoul" });
     $("#status").innerHTML = `경제학자에게 쓸모 있는 GitHub 저장소와 큐레이션 목록의 변화를 매일 모읍니다. 마지막 갱신 ${esc(when)} (KST)`
       + (meta.errors.length ? `<br><span class="err">지난 실행 오류 ${meta.errors.length}건: ${esc(meta.errors.join(" / "))}</span>` : "");

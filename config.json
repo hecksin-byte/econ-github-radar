@@ -1,5 +1,12 @@
 {
  "site_url": "https://hecksin-byte.github.io/econ-github-radar/",
+ "hide": [
+  "lightmatmul/nba2k27-builder-dataset",
+  "AlexandreWadoux/modelskill",
+  "anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark",
+  "autorekt/autorekt",
+  "martex-dev/market-calendar"
+ ],
  "search": {
   "lookback_days": 120,
   "min_stars": 5,
