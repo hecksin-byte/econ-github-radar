@@ -1,0 +1,23 @@
+{
+ "search": {
+  "lookback_days": 120,
+  "min_stars": 5,
+  "queries": [
+   "topic:economics topic:awesome-list",
+   "topic:economics topic:dataset",
+   "topic:economics-data",
+   "topic:econometrics",
+   "topic:agricultural-economics",
+   "topic:computational-economics",
+   "topic:economics topic:llm",
+   "economists in:name,description",
+   "awesome economics in:name",
+   "economics data in:name,description"
+  ]
+ },
+ "watch": [
+  "toddrjones/datasets",
+  "hanlulong/awesome-ai-for-economists",
+  "antontarasenko/awesome-economics"
+ ]
+}

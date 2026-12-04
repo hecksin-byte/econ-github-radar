@@ -1,0 +1,172 @@
+"""Daily GitHub radar for economists.
+
+1. Searches GitHub for recently created repositories that match the queries in config.json.
+2. Reads the README of each watched list repository and records links that were not there before.
+
+Results go to docs/data/*.json, which docs/index.html reads. Standard library only.
+"""
+
+import datetime as dt
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / "docs" / "data"
+API = "https://api.github.com"
+
+MD_LINK = re.compile(r"(?<!!)\[([^\[\]]*)\]\((https?://[^)\s]+)\)")
+HTML_LINK = re.compile(r"<a\s[^>]*href=\"(https?://[^\"]+)\"[^>]*>(.*?)</a>", re.I | re.S)
+HEADING = re.compile(r"^(#{1,6})\s+(.*?)\s*#*\s*$")
+TAG = re.compile(r"<[^>]+>")
+
+
+def normalize(url):
+    return url.strip().rstrip("/")
+
+
+def clean(text):
+    text = MD_LINK.sub(r"\1", text)
+    return TAG.sub("", text).strip()
+
+
+def parse_links(markdown):
+    """Return {url: {"text", "section"}} for every absolute link, with the nearest heading above it."""
+    links = {}
+    section = ""
+    for line in markdown.splitlines():
+        m = HEADING.match(line)
+        if m:
+            section = clean(m.group(2))
+            continue
+        found = [(u, t) for t, u in MD_LINK.findall(line)]
+        found += HTML_LINK.findall(line)
+        for url, text in found:
+            url = normalize(url)
+            if url not in links:
+                links[url] = {"text": clean(text)[:200], "section": section}
+    return links
+
+
+def merge_watch(old, links, today):
+    """Merge freshly parsed README links into the stored state of one watched repo."""
+    if old is None:
+        old = {"baseline_date": today, "links": {}}
+    stored = old["links"]
+    for url, info in links.items():
+        if url in stored:
+            stored[url].update(info)
+            stored[url].pop("removed", None)
+        else:
+            stored[url] = dict(info, first_seen=today)
+    for url, info in stored.items():
+        if url not in links and "removed" not in info:
+            info["removed"] = today
+    return old
+
+
+def merge_repo(repos, item, query, today):
+    name = item["full_name"]
+    r = repos.get(name) or {"first_seen": today, "queries": []}
+    r.update(
+        url=item["html_url"],
+        description=item.get("description") or "",
+        stars=item.get("stargazers_count", 0),
+        topics=item.get("topics", []),
+        language=item.get("language") or "",
+        created_at=item.get("created_at", "")[:10],
+        pushed_at=item.get("pushed_at", "")[:10],
+    )
+    if query not in r["queries"]:
+        r["queries"].append(query)
+    repos[name] = r
+    return repos
+
+
+def gh(path, accept="application/vnd.github+json"):
+    req = urllib.request.Request(API + path, headers={"Accept": accept, "User-Agent": "econ-github-radar"})
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        req.add_header("Authorization", f"Bearer {token}")
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        body = resp.read().decode("utf-8")
+    return body if "raw" in accept else json.loads(body)
+
+
+def load(name, default):
+    p = DATA / name
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
+
+
+def save(name, obj):
+    DATA.mkdir(parents=True, exist_ok=True)
+    with open(DATA / name, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1, sort_keys=True)
+        f.write("\n")
+
+
+def run_search(cfg, repos, today, errors):
+    s = cfg["search"]
+    since = (dt.date.fromisoformat(today) - dt.timedelta(days=s["lookback_days"])).isoformat()
+    hits = 0
+    for q in s["queries"]:
+        full = f"{q} created:>={since} stars:>={s['min_stars']} fork:false archived:false"
+        params = urllib.parse.urlencode({"q": full, "sort": "stars", "order": "desc", "per_page": 50})
+        try:
+            items = gh(f"/search/repositories?{params}")["items"]
+        except urllib.error.URLError as e:
+            errors.append(f"search '{q}': {e}")
+            continue
+        for item in items:
+            merge_repo(repos, item, q, today)
+        hits += len(items)
+        time.sleep(2.5)  # search API allows 30 requests per minute
+    return hits
+
+
+def run_watch(cfg, watch, today, errors):
+    for name in cfg["watch"]:
+        try:
+            meta = gh(f"/repos/{name}")
+            readme = gh(f"/repos/{name}/readme", accept="application/vnd.github.raw+json")
+        except urllib.error.URLError as e:
+            errors.append(f"watch '{name}': {e}")
+            continue
+        entry = merge_watch(watch.get(name), parse_links(readme), today)
+        entry.update(
+            url=meta["html_url"],
+            description=meta.get("description") or "",
+            stars=meta.get("stargazers_count", 0),
+            pushed_at=meta.get("pushed_at", "")[:10],
+        )
+        watch[name] = entry
+
+
+def main():
+    cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+    today = dt.date.today().isoformat()
+    errors = []
+    repos = load("repos.json", {})
+    watch = load("watch.json", {})
+    hits = run_search(cfg, repos, today, errors)
+    run_watch(cfg, watch, today, errors)
+    save("repos.json", repos)
+    save("watch.json", watch)
+    save("meta.json", {"last_run": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
+                       "search_hits": hits, "errors": errors,
+                       "lookback_days": cfg["search"]["lookback_days"],
+                       "min_stars": cfg["search"]["min_stars"]})
+    print(f"repos={len(repos)} search_hits={hits} watched={len(watch)} errors={len(errors)}")
+    for e in errors:
+        print("ERROR", e, file=sys.stderr)
+    return 1 if errors and not hits else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

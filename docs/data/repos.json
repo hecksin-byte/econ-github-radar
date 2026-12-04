@@ -1,0 +1,513 @@
+{
+ "AlexandreWadoux/modelskill": {
+  "created_at": "2026-09-06",
+  "description": "R package for evaluating continuous predictions and their quantified uncertainty using complementary performance metrics and diagnostic visualisations, including Taylor, solar, and target diagrams.",
+  "first_seen": "2026-12-04",
+  "language": "R",
+  "pushed_at": "2026-09-21",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 14,
+  "topics": [
+   "biometrics",
+   "econometrics",
+   "hydrological-modelling",
+   "model-evaluation",
+   "model-validation",
+   "modelling",
+   "pedometrics",
+   "validation",
+   "validation-metrics",
+   "validation-statistics"
+  ],
+  "url": "https://github.com/AlexandreWadoux/modelskill"
+ },
+ "Asyka037/Global-App-Store-Price-Index": {
+  "created_at": "2026-09-30",
+  "description": "Global App Store Price Index & Regional Subscription Pricing Dataset",
+  "first_seen": "2026-12-04",
+  "language": "",
+  "pushed_at": "2026-09-30",
+  "queries": [
+   "topic:economics topic:dataset"
+  ],
+  "stars": 32,
+  "topics": [
+   "app-store",
+   "csv",
+   "dataset",
+   "economics",
+   "open-data",
+   "price-index",
+   "pricing-data",
+   "purchasing-power-parity",
+   "regional-pricing",
+   "subscription-pricing"
+  ],
+  "url": "https://github.com/Asyka037/Global-App-Store-Price-Index"
+ },
+ "CR0CKER/calibre-economist-cdp": {
+  "created_at": "2026-09-09",
+  "description": "calibre recipe for The Economist that fetches through your own Chromium over the DevTools Protocol",
+  "first_seen": "2026-12-04",
+  "language": "Python",
+  "pushed_at": "2026-11-25",
+  "queries": [
+   "economists in:name,description"
+  ],
+  "stars": 6,
+  "topics": [],
+  "url": "https://github.com/CR0CKER/calibre-economist-cdp"
+ },
+ "DavidBustamanteL/EconR": {
+  "created_at": "2026-09-26",
+  "description": "EconR is a developing R package for econometric estimation with a consistent interface and model-specific missing-data handling.",
+  "first_seen": "2026-12-04",
+  "language": "R",
+  "pushed_at": "2026-11-27",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 6,
+  "topics": [
+   "data-analysis",
+   "data-science",
+   "econometrics",
+   "positron",
+   "r"
+  ],
+  "url": "https://github.com/DavidBustamanteL/EconR"
+ },
+ "VincenzoManto/HistWarDB": {
+  "created_at": "2026-10-08",
+  "description": "A Dynamic Wikidata-Based Historical War Dataset",
+  "first_seen": "2026-12-04",
+  "language": "Python",
+  "pushed_at": "2026-10-22",
+  "queries": [
+   "topic:economics topic:dataset"
+  ],
+  "stars": 5,
+  "topics": [
+   "conflicts",
+   "data-science",
+   "database",
+   "dataset",
+   "economics",
+   "geopolitics",
+   "historical-conflicts",
+   "historical-data",
+   "history",
+   "sparql",
+   "wars",
+   "wikidata"
+  ],
+  "url": "https://github.com/VincenzoManto/HistWarDB"
+ },
+ "brycewang-stanford/p-hacking-skills": {
+  "created_at": "2026-09-03",
+  "description": "How fast can a coding agent p-hack? Measured: on known-zero data, realistic searches manufacture p<.05 on 33-97% of null draws, in ~1 second each. Instrumented specification-search engine + 11 Claude Code skills for econometric designs; every search leaves a verifiable ledger and an honest p-value. Research and teaching use only.",
+  "first_seen": "2026-12-04",
+  "language": "Python",
+  "pushed_at": "2026-12-02",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 10,
+  "topics": [
+   "agent-evaluation",
+   "agent-skills",
+   "econometrics",
+   "multiverse-analysis",
+   "p-hacking",
+   "reproducibility",
+   "research-integrity",
+   "specification-curve",
+   "statspai"
+  ],
+  "url": "https://github.com/brycewang-stanford/p-hacking-skills"
+ },
+ "dvbn/cdid": {
+  "created_at": "2026-10-30",
+  "description": "Chained difference-in-differences for complete and incomplete panels (R version)",
+  "first_seen": "2026-12-04",
+  "language": "R",
+  "pushed_at": "2026-11-24",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 7,
+  "topics": [
+   "causal-inference",
+   "difference-in-differences",
+   "econometrics",
+   "missing-data",
+   "statistics"
+  ],
+  "url": "https://github.com/dvbn/cdid"
+ },
+ "epge-classes/econometrics-fgv-2026": {
+  "created_at": "2026-09-23",
+  "description": "Source code for the first half of Econometrics I, taught at FGV in 2026 by Raul Riva.",
+  "first_seen": "2026-12-04",
+  "language": "JavaScript",
+  "pushed_at": "2026-11-12",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 9,
+  "topics": [
+   "econometrics",
+   "economics",
+   "graduate-course"
+  ],
+  "url": "https://github.com/epge-classes/econometrics-fgv-2026"
+ },
+ "joshuaccchan/bayesian-macroeconometrics": {
+  "created_at": "2026-09-01",
+  "description": "Sample chapters and code (MATLAB, R, Python) for 'Bayesian Macroeconometrics: Methods and Applications' by Joshua Chan (Chapman & Hall/CRC, 2027)",
+  "first_seen": "2026-12-04",
+  "language": "R",
+  "pushed_at": "2026-11-30",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 19,
+  "topics": [
+   "bayesian-econometrics",
+   "bayesian-statistics",
+   "econometrics",
+   "gibbs-sampling",
+   "macroeconometrics",
+   "matlab",
+   "mcmc",
+   "python",
+   "r",
+   "state-space-models",
+   "stochastic-volatility",
+   "textbook",
+   "time-series",
+   "vector-autoregression"
+  ],
+  "url": "https://github.com/joshuaccchan/bayesian-macroeconometrics"
+ },
+ "kansoy/ai-economist": {
+  "created_at": "2026-11-19",
+  "description": "Replication code and evaluation data for 'Can a Language Model Write Like an Economist?' (31-page working paper, Dec 2026)",
+  "first_seen": "2026-12-04",
+  "language": "Python",
+  "pushed_at": "2026-12-01",
+  "queries": [
+   "economists in:name,description"
+  ],
+  "stars": 12,
+  "topics": [
+   "academic-writing",
+   "adversarial-training",
+   "economics",
+   "large-language-models",
+   "nlp",
+   "reinforcement-learning",
+   "replication-package"
+  ],
+  "url": "https://github.com/kansoy/ai-economist"
+ },
+ "keltokhy/jlink": {
+  "created_at": "2026-09-18",
+  "description": "Record linkage for economists: write the match rule in plain English, get a probability per pair, audit it, cite it. Python, CLI, Stata and R.",
+  "first_seen": "2026-12-04",
+  "language": "Python",
+  "pushed_at": "2026-10-18",
+  "queries": [
+   "economists in:name,description"
+  ],
+  "stars": 9,
+  "topics": [
+   "economics",
+   "entity-resolution",
+   "fuzzy-matching",
+   "jev",
+   "record-linkage",
+   "stata"
+  ],
+  "url": "https://github.com/keltokhy/jlink"
+ },
+ "kirilklein/causal-sandbox": {
+  "created_at": "2026-09-05",
+  "description": "Learn causal inference by changing the world. Guided lessons and a sandbox with confounders, mediators, colliders, and six estimators, live in the browser",
+  "first_seen": "2026-12-04",
+  "language": "JavaScript",
+  "pushed_at": "2026-12-03",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 5,
+  "topics": [
+   "causal-inference",
+   "causal-inference-education",
+   "causality",
+   "collider-bias",
+   "confounding",
+   "doubly-robust",
+   "econometrics",
+   "education",
+   "epidemiology",
+   "interactive",
+   "inverse-probability-weighting",
+   "propensity-score",
+   "simulation",
+   "statistics",
+   "teaching",
+   "tmle",
+   "visualization",
+   "vite"
+  ],
+  "url": "https://github.com/kirilklein/causal-sandbox"
+ },
+ "kobaltgit/StatCraft": {
+  "created_at": "2026-10-28",
+  "description": "High-performance, memory-safe, and open-source statistical analysis package in 100% pure Safe Rust",
+  "first_seen": "2026-12-04",
+  "language": "Rust",
+  "pushed_at": "2026-12-02",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 71,
+  "topics": [
+   "ai-agent",
+   "analytics",
+   "biostatistics",
+   "computing",
+   "data-analysis",
+   "data-science",
+   "econometrics",
+   "mcp",
+   "mcp-server",
+   "model-context-protocol",
+   "rust",
+   "spss",
+   "spss-alternative",
+   "spss-statistics",
+   "statistical-software",
+   "statistics"
+  ],
+  "url": "https://github.com/kobaltgit/StatCraft"
+ },
+ "lightmatmul/nba2k27-builder-dataset": {
+  "created_at": "2026-08-24",
+  "description": "Measured rules data behind NBA 2K27's MyPLAYER builder: attribute ceilings, overall-rating pricing, badge requirements and token economics, cap-breaker gains, takeover predicates, and the animation glossary. Captured by calling the game's own rules engine.",
+  "first_seen": "2026-12-04",
+  "language": "",
+  "pushed_at": "2026-08-26",
+  "queries": [
+   "economics data in:name,description"
+  ],
+  "stars": 13,
+  "topics": [
+   "dataset",
+   "game-data",
+   "myplayer",
+   "nba2k",
+   "nba2k27",
+   "reverse-engineering"
+  ],
+  "url": "https://github.com/lightmatmul/nba2k27-builder-dataset"
+ },
+ "mehmetsongur/Machine-Learning-in-Economics-and-Finance": {
+  "created_at": "2026-10-28",
+  "description": "Weekly materials for the Dicle University course Machine Learning in Economics and Finance: slides, lecture videos and code. Course taught in Turkish.",
+  "first_seen": "2026-12-04",
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-11-17",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 33,
+  "topics": [
+   "econometrics",
+   "economics",
+   "finance",
+   "google-colab",
+   "machine-learning",
+   "python"
+  ],
+  "url": "https://github.com/mehmetsongur/Machine-Learning-in-Economics-and-Finance"
+ },
+ "stemmatics/paneldx": {
+  "created_at": "2026-08-25",
+  "description": "Validate longitudinal dataset as what it claims to be. Entity-key verification, leakage detection, cumulative-counter traps and naive baselines, as a library, a CLI and a CI gate.",
+  "first_seen": "2026-12-04",
+  "language": "Python",
+  "pushed_at": "2026-11-29",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 5,
+  "topics": [
+   "cli",
+   "data-engineering",
+   "data-leakage",
+   "data-quality",
+   "data-science",
+   "data-validation",
+   "econometrics",
+   "entity-resolution",
+   "longitudinal-data",
+   "machine-learning",
+   "mlops",
+   "numpy",
+   "open-science",
+   "pandas",
+   "panel-data",
+   "python",
+   "reproducibility",
+   "research-software",
+   "scientific-computing",
+   "time-series"
+  ],
+  "url": "https://github.com/stemmatics/paneldx"
+ },
+ "tatashbar/Economic-Modeling-Studio": {
+  "created_at": "2026-11-01",
+  "description": "Economic modeling studio: 157 specialist agents and 114 skills for gap, DSGE, CGE, trade, climate and other econometric models. Also lets you work with each model as a plug-and-play lego set.",
+  "first_seen": "2026-12-04",
+  "language": "Python",
+  "pushed_at": "2026-12-02",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 12,
+  "topics": [
+   "ai-agents",
+   "cge",
+   "claude-code",
+   "dsge",
+   "econometrics",
+   "economic-modeling",
+   "economics",
+   "forecasting",
+   "game-theory",
+   "input-output",
+   "macroeconomics",
+   "mechanism-design",
+   "python"
+  ],
+  "url": "https://github.com/tatashbar/Economic-Modeling-Studio"
+ },
+ "toddrjones/datasets": {
+  "created_at": "2026-10-09",
+  "description": "Free datasets for economics and social science research: 150+ curated sources on crime, census, education, health, time use, sports, demography, labor economics, economic history, weather, crashes, and more.",
+  "first_seen": "2026-12-04",
+  "language": "",
+  "pushed_at": "2026-12-01",
+  "queries": [
+   "topic:economics topic:awesome-list",
+   "topic:economics topic:dataset",
+   "topic:economics-data",
+   "topic:econometrics",
+   "economics data in:name,description"
+  ],
+  "stars": 683,
+  "topics": [
+   "applied-microeconomics",
+   "awesome-list",
+   "crime-data",
+   "data",
+   "data-for-social-science",
+   "data-visualization",
+   "dataset",
+   "demographics-data",
+   "econometrics",
+   "economics",
+   "economics-data",
+   "free-data",
+   "free-datasets",
+   "microdata",
+   "open-data",
+   "public-data",
+   "research-data",
+   "social-science",
+   "social-science-data",
+   "social-sciences-data"
+  ],
+  "url": "https://github.com/toddrjones/datasets"
+ },
+ "unicat-42/seldon": {
+  "created_at": "2026-11-07",
+  "description": "Out-of-sample probabilistic forecasting of armed conflicts, currency crises & banking crises across 174 countries (EN / RU) · Селдон: прогноз войн и кризисов",
+  "first_seen": "2026-12-04",
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-11-14",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 6,
+  "topics": [
+   "armed-conflict",
+   "banking-crisis",
+   "conflict-forecasting",
+   "country-risk",
+   "country-risk-reporting",
+   "currency-crisis",
+   "early-warning-system",
+   "econometrics",
+   "econometrics-analysis",
+   "econometrics-model",
+   "geopolitical-risk",
+   "macroeconomics",
+   "out-of-sample",
+   "out-of-sample-forecasting",
+   "point-in-time",
+   "point-in-time-data",
+   "post-soviet",
+   "python",
+   "ucdp"
+  ],
+  "url": "https://github.com/unicat-42/seldon"
+ },
+ "w4s7jksf68-ai/piet": {
+  "created_at": "2026-10-12",
+  "description": "PIET + CoBrA — a free, offline, Stata-syntax-compatible econometrics tool (GPL-3.0-or-later): desktop app + C++ engine",
+  "first_seen": "2026-12-04",
+  "language": "C++",
+  "pushed_at": "2026-12-03",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 16,
+  "topics": [
+   "cpp",
+   "econometrics",
+   "stata",
+   "statistics"
+  ],
+  "url": "https://github.com/w4s7jksf68-ai/piet"
+ },
+ "weizj99/computational-economics-mp": {
+  "created_at": "2026-10-30",
+  "description": "Computational Economics: a free Python course on market power. Moment matching, one oligopoly economy, estimation, parallel and GPU computing. Every unit runs in Google Colab.",
+  "first_seen": "2026-12-04",
+  "language": "Python",
+  "pushed_at": "2026-11-20",
+  "queries": [
+   "topic:computational-economics"
+  ],
+  "stars": 8,
+  "topics": [
+   "computational-economics",
+   "google-colab",
+   "gpu-computing",
+   "industrial-organization",
+   "jupyter-notebook",
+   "market-power",
+   "method-of-moments",
+   "python",
+   "pytorch",
+   "scientific-computing",
+   "structural-estimation"
+  ],
+  "url": "https://github.com/weizj99/computational-economics-mp"
+ }
+}

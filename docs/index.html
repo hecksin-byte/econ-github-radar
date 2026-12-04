@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Econ GitHub Radar</title>
+<style>
+  :root { --bg:#fbfbfa; --fg:#1d1d1b; --muted:#6b6b66; --line:#e4e3df; --card:#fff; --accent:#2f5d8a; --new:#b5482a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161615; --fg:#ecebe7; --muted:#9a9993; --line:#2c2b29; --card:#1e1e1c; --accent:#8db4dc; --new:#e58a6c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.55 system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+  main { max-width: 920px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 24px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); margin: 0 0 20px; font-size: 14px; }
+  .err { color: var(--new); font-size: 13px; }
+  nav { display:flex; gap:4px; border-bottom:1px solid var(--line); margin-bottom:16px; flex-wrap: wrap; }
+  nav button { background:none; border:0; border-bottom:2px solid transparent; padding:8px 12px; font:inherit; color:var(--muted); cursor:pointer; }
+  nav button[aria-selected="true"] { color:var(--fg); border-color:var(--accent); font-weight:600; }
+  .tools { display:flex; gap:8px; margin-bottom:16px; flex-wrap:wrap; }
+  .tools input, .tools select { font:inherit; padding:6px 10px; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--fg); }
+  .tools input { flex:1; min-width: 180px; }
+  .count { color:var(--muted); font-size:13px; margin-bottom:8px; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 14px; margin-bottom:8px; }
+  .item a.name { color:var(--accent); font-weight:600; text-decoration:none; word-break: break-all; }
+  .item a.name:hover { text-decoration:underline; }
+  .meta { color:var(--muted); font-size:13px; margin-top:2px; }
+  .desc { margin-top:4px; }
+  .tag { display:inline-block; font-size:12px; color:var(--muted); border:1px solid var(--line); border-radius:10px; padding:0 7px; margin:4px 4px 0 0; }
+  .new { color:var(--new); font-weight:600; font-size:12px; margin-left:6px; }
+  .removed { opacity:.6; text-decoration: line-through; }
+  .empty { color:var(--muted); padding:24px 0; }
+  footer { color:var(--muted); font-size:13px; margin-top:32px; }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Econ GitHub Radar</h1>
+  <p class="sub" id="status">불러오는 중…</p>
+  <nav role="tablist">
+    <button role="tab" data-tab="repos" aria-selected="true">새 저장소</button>
+    <button role="tab" data-tab="links" aria-selected="false">목록에 추가된 항목</button>
+    <button role="tab" data-tab="watch" aria-selected="false">감시 목록</button>
+  </nav>
+  <div class="tools">
+    <input id="q" type="search" placeholder="이름·설명·주제로 거르기">
+    <select id="days">
+      <option value="7">최근 7일</option>
+      <option value="30" selected>최근 30일</option>
+      <option value="90">최근 90일</option>
+      <option value="100000">전체</option>
+    </select>
+    <select id="sort">
+      <option value="date">날짜순</option>
+      <option value="stars">별 많은 순</option>
+    </select>
+  </div>
+  <div class="count" id="count"></div>
+  <div id="list"></div>
+  <footer>
+    매일 GitHub Actions가 갱신합니다. 검색어와 감시 목록은 저장소의 <code>config.json</code>에서 바꿉니다.
+  </footer>
+</main>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+let D = null, tab = "repos";
+
+function daysAgo(n) { const d = new Date(); d.setDate(d.getDate() - n); return d.toISOString().slice(0, 10); }
+function matches(text, q) { return !q || text.toLowerCase().includes(q); }
+
+function renderRepos(q, since, sort) {
+  const rows = Object.entries(D.repos)
+    .filter(([n, r]) => r.created_at >= since && matches([n, r.description, r.topics.join(" "), r.language].join(" "), q))
+    .sort((a, b) => sort === "stars" ? b[1].stars - a[1].stars : b[1].created_at.localeCompare(a[1].created_at) || b[1].stars - a[1].stars);
+  $("#count").textContent = `${rows.length}개 저장소 (만든 날짜 기준, 별 ${D.meta.min_stars}개 이상)`;
+  return rows.map(([n, r]) => `
+    <div class="item">
+      <a class="name" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(n)}</a>
+      ${r.first_seen >= daysAgo(2) ? '<span class="new">NEW</span>' : ""}
+      <div class="meta">★ ${r.stars} · 만든 날 ${esc(r.created_at)} · 마지막 푸시 ${esc(r.pushed_at)}${r.language ? " · " + esc(r.language) : ""}</div>
+      ${r.description ? `<div class="desc">${esc(r.description)}</div>` : ""}
+      <div>${r.topics.slice(0, 8).map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
+    </div>`).join("");
+}
+
+function renderLinks(q, since) {
+  const rows = [];
+  for (const [repo, w] of Object.entries(D.watch))
+    for (const [url, l] of Object.entries(w.links))
+      if (l.first_seen > w.baseline_date && l.first_seen >= since && matches([url, l.text, l.section, repo].join(" "), q))
+        rows.push({ repo, url, ...l });
+  rows.sort((a, b) => b.first_seen.localeCompare(a.first_seen));
+  const base = Object.values(D.watch).map(w => w.baseline_date).sort()[0] || "";
+  $("#count").textContent = `${rows.length}개 항목 (기준선 ${base} 이후 README에 새로 생긴 링크)`;
+  if (!rows.length) return `<div class="empty">아직 새로 추가된 항목이 없습니다. 감시 목록의 README에 링크가 추가되면 여기에 나타납니다.</div>`;
+  return rows.map(r => `
+    <div class="item${r.removed ? " removed" : ""}">
+      <a class="name" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.text || r.url)}</a>
+      <div class="meta">${esc(r.repo)}${r.section ? " › " + esc(r.section) : ""} · 발견 ${esc(r.first_seen)}${r.removed ? " · 삭제됨 " + esc(r.removed) : ""}</div>
+      <div class="meta">${esc(r.url)}</div>
+    </div>`).join("");
+}
+
+function renderWatch(q) {
+  const rows = Object.entries(D.watch).filter(([n, w]) => matches(n + " " + w.description, q));
+  $("#count").textContent = `${rows.length}개 목록 감시 중`;
+  return rows.map(([n, w]) => {
+    const links = Object.values(w.links);
+    const fresh = links.filter(l => l.first_seen > w.baseline_date && !l.removed).length;
+    return `
+    <div class="item">
+      <a class="name" href="${esc(w.url)}" target="_blank" rel="noopener">${esc(n)}</a>
+      <div class="meta">★ ${w.stars} · 마지막 푸시 ${esc(w.pushed_at)} · 링크 ${links.filter(l => !l.removed).length}개 · 기준선 이후 추가 ${fresh}개</div>
+      ${w.description ? `<div class="desc">${esc(w.description)}</div>` : ""}
+    </div>`;
+  }).join("");
+}
+
+function render() {
+  const q = $("#q").value.trim().toLowerCase();
+  const since = daysAgo(+$("#days").value);
+  $("#sort").style.display = tab === "repos" ? "" : "none";
+  $("#days").style.display = tab === "watch" ? "none" : "";
+  $("#list").innerHTML = tab === "repos" ? renderRepos(q, since, $("#sort").value)
+    : tab === "links" ? renderLinks(q, since) : renderWatch(q);
+}
+
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
+  tab = b.dataset.tab;
+  document.querySelectorAll("nav button").forEach(x => x.setAttribute("aria-selected", x === b));
+  render();
+});
+["q", "days", "sort"].forEach(id => $("#" + id).addEventListener("input", render));
+
+Promise.all(["repos", "watch", "meta"].map(n => fetch(`data/${n}.json`, { cache: "no-store" }).then(r => r.json())))
+  .then(([repos, watch, meta]) => {
+    D = { repos, watch, meta };
+    const when = new Date(meta.last_run).toLocaleString("ko-KR", { timeZone: "Asia/Seoul" });
+    $("#status").innerHTML = `경제학자에게 쓸모 있는 GitHub 저장소와 큐레이션 목록의 변화를 매일 모읍니다. 마지막 갱신 ${esc(when)} (KST)`
+      + (meta.errors.length ? `<br><span class="err">지난 실행 오류 ${meta.errors.length}건: ${esc(meta.errors.join(" / "))}</span>` : "");
+    render();
+  })
+  .catch(e => { $("#status").textContent = "자료를 불러오지 못했습니다: " + e; });
+</script>
+</body>
+</html>
