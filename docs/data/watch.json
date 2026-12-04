@@ -508,6 +508,923 @@
   "stars": 1790,
   "url": "https://github.com/antontarasenko/awesome-economics"
  },
+ "brycewang-stanford/Auto-Empirical-Research-Skills": {
+  "baseline_date": "2026-12-04",
+  "description": "🔬 A curated collection of 23,000+ agent skills for reproducible empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖 8 大社会科学学科的可复现实证研究，支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP, the team behind StatsPAI.",
+  "links": {
+   "https://copaper.ai": {
+    "first_seen": "2026-12-04",
+    "section": "📈 项目历程",
+    "text": ""
+   },
+   "https://github.com/CuellarC05/vera-economic-intelligence": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "CuellarC05/vera-economic-intelligence"
+   },
+   "https://github.com/DAAF-Contribution-Community/daaf": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "DAAF-Contribution-Community/daaf"
+   },
+   "https://github.com/Data-Wise/claude-plugins": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "Data-Wise/claude-plugins"
+   },
+   "https://github.com/Felpix-Studios/social-science-research": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "Felpix-Studios/social-science-research"
+   },
+   "https://github.com/Galaxy-Dawn/claude-scholar": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "Galaxy-Dawn/claude-scholar"
+   },
+   "https://github.com/HosungYou/Diverga": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "HosungYou/Diverga"
+   },
+   "https://github.com/IlanStrauss/ai-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "IlanStrauss/ai-skills"
+   },
+   "https://github.com/Imbad0202/academic-research-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "Imbad0202/academic-research-skills"
+   },
+   "https://github.com/James-Traina/compound-science": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "James-Traina/compound-science"
+   },
+   "https://github.com/Jill0099/causal-inference-mixtape": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "Jill0099/causal-inference-mixtape"
+   },
+   "https://github.com/K-Dense-AI/claude-scientific-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "K-Dense-AI/claude-scientific-skills"
+   },
+   "https://github.com/K-Dense-AI/claude-scientific-writer": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "K-Dense-AI/claude-scientific-writer"
+   },
+   "https://github.com/Learning-Bayesian-Statistics/baygent-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "Learning-Bayesian-Statistics/baygent-skills"
+   },
+   "https://github.com/Orchestra-Research/AI-Research-SKILLs": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "Orchestra-Research/AI-Research-SKILLs"
+   },
+   "https://github.com/PHY041/claude-skill-citation-checker": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "PHY041/claude-skill-citation-checker"
+   },
+   "https://github.com/SiyaoZheng/ai4ss-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "SiyaoZheng/ai4ss-skills"
+   },
+   "https://github.com/ab604/claude-code-r-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "ab604/claude-code-r-skills"
+   },
+   "https://github.com/andrehuang/research-companion": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "andrehuang/research-companion"
+   },
+   "https://github.com/bahayonghang/academic-writing-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "bahayonghang/academic-writing-skills"
+   },
+   "https://github.com/brycewang-stanford/AER-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "brycewang-stanford/AER-skills"
+   },
+   "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "⭐ 本仓库"
+   },
+   "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/commits/main": {
+    "first_seen": "2026-12-04",
+    "section": "📈 项目历程",
+    "text": "Commits"
+   },
+   "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/pull/17": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "本仓库 PR #17"
+   },
+   "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/pull/21": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "本仓库 PR #21"
+   },
+   "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/pull/22": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "本仓库 PR #22"
+   },
+   "https://github.com/brycewang-stanford/Awesome-Journal-Skills": {
+    "first_seen": "2026-12-04",
+    "section": "StatsPAI ecosystem",
+    "text": "Awesome-Journal-Skills"
+   },
+   "https://github.com/brycewang-stanford/Free-Research-Crew": {
+    "first_seen": "2026-12-04",
+    "section": "StatsPAI ecosystem",
+    "text": "Free-Research-Crew"
+   },
+   "https://github.com/brycewang-stanford/Paper-WorkFlow": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "brycewang-stanford/Paper-WorkFlow"
+   },
+   "https://github.com/brycewang-stanford/StatsPAI": {
+    "first_seen": "2026-12-04",
+    "section": "Auto-Empirical Research Skills (AERS)",
+    "text": "StatsPAI"
+   },
+   "https://github.com/brycewang-stanford/awesome-econometric-books-with-code": {
+    "first_seen": "2026-12-04",
+    "section": "StatsPAI ecosystem",
+    "text": "awesome-econometric-books-with-code"
+   },
+   "https://github.com/brycewang-stanford/lit-review-agent-tools": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "brycewang-stanford/lit-review-agent-tools"
+   },
+   "https://github.com/brycewang-stanford/p-hacking-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "brycewang-stanford/p-hacking-skills"
+   },
+   "https://github.com/brycewang-stanford/stata-code": {
+    "first_seen": "2026-12-04",
+    "section": "StatsPAI ecosystem",
+    "text": "stata-code"
+   },
+   "https://github.com/brycewang-stanford/statspai-book": {
+    "first_seen": "2026-12-04",
+    "section": "StatsPAI ecosystem",
+    "text": "statspai-book"
+   },
+   "https://github.com/charlescoverdale/econstack": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "charlescoverdale/econstack"
+   },
+   "https://github.com/christopherkenny/skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "christopherkenny/skills"
+   },
+   "https://github.com/claesbackman/AI-research-feedback": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "claesbackman/AI-research-feedback"
+   },
+   "https://github.com/conorbronsdon/avoid-ai-writing": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "conorbronsdon/avoid-ai-writing"
+   },
+   "https://github.com/dariia-m/my_claude_skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "dariia-m/my_claude_skills"
+   },
+   "https://github.com/dgunning/edgartools": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "dgunning/edgartools"
+   },
+   "https://github.com/dylantmoore/stata-skill": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "dylantmoore/stata-skill"
+   },
+   "https://github.com/fuhaoda/stats-paper-writing-agent-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "fuhaoda/stats-paper-writing-agent-skills"
+   },
+   "https://github.com/hanlulong/econ-writing-skill": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "hanlulong/econ-writing-skill"
+   },
+   "https://github.com/hardikpandya/stop-slop": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "hardikpandya/stop-slop"
+   },
+   "https://github.com/hsantanna88/clo-author": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "hsantanna88/clo-author"
+   },
+   "https://github.com/jusi-aalto/stata-accounting-research": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "jusi-aalto/stata-accounting-research"
+   },
+   "https://github.com/keemanxp/slr-prisma": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "keemanxp/slr-prisma"
+   },
+   "https://github.com/keemanxp/thematic-analysis-skill": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "keemanxp/thematic-analysis-skill"
+   },
+   "https://github.com/kthorn/research-superpower": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "kthorn/research-superpower"
+   },
+   "https://github.com/lishix520/academic-paper-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "lishix520/academic-paper-skills"
+   },
+   "https://github.com/luischanci/claude-code-research-starter": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "luischanci/claude-code-research-starter"
+   },
+   "https://github.com/luwill/research-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "luwill/research-skills"
+   },
+   "https://github.com/matsuikentaro1/humanizer_academic": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "matsuikentaro1/humanizer_academic"
+   },
+   "https://github.com/maxwell2732/paper-replicate-agent-demo": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "maxwell2732/paper-replicate-agent-demo"
+   },
+   "https://github.com/meleantonio/awesome-econ-ai-stuff": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "meleantonio/awesome-econ-ai-stuff"
+   },
+   "https://github.com/ndpvt-web/latex-document-skill": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "ndpvt-web/latex-document-skill"
+   },
+   "https://github.com/pedrohcgs/claude-code-my-workflow": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "pedrohcgs/claude-code-my-workflow"
+   },
+   "https://github.com/peternka/academic_proofreader": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "peternka/academic_proofreader"
+   },
+   "https://github.com/phdemotions/research-methods": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "phdemotions/research-methods"
+   },
+   "https://github.com/py-econometrics/pyfixest": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "py-econometrics/pyfixest"
+   },
+   "https://github.com/pymc-labs/CausalPy": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "pymc-labs/CausalPy"
+   },
+   "https://github.com/quarcs-lab/project20XXy": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "quarcs-lab/project20XXy"
+   },
+   "https://github.com/regisely/superpapers": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "regisely/superpapers"
+   },
+   "https://github.com/scdenney/open-science-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "scdenney/open-science-skills"
+   },
+   "https://github.com/scunning1975/MixtapeTools": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "scunning1975/MixtapeTools"
+   },
+   "https://github.com/shiquda/openalex-skill": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "shiquda/openalex-skill"
+   },
+   "https://github.com/stephenturner/skill-deslop": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "stephenturner/skill-deslop"
+   },
+   "https://github.com/sticerd-eee/sewage": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "sticerd-eee/sewage"
+   },
+   "https://github.com/swaylq/humanize-chinese": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "swaylq/humanize-chinese"
+   },
+   "https://github.com/taoyunudt/literature-review-skill": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "taoyunudt/literature-review-skill"
+   },
+   "https://github.com/thalysandratos/claude-code-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "thalysandratos/claude-code-skills"
+   },
+   "https://github.com/tmonk/mcp-stata": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "tmonk/mcp-stata"
+   },
+   "https://github.com/tondevrel/scientific-agent-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "tondevrel/scientific-agent-skills"
+   },
+   "https://github.com/vincentarelbundock/marginaleffects": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "vincentarelbundock/marginaleffects"
+   },
+   "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "wanshuiyin/Auto-claude-code-research-in-sleep"
+   },
+   "https://github.com/wenddymacro/python-econ-skill": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "wenddymacro/python-econ-skill"
+   },
+   "https://github.com/wentorai/research-plugins": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "wentorai/research-plugins"
+   },
+   "https://github.com/zirui-song/claude-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧰 78 个核心 Skills 合集一览（`00 → 74`，编号连续无空缺）",
+    "text": "zirui-song/claude-skills"
+   }
+  },
+  "pushed_at": "2026-12-02",
+  "stars": 5431,
+  "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"
+ },
+ "brycewang-stanford/Awesome-Journal-Skills": {
+  "baseline_date": "2026-12-04",
+  "description": "Journal-specific Claude Code/Codex skill packs for AER, QJE, Nature, Cell, 管理世界, 经济研究 & 200+ more: what each journal expects on topic fit, identification, tables and referee responses. ｜ 覆盖主流期刊的 Claude Code/Codex 期刊技能包：各刊在选题、识别策略、表格规范与审稿回复上的要求。",
+  "links": {
+   "https://charteredabs.org/academic-journal-guide/academic-journal-guide-2024": {
+    "first_seen": "2026-12-04",
+    "section": "🚧 待办 —— 下一梯队扩展",
+    "text": "ABS AJG 2024"
+   },
+   "https://copaper.ai": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Journal Skills (AJS)",
+    "text": ""
+   },
+   "https://github.com/Boom5426/Nature-Paper-Skills": {
+    "first_seen": "2026-12-04",
+    "section": "自然科学 · 英文顶刊 —— 第三方收录",
+    "text": "Nature-Paper-Skills"
+   },
+   "https://github.com/Galaxy-Dawn/claude-scholar": {
+    "first_seen": "2026-12-04",
+    "section": "🧭 快速浏览与布局指南",
+    "text": "claude-scholar"
+   },
+   "https://github.com/Imbad0202/academic-research-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🔗 相关项目",
+    "text": "academic-research-skills"
+   },
+   "https://github.com/K-Dense-AI/claude-scientific-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🔗 相关项目",
+    "text": "claude-scientific-skills"
+   },
+   "https://github.com/K-Dense-AI/claude-scientific-writer": {
+    "first_seen": "2026-12-04",
+    "section": "🔗 相关项目",
+    "text": "claude-scientific-writer"
+   },
+   "https://github.com/LeonChaoX/qinyan-academic-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🔗 相关项目",
+    "text": "qinyan-academic-skills"
+   },
+   "https://github.com/Master-cai/Research-Paper-Writing-Skills": {
+    "first_seen": "2026-12-04",
+    "section": "🔗 相关项目",
+    "text": "Research-Paper-Writing-Skills"
+   },
+   "https://github.com/YANZHANLIN/literature-review-skill": {
+    "first_seen": "2026-12-04",
+    "section": "🔗 相关项目",
+    "text": "literature-review-skill"
+   },
+   "https://github.com/Yuan1z0825/nature-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧭 快速浏览与布局指南",
+    "text": "nature-skills"
+   },
+   "https://github.com/andrehuang/academic-writing-agents": {
+    "first_seen": "2026-12-04",
+    "section": "🔗 相关项目",
+    "text": "academic-writing-agents"
+   },
+   "https://github.com/brycewang-stanford/AER-skills": {
+    "first_seen": "2026-12-04",
+    "section": "社会科学 · 英文顶刊 —— 深度独立包",
+    "text": "AER-skills"
+   },
+   "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills": {
+    "first_seen": "2026-12-04",
+    "section": "🔗 相关项目",
+    "text": "Auto-Empirical-Research-Skills"
+   },
+   "https://github.com/brycewang-stanford/StatsPAI": {
+    "first_seen": "2026-12-04",
+    "section": "👥 维护团队",
+    "text": "StatsPAI"
+   },
+   "https://github.com/hanlulong/econ-paper-review-skill": {
+    "first_seen": "2026-12-04",
+    "section": "通用研究工具 —— 第三方收录",
+    "text": "econ-paper-review-skill"
+   },
+   "https://github.com/hanlulong/econ-slides-skill": {
+    "first_seen": "2026-12-04",
+    "section": "通用研究工具 —— 第三方收录",
+    "text": "econ-slides-skill"
+   },
+   "https://github.com/hanlulong/econ-writing-skill": {
+    "first_seen": "2026-12-04",
+    "section": "通用研究工具 —— 第三方收录",
+    "text": "econ-writing-skill"
+   },
+   "https://github.com/jaechang-hits/SciAgent-Skills": {
+    "first_seen": "2026-12-04",
+    "section": "🔗 相关项目",
+    "text": "SciAgent-Skills"
+   },
+   "https://github.com/k-dense-ai/scientific-agent-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🔗 相关项目",
+    "text": "scientific-agent-skills"
+   },
+   "https://github.com/kgraph57/paper-writer-skill": {
+    "first_seen": "2026-12-04",
+    "section": "🔗 相关项目",
+    "text": "paper-writer-skill"
+   },
+   "https://github.com/lingzhi227/agent-research-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🔗 相关项目",
+    "text": "agent-research-skills"
+   },
+   "https://github.com/lishix520/academic-paper-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🔗 相关项目",
+    "text": "academic-paper-skills"
+   },
+   "https://github.com/neuromechanist/research-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🔗 相关项目",
+    "text": "research-skills"
+   },
+   "https://github.com/zLanqing/codex-claude-academic-skills": {
+    "first_seen": "2026-12-04",
+    "section": "🧭 快速浏览与布局指南",
+    "text": "codex-claude-academic-skills"
+   },
+   "https://guides.lib.purdue.edu/ft50": {
+    "first_seen": "2026-12-04",
+    "section": "🚧 待办 —— 下一梯队扩展",
+    "text": "FT50"
+   },
+   "https://ideas.repec.org/top/top.journals.all.html": {
+    "first_seen": "2026-12-04",
+    "section": "🚧 待办 —— 下一梯队扩展",
+    "text": "RePEc / IDEAS 经济学聚合排名"
+   },
+   "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/list-of-journals": {
+    "first_seen": "2026-12-04",
+    "section": "🚧 待办 —— 下一梯队扩展",
+    "text": "UTD24"
+   },
+   "https://reap.fsi.stanford.edu": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Journal Skills (AJS)",
+    "text": ""
+   },
+   "https://rwskc.zust.edu.cn/__local/C/2D/AB/B2AE8C5DC9C1A75618611EE3F00_2F8A1CF6_3DC4D.pdf": {
+    "first_seen": "2026-12-04",
+    "section": "🚧 待办 —— 下一梯队扩展",
+    "text": "CSSCI 2023–2024 来源期刊目录"
+   },
+   "https://www.fms-journal.net/news/2720": {
+    "first_seen": "2026-12-04",
+    "section": "🚧 待办 —— 下一梯队扩展",
+    "text": "FMS 高质量期刊 2025 版"
+   }
+  },
+  "pushed_at": "2026-12-02",
+  "stars": 1501,
+  "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
+ },
+ "brycewang-stanford/lit-review-agent-tools": {
+  "baseline_date": "2026-12-04",
+  "description": "🤖 The strongest curated list of open-source AI-agent tools for literature review — 70+ tools across 11 categories (Claude Code skills, deep research, MCP servers, PDF parsing, systematic review). 面向智能体文献综述的最强工具大全。",
+  "links": {
+   "https://brycewang-stanford.github.io/lit-review-agent-tools": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome AI Literature Review [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
+    "text": "Searchable version"
+   },
+   "https://github.com/0x11c11e/awesome-ai-research-tools": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Lists",
+    "text": "awesome-ai-research-tools"
+   },
+   "https://github.com/54yyyu/zotero-mcp": {
+    "first_seen": "2026-12-04",
+    "section": "MCP Servers",
+    "text": "zotero-mcp"
+   },
+   "https://github.com/Aperivue/medsci-skills": {
+    "first_seen": "2026-12-04",
+    "section": "All-in-one Research Agents and Skills",
+    "text": "medsci-skills"
+   },
+   "https://github.com/AutoLLM/ArxivDigest": {
+    "first_seen": "2026-12-04",
+    "section": "Citation Graphs and API Clients",
+    "text": "ArxivDigest"
+   },
+   "https://github.com/Black-Lights/prisma-review-tool": {
+    "first_seen": "2026-12-04",
+    "section": "Systematic Review and Screening",
+    "text": "prisma-review-tool"
+   },
+   "https://github.com/Citegraph/citegraph": {
+    "first_seen": "2026-12-04",
+    "section": "Citation Graphs and API Clients",
+    "text": "citegraph"
+   },
+   "https://github.com/EvolvingLMMs-Lab/lmms-lab-writer": {
+    "first_seen": "2026-12-04",
+    "section": "Writing and Peer Review",
+    "text": "lmms-lab-writer"
+   },
+   "https://github.com/Future-House/paper-qa": {
+    "first_seen": "2026-12-04",
+    "section": "Paper Q and A and RAG",
+    "text": "paper-qa"
+   },
+   "https://github.com/HKUDS/DeepInnovator": {
+    "first_seen": "2026-12-04",
+    "section": "Autonomous Science",
+    "text": "DeepInnovator"
+   },
+   "https://github.com/HKUST-KnowComp/Awesome-LLM-Scientific-Discovery": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Lists",
+    "text": "Awesome-LLM-Scientific-Discovery"
+   },
+   "https://github.com/IAAR-Shanghai/SurveyX": {
+    "first_seen": "2026-12-04",
+    "section": "Deep Research and Auto Survey Generation",
+    "text": "SurveyX"
+   },
+   "https://github.com/Imbad0202/academic-research-skills": {
+    "first_seen": "2026-12-04",
+    "section": "All-in-one Research Agents and Skills",
+    "text": "academic-research-skills"
+   },
+   "https://github.com/Imbad0202/academic-research-skills-codex": {
+    "first_seen": "2026-12-04",
+    "section": "All-in-one Research Agents and Skills",
+    "text": "academic-research-skills-codex"
+   },
+   "https://github.com/IntologyAI/Zochi": {
+    "first_seen": "2026-12-04",
+    "section": "Autonomous Science",
+    "text": "Zochi"
+   },
+   "https://github.com/J535D165/pyalex": {
+    "first_seen": "2026-12-04",
+    "section": "Citation Graphs and API Clients",
+    "text": "pyalex"
+   },
+   "https://github.com/JackKuo666/PubMed-MCP-Server": {
+    "first_seen": "2026-12-04",
+    "section": "MCP Servers",
+    "text": "PubMed-MCP-Server"
+   },
+   "https://github.com/JeanDiable/academic-research-plugin": {
+    "first_seen": "2026-12-04",
+    "section": "Writing and Peer Review",
+    "text": "academic-research-plugin"
+   },
+   "https://github.com/LearningCircuit/local-deep-research": {
+    "first_seen": "2026-12-04",
+    "section": "Deep Research and Auto Survey Generation",
+    "text": "local-deep-research"
+   },
+   "https://github.com/LeonChaoX/qinyan-academic-skills": {
+    "first_seen": "2026-12-04",
+    "section": "All-in-one Research Agents and Skills",
+    "text": "qinyan-academic-skills"
+   },
+   "https://github.com/LitLLM/LitLLM": {
+    "first_seen": "2026-12-04",
+    "section": "Deep Research and Auto Survey Generation",
+    "text": "LitLLM"
+   },
+   "https://github.com/Master-cai/Research-Paper-Writing-Skills": {
+    "first_seen": "2026-12-04",
+    "section": "All-in-one Research Agents and Skills",
+    "text": "Research-Paper-Writing-Skills"
+   },
+   "https://github.com/MuiseDestiny/zotero-gpt": {
+    "first_seen": "2026-12-04",
+    "section": "Reference and Knowledge Management",
+    "text": "zotero-gpt"
+   },
+   "https://github.com/Open-and-Sustainable/prismAId": {
+    "first_seen": "2026-12-04",
+    "section": "Systematic Review and Screening",
+    "text": "prismAId"
+   },
+   "https://github.com/OpenLAIR/dr-claw": {
+    "first_seen": "2026-12-04",
+    "section": "All-in-one Research Agents and Skills",
+    "text": "dr-claw"
+   },
+   "https://github.com/PDFMathTranslate/PDFMathTranslate": {
+    "first_seen": "2026-12-04",
+    "section": "PDF to Structured Data",
+    "text": "PDFMathTranslate"
+   },
+   "https://github.com/PouriaRouzrokh/LatteReview": {
+    "first_seen": "2026-12-04",
+    "section": "Systematic Review and Screening",
+    "text": "LatteReview"
+   },
+   "https://github.com/SakanaAI/AI-Scientist": {
+    "first_seen": "2026-12-04",
+    "section": "Autonomous Science",
+    "text": "AI-Scientist"
+   },
+   "https://github.com/SakanaAI/AI-Scientist-v2": {
+    "first_seen": "2026-12-04",
+    "section": "Autonomous Science",
+    "text": "AI-Scientist-v2"
+   },
+   "https://github.com/SamuelSchmidgall/AgentLaboratory": {
+    "first_seen": "2026-12-04",
+    "section": "Autonomous Science",
+    "text": "Agent-Laboratory"
+   },
+   "https://github.com/a554b554/AutoSurveyGPT": {
+    "first_seen": "2026-12-04",
+    "section": "Deep Research and Auto Survey Generation",
+    "text": "AutoSurveyGPT"
+   },
+   "https://github.com/aiming-lab/AutoResearchClaw": {
+    "first_seen": "2026-12-04",
+    "section": "Autonomous Science",
+    "text": "AutoResearchClaw"
+   },
+   "https://github.com/alirezarezvani/claude-skills": {
+    "first_seen": "2026-12-04",
+    "section": "All-in-one Research Agents and Skills",
+    "text": "claude-skills"
+   },
+   "https://github.com/andrehuang/academic-writing-agents": {
+    "first_seen": "2026-12-04",
+    "section": "Writing and Peer Review",
+    "text": "academic-writing-agents"
+   },
+   "https://github.com/asreview/asreview": {
+    "first_seen": "2026-12-04",
+    "section": "Systematic Review and Screening",
+    "text": "ASReview"
+   },
+   "https://github.com/assafelovic/gpt-researcher": {
+    "first_seen": "2026-12-04",
+    "section": "Deep Research and Auto Survey Generation",
+    "text": "gpt-researcher"
+   },
+   "https://github.com/beita6969/ScienceClaw": {
+    "first_seen": "2026-12-04",
+    "section": "All-in-one Research Agents and Skills",
+    "text": "ScienceClaw"
+   },
+   "https://github.com/blazickjp/arxiv-mcp-server": {
+    "first_seen": "2026-12-04",
+    "section": "MCP Servers",
+    "text": "arxiv-mcp-server"
+   },
+   "https://github.com/chauff/paper-note-filler": {
+    "first_seen": "2026-12-04",
+    "section": "Reference and Knowledge Management",
+    "text": "paper-note-filler"
+   },
+   "https://github.com/danielnsilva/semanticscholar": {
+    "first_seen": "2026-12-04",
+    "section": "Citation Graphs and API Clients",
+    "text": "semanticscholar"
+   },
+   "https://github.com/datalab-to/marker": {
+    "first_seen": "2026-12-04",
+    "section": "PDF to Structured Data",
+    "text": "marker"
+   },
+   "https://github.com/docling-project/docling": {
+    "first_seen": "2026-12-04",
+    "section": "PDF to Structured Data",
+    "text": "docling"
+   },
+   "https://github.com/drAbreu/alex-mcp": {
+    "first_seen": "2026-12-04",
+    "section": "MCP Servers",
+    "text": "alex-mcp"
+   },
+   "https://github.com/du-nlp-lab/LLM4SR": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Lists",
+    "text": "LLM4SR"
+   },
+   "https://github.com/dzhng/deep-research": {
+    "first_seen": "2026-12-04",
+    "section": "Deep Research and Auto Survey Generation",
+    "text": "deep-research"
+   },
+   "https://github.com/evidencesynthesis-tools/awesome-evidence-synthesis": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Lists",
+    "text": "awesome-evidence-synthesis"
+   },
+   "https://github.com/federicodeponte/opendraft": {
+    "first_seen": "2026-12-04",
+    "section": "Deep Research and Auto Survey Generation",
+    "text": "opendraft"
+   },
+   "https://github.com/grobidOrg/grobid": {
+    "first_seen": "2026-12-04",
+    "section": "PDF to Structured Data",
+    "text": "grobid"
+   },
+   "https://github.com/handsome-rich/Awesome-Auto-Research-Tools": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Lists",
+    "text": "Awesome-Auto-Research-Tools"
+   },
+   "https://github.com/khoj-ai/openpaper": {
+    "first_seen": "2026-12-04",
+    "section": "Paper Q and A and RAG",
+    "text": "openpaper"
+   },
+   "https://github.com/lamm-mit/SciAgentsDiscovery": {
+    "first_seen": "2026-12-04",
+    "section": "Autonomous Science",
+    "text": "SciAgentsDiscovery"
+   },
+   "https://github.com/langchain-ai/open_deep_research": {
+    "first_seen": "2026-12-04",
+    "section": "Deep Research and Auto Survey Generation",
+    "text": "open_deep_research"
+   },
+   "https://github.com/lifan0127/ai-research-assistant": {
+    "first_seen": "2026-12-04",
+    "section": "Reference and Knowledge Management",
+    "text": "ai-research-assistant"
+   },
+   "https://github.com/lingzhi227/agent-research-skills": {
+    "first_seen": "2026-12-04",
+    "section": "All-in-one Research Agents and Skills",
+    "text": "agent-research-skills"
+   },
+   "https://github.com/lishix520/academic-paper-skills": {
+    "first_seen": "2026-12-04",
+    "section": "All-in-one Research Agents and Skills",
+    "text": "academic-paper-skills"
+   },
+   "https://github.com/maxidl/openreviewer": {
+    "first_seen": "2026-12-04",
+    "section": "Writing and Peer Review",
+    "text": "openreviewer"
+   },
+   "https://github.com/neuml/paperai": {
+    "first_seen": "2026-12-04",
+    "section": "Paper Q and A and RAG",
+    "text": "paperai"
+   },
+   "https://github.com/neuml/paperetl": {
+    "first_seen": "2026-12-04",
+    "section": "PDF to Structured Data",
+    "text": "paperetl"
+   },
+   "https://github.com/nickscamara/open-deep-research": {
+    "first_seen": "2026-12-04",
+    "section": "Deep Research and Auto Survey Generation",
+    "text": "open-deep-research"
+   },
+   "https://github.com/oksure/openalex-research-mcp": {
+    "first_seen": "2026-12-04",
+    "section": "MCP Servers",
+    "text": "openalex-research-mcp"
+   },
+   "https://github.com/openags/paper-search-mcp": {
+    "first_seen": "2026-12-04",
+    "section": "MCP Servers",
+    "text": "paper-search-mcp"
+   },
+   "https://github.com/opendatalab/MinerU": {
+    "first_seen": "2026-12-04",
+    "section": "PDF to Structured Data",
+    "text": "MinerU"
+   },
+   "https://github.com/papersgpt/papersgpt-for-zotero": {
+    "first_seen": "2026-12-04",
+    "section": "Reference and Knowledge Management",
+    "text": "papersgpt-for-zotero"
+   },
+   "https://github.com/poldrack/ai-peer-review": {
+    "first_seen": "2026-12-04",
+    "section": "Writing and Peer Review",
+    "text": "ai-peer-review"
+   },
+   "https://github.com/scholarly-python-package/scholarly": {
+    "first_seen": "2026-12-04",
+    "section": "Citation Graphs and API Clients",
+    "text": "scholarly"
+   },
+   "https://github.com/stanford-oval/storm": {
+    "first_seen": "2026-12-04",
+    "section": "Deep Research and Auto Survey Generation",
+    "text": "STORM"
+   },
+   "https://github.com/titipata/scipdf_parser": {
+    "first_seen": "2026-12-04",
+    "section": "PDF to Structured Data",
+    "text": "scipdf_parser"
+   },
+   "https://github.com/worldbench/awesome-ai-auto-research": {
+    "first_seen": "2026-12-04",
+    "section": "Awesome Lists",
+    "text": "awesome-ai-auto-research"
+   }
+  },
+  "pushed_at": "2026-11-30",
+  "stars": 64,
+  "url": "https://github.com/brycewang-stanford/lit-review-agent-tools"
+ },
  "hanlulong/awesome-ai-for-economists": {
   "baseline_date": "2026-12-04",
   "description": "A curated list of AI tools, agent skills, libraries, and resources for economics research, teaching, and policy analysis. Maintained by the OpenEcon team.",
