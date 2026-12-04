@@ -41,7 +41,7 @@ jobs:
               echo "Cannot publish radar data to $GITHUB_REF" >&2
               exit 1
             fi
-            git commit -m "data: daily update $(date -u +%F)"
+            git commit -m "data: daily update $(TZ=Asia/Seoul date +%F)"
             if git push origin "HEAD:$GITHUB_REF"; then exit 0; fi
 
             git fetch origin "$GITHUB_REF"
@@ -54,19 +54,24 @@ jobs:
             python -m unittest discover -s tests -t tests
             python radar.py
           done
+      - name: Check collection errors
+        run: |
+          jq -r '.errors[]' docs/data/meta.json
+          jq -e '.errors | length == 0' docs/data/meta.json > /dev/null
       - name: Close recovered radar issues
-        if: success()
+        if: success() && github.ref == 'refs/heads/main'
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          issues=$(gh issue list --state open --search 'label:radar-failure' --limit 1000 --json number --jq '.[].number')
+          issues=$(gh issue list --state open --label radar-failure --limit 1000 --json number --jq '.[].number')
           for issue in $issues; do
             gh issue close "$issue" --comment "Recovered: $RUN_URL"
           done
       - name: Report radar failure
-        if: failure()
+        if: failure() && github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
@@ -86,6 +91,10 @@ jobs:
 
           cc @hecksin-byte
           EOF
+          if [[ -f docs/data/meta.json ]]; then
+            jq -r '.errors | select(length > 0) | "\nCollection errors recorded in meta.json", (.[] | "- " + .)' \
+              docs/data/meta.json >> "$body" || echo "Could not read collection errors from meta.json." >> "$body"
+          fi
           if [[ -n "$issue" ]]; then
             gh issue comment "$issue" --body-file "$body"
           else

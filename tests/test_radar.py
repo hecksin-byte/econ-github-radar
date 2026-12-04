@@ -1,5 +1,7 @@
 import datetime as dt
 import unittest
+from unittest import mock
+from urllib.parse import parse_qs, urlsplit
 
 import radar
 
@@ -75,6 +77,10 @@ class ParseFormats(unittest.TestCase):
         links = radar.parse_links("url = {https://github.com/o/r}}")
         self.assertEqual(set(links), {"https://github.com/o/r"})
 
+    def test_skips_bare_uri_templates(self):
+        links = radar.parse_links("https://x/series/{id} | https://x/search{?q} | https://x/paper.")
+        self.assertEqual(set(links), {"https://x/paper"})
+
     def test_images_are_not_links(self):
         links = radar.parse_links(TABLE)
         self.assertNotIn("https://img.example.org/logo.png", links)
@@ -97,9 +103,26 @@ class ParseFormats(unittest.TestCase):
 
 
 class RunWatch(unittest.TestCase):
-    def test_drops_self_links_and_workflows(self):
-        from unittest import mock
+    def test_noise_checks_the_host_and_repository_path(self):
+        root = "http://wWw.GitHUb.com/O/R.git"
+        dropped = {root + path for path in (
+            "", "/", "?tab=readme", "/#readme", "/commits/main", "/pulls", "/pull/1",
+            "/issues/3", "/actions", "/stargazers", "/network", "/graphs", "/releases/tag/v1",
+            "/tags", "/forks", "/watchers", "/compare/a...b", "/blob/v1/LICENSE",
+            "/tree/main/.github/conTRIBUTing.Md?raw=1", "/blob/main/code_of_conduct.TXT",
+        )}
+        dropped.add("https://github.com/other/repo/actions/workflows/test.yml")
+        kept = {root + path for path in (
+            "/tree/main/skills/x", "/blob/main/docs/guide.md", "/blob/main/LICENSE.rst",
+            "/tree/main/skills/LICENSE/examples", "/blob/main/issues.md", "/issues-guide",
+            "/wiki?url=/actions/workflows/test", "/wiki#/actions/workflows/test",
+        )}
+        kept.update({"ftp://github.com/o/r", "https://github.com.example/o/r",
+                     "https://github.com@other.test/o/r/actions/workflows/x",
+                     "https://other.test/actions/workflows/x", "https://github.com/o/other/issues"})
+        self.assertEqual(set(radar.drop_noise(dict.fromkeys(kept | dropped), "o/r")), kept)
 
+    def test_drops_self_links_and_workflows(self):
         readme = """https://github.com/o/r
 https://github.com/o/r.git
 https://github.com/o/r/commits/main
@@ -120,10 +143,50 @@ https://example.org/paper
         })
 
 
+class RunSearch(unittest.TestCase):
+    def run_pages(self, queries, responses):
+        repos, errors = {}, []
+        cfg = {"search": {"queries": queries, "lookback_days": 7, "min_stars": 1}}
+        with mock.patch.object(radar, "gh", side_effect=responses) as gh, mock.patch("time.sleep") as slept:
+            hits = radar.run_search(cfg, repos, "2026-12-04", errors)
+        pages = []
+        for call in gh.call_args_list:
+            url = urlsplit(call.args[0])
+            self.assertEqual(url.path, "/search/repositories")
+            params = parse_qs(url.query)
+            self.assertEqual(params["per_page"], ["100"])
+            pages.append((params["q"][0].split()[0], int(params["page"][0])))
+        self.assertEqual(slept.call_args_list, [mock.call(3)] * (len(pages) - 1))
+        return hits, repos, errors, pages
+
+    def page(self, start, size):
+        return {"items": [{"full_name": f"o/r{i}", "html_url": f"https://github.com/o/r{i}"}
+                          for i in range(start, start + size)]}
+
+    def test_merges_all_pages_and_counts_hits_across_queries(self):
+        hits, repos, errors, pages = self.run_pages(
+            ["a", "b"], [self.page(0, 100), self.page(100, 2), self.page(0, 1)])
+        self.assertEqual(pages, [("a", 1), ("a", 2), ("b", 1)])
+        self.assertEqual((hits, len(repos), errors), (103, 102, []))
+        self.assertIn("o/r101", repos)
+        self.assertEqual(repos["o/r0"]["queries"], ["a", "b"])
+
+    def test_stops_at_ten_full_pages(self):
+        hits, repos, errors, pages = self.run_pages(["a"], [self.page(100 * i, 100) for i in range(10)])
+        self.assertEqual(pages, [("a", i) for i in range(1, 11)])
+        self.assertEqual((hits, len(repos), errors), (1000, 1000, []))
+
+    def test_later_page_error_keeps_hits_and_continues_with_next_query(self):
+        hits, repos, errors, pages = self.run_pages(
+            ["a", "b"], [self.page(0, 100), OSError("unavailable"), self.page(100, 1)])
+        self.assertEqual(pages, [("a", 1), ("a", 2), ("b", 1)])
+        self.assertEqual((hits, len(repos)), (101, 101))
+        self.assertEqual(errors, ["search 'a' page 2: unavailable"])
+
+
 class Retry(unittest.TestCase):
     def test_search_retries_once_after_rate_limit(self):
         import io, urllib.error
-        from unittest import mock
         calls = []
 
         def fake(req, timeout):
@@ -147,6 +210,24 @@ class RunDate(unittest.TestCase):
 
 
 class MergeLinks(unittest.TestCase):
+    def test_baseline_day_rerun_stamps_only_new_links_in_seoul_time(self):
+        today = "2026-12-04"
+        links = {"https://old": {"text": "old", "section": "S"}}
+        entry = radar.merge_watch(None, links, today)
+        entry["url"] = "https://github.com/o/r"
+        links["https://new"] = {"text": "new", "section": "S"}
+        now = dt.datetime(2026, 12, 3, 15, 5, tzinfo=dt.timezone.utc)
+        radar.merge_watch(entry, links, today, now=now)
+        radar.merge_watch(entry, links, today, now=now + dt.timedelta(hours=1))
+        self.assertEqual(entry["links"]["https://old"]["first_seen"], today)
+        stamp = entry["links"]["https://new"]["first_seen"]
+        self.assertEqual(stamp, "2026-12-04T00:05")
+        self.assertGreater(stamp, entry["baseline_date"])
+        feed = radar.build_feed({}, {"o/r": entry}, "https://example.org")
+        self.assertNotIn("https://old", feed)
+        self.assertIn("<link>https://new</link>", feed)
+        self.assertIn("<pubDate>Fri, 04 Dec 2026 00:05:00 +0900</pubDate>", feed)
+
     def test_first_run_is_baseline(self):
         entry = radar.merge_watch(None, {"https://a": {"text": "a", "section": "S"}}, "2026-12-04")
         self.assertEqual(entry["baseline_date"], "2026-12-04")

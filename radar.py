@@ -66,7 +66,8 @@ def parse_links(markdown):
         found += HTML_LINK.findall(rest)
         found += [(u, t) for t, u in RST_LINK.findall(rest)]
         rest = TAG.sub("", RST_LINK.sub("", HTML_LINK.sub("", MD_LINK.sub("", rest))))
-        bare = [u.rstrip(".,;:*_") for u in BARE_URL.findall(rest)]
+        bare = [m.group().rstrip(".,;:*_") for m in BARE_URL.finditer(rest)
+                if not rest.startswith("{", m.end())]
         if bare:
             row = " · ".join(c.strip() for c in BARE_URL.sub("", rest).split("|") if c.strip(" *-"))
             found += [(u, row) for u in bare]
@@ -94,21 +95,46 @@ def exclude_urls(links, patterns):
 
 
 def drop_noise(links, repo):
-    self_url = re.compile(rf"https://github\.com/{re.escape(repo)}(?:\.git)?(?:$|[/#?])", re.I)
-    return {u: l for u, l in links.items() if not self_url.match(u) and "/actions/workflows/" not in u}
+    repo_path = re.compile(rf"/{re.escape(repo)}(?:\.git)?(?:/|$)", re.I)
+    meta_pages = {"commits", "pulls", "issues", "actions", "stargazers", "network",
+                  "graphs", "releases", "tags", "forks", "watchers", "compare"}
+
+    def is_noise(url):
+        try:
+            parsed = urllib.parse.urlsplit(url)
+        except ValueError:
+            return False
+        if parsed.scheme not in ("http", "https") or parsed.hostname not in ("github.com", "www.github.com"):
+            return False
+        if "/actions/workflows/" in parsed.path:
+            return True
+        match = repo_path.match(parsed.path)
+        if not match:
+            return False
+        path = parsed.path[match.end():]
+        if not path or path.partition("/")[0] in meta_pages or path.startswith("pull/"):
+            return True
+        return re.fullmatch(r"(?:blob|tree)/[^/]+/(?:[^/]+/)*(?:CONTRIBUTING|CODE_OF_CONDUCT|LICENSE)"
+                            r"(?:\.(?:md|txt))?/?", path, re.I) is not None
+
+    return {u: l for u, l in links.items() if not is_noise(u)}
 
 
-def merge_watch(old, links, today):
+def merge_watch(old, links, today, now=None):
     """Merge freshly parsed README links into the stored state of one watched repo."""
+    first_seen = today
     if old is None:
         old = {"baseline_date": today, "links": {}}
+    elif today == old["baseline_date"]:
+        clock = dt.datetime.now(KST) if now is None else now.astimezone(KST)
+        first_seen = f"{today}T{clock:%H:%M}"
     stored = old["links"]
     for url, info in links.items():
         if url in stored:
             stored[url].update(info)
             stored[url].pop("removed", None)
         else:
-            stored[url] = dict(info, first_seen=today)
+            stored[url] = dict(info, first_seen=first_seen)
     for url, info in stored.items():
         if url not in links and "removed" not in info:
             info["removed"] = today
@@ -220,18 +246,23 @@ def run_search(cfg, repos, today, errors):
     s = cfg["search"]
     since = (dt.date.fromisoformat(today) - dt.timedelta(days=s["lookback_days"])).isoformat()
     hits = 0
-    for q in s["queries"]:
+    for query_index, q in enumerate(s["queries"]):
         full = f"{q} created:>={since} stars:>={s['min_stars']} fork:false archived:false"
-        params = urllib.parse.urlencode({"q": full, "sort": "stars", "order": "desc", "per_page": 50})
-        try:
-            items = gh(f"/search/repositories?{params}")["items"]
-        except OSError as e:  # includes URLError, HTTPError and dropped connections
-            errors.append(f"search '{q}': {e}")
-            continue
-        for item in items:
-            merge_repo(repos, item, q, today)
-        hits += len(items)
-        time.sleep(3)  # search API allows 30 requests per minute
+        for page in range(1, 11):
+            if query_index or page > 1:
+                time.sleep(3)  # search API allows 30 requests per minute
+            params = urllib.parse.urlencode({"q": full, "sort": "stars", "order": "desc",
+                                             "per_page": 100, "page": page})
+            try:
+                items = gh(f"/search/repositories?{params}")["items"]
+            except OSError as e:
+                errors.append(f"search '{q}' page {page}: {e}")
+                break
+            for item in items:
+                merge_repo(repos, item, q, today)
+            hits += len(items)
+            if len(items) < 100:
+                break
     return hits
 
 
@@ -285,7 +316,7 @@ def main():
     print(f"repos={len(repos)} search_hits={hits} watched={len(watch)} errors={len(errors)}")
     for e in errors:
         print("ERROR", e, file=sys.stderr)
-    return 1 if errors and not hits else 0
+    return 0  # The workflow checks recorded collection errors after publishing.
 
 
 if __name__ == "__main__":

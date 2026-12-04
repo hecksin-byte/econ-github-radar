@@ -76,10 +76,13 @@ const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 let D = null, tab = "repos";
 
-function daysAgo(n) { const d = new Date(); d.setDate(d.getDate() - n); return d.toISOString().slice(0, 10); }
+const seoulDate = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Seoul" });
+function daysAgo(n) { return seoulDate.format(Date.now() - n * 86400000); }
 function matches(text, q) { return !q || text.toLowerCase().includes(q); }
 function ko(src) {
-  return typeof src === "string" && src ? D.ko?.[src] || "" : "";
+  if (typeof src !== "string" || !src || !D.ko || !Object.hasOwn(D.ko, src)) return "";
+  const text = D.ko[src];
+  return typeof text === "string" && text.length > 0 ? text : "";
 }
 function koLine(src) {
   const text = ko(src);
@@ -95,7 +98,7 @@ function addButton(entry) {
 }
 
 function curate(entry) {
-  const line = ",\n " + JSON.stringify({ ...entry, added: new Date().toISOString().slice(0, 10) });
+  const line = ",\n " + JSON.stringify({ ...entry, added: daysAgo(0) });
   navigator.clipboard.writeText(line).then(() => {
     const t = document.createElement("div");
     t.className = "toast";
@@ -109,7 +112,7 @@ function curate(entry) {
 function renderCurated(q) {
   const rows = D.curated.filter(c => matches([c.url, c.title, c.note, c.category, ko(c.note)].join(" "), q));
   $("#count").textContent = `${rows.length}개 항목 (사용자가 승인한 목록, 첫 씨앗: ${esc(D.curated[0]?.source || "")})`;
-  const groups = {};
+  const groups = Object.create(null);
   rows.forEach(c => (groups[c.category || "기타"] ||= []).push(c));
   return Object.entries(groups).map(([cat, items]) => `<h2 class="cat">${esc(cat)}</h2>` + items.map(c => `
     <div class="item">
@@ -195,17 +198,25 @@ document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
 });
 ["q", "days", "sort"].forEach(id => $("#" + id).addEventListener("input", render));
 
+function renderStatus(meta) {
+  const lastRun = new Date(meta.last_run);
+  const when = lastRun.toLocaleString("ko-KR", { timeZone: "Asia/Seoul" });
+  $("#status").innerHTML = `경제학자에게 쓸모 있는 GitHub 저장소와 큐레이션 목록의 변화를 매일 모읍니다. 마지막 갱신 ${esc(when)} (KST)`
+    + (Date.now() - lastRun.getTime() > 36 * 60 * 60 * 1000 ? '<br><span class="err">데이터가 36시간 넘게 갱신되지 않았습니다. Actions 실행을 확인하세요.</span>' : "")
+    + (meta.errors.length ? `<br><span class="err">지난 실행 오류 ${meta.errors.length}건: ${esc(meta.errors.join(" / "))}</span>` : "");
+}
+
+document.addEventListener("visibilitychange", () => {
+  if (D && document.visibilityState === "visible") renderStatus(D.meta);
+});
+
 Promise.all([
   ...["data/repos", "data/watch", "data/meta", "curated"].map(n => fetch(`${n}.json`, { cache: "no-store" }).then(r => r.json())),
   fetch("ko.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
 ])
   .then(([repos, watch, meta, curated, ko]) => {
     D = { repos, watch, meta, curated, ko };
-    const lastRun = new Date(meta.last_run);
-    const when = lastRun.toLocaleString("ko-KR", { timeZone: "Asia/Seoul" });
-    $("#status").innerHTML = `경제학자에게 쓸모 있는 GitHub 저장소와 큐레이션 목록의 변화를 매일 모읍니다. 마지막 갱신 ${esc(when)} (KST)`
-      + (Date.now() - lastRun.getTime() > 36 * 60 * 60 * 1000 ? '<br><span class="err">데이터가 36시간 넘게 갱신되지 않았습니다. Actions 실행을 확인하세요.</span>' : "")
-      + (meta.errors.length ? `<br><span class="err">지난 실행 오류 ${meta.errors.length}건: ${esc(meta.errors.join(" / "))}</span>` : "");
+    renderStatus(meta);
     render();
   })
   .catch(e => { $("#status").textContent = "자료를 불러오지 못했습니다: " + e; });
