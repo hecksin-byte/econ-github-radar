@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: radar
@@ -34,3 +35,40 @@ jobs:
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "data: daily update $(date -u +%F)"
           git push
+      - name: Close recovered radar issues
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          issues=$(gh issue list --state open --search 'label:radar-failure' --limit 1000 --json number --jq '.[].number')
+          for issue in $issues; do
+            gh issue close "$issue" --comment "Recovered: $RUN_URL"
+          done
+      - name: Report radar failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          label=$(gh label list --search radar-failure --json name --jq '.[] | select(.name == "radar-failure") | .name')
+          if [[ -z "$label" ]]; then
+            gh label create radar-failure --color B60205 --force
+          fi
+          issue=$(gh issue list --state open --label radar-failure --limit 1 --json number --jq '.[0].number // empty')
+          body="$RUNNER_TEMP/radar-failure.md"
+          cat > "$body" <<EOF
+          Run: $RUN_URL
+          Event: $GITHUB_EVENT_NAME
+          Ref: $GITHUB_REF
+          UTC: $(date -u +%FT%TZ)
+
+          cc @hecksin-byte
+          EOF
+          if [[ -n "$issue" ]]; then
+            gh issue comment "$issue" --body-file "$body"
+          else
+            gh issue create --title "daily radar failed" --label radar-failure --body-file "$body"
+          fi

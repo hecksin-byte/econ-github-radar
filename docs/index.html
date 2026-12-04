@@ -187,8 +187,10 @@ document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
 Promise.all(["data/repos", "data/watch", "data/meta", "curated"].map(n => fetch(`${n}.json`, { cache: "no-store" }).then(r => r.json())))
   .then(([repos, watch, meta, curated]) => {
     D = { repos, watch, meta, curated };
-    const when = new Date(meta.last_run).toLocaleString("ko-KR", { timeZone: "Asia/Seoul" });
+    const lastRun = new Date(meta.last_run);
+    const when = lastRun.toLocaleString("ko-KR", { timeZone: "Asia/Seoul" });
     $("#status").innerHTML = `경제학자에게 쓸모 있는 GitHub 저장소와 큐레이션 목록의 변화를 매일 모읍니다. 마지막 갱신 ${esc(when)} (KST)`
+      + (Date.now() - lastRun.getTime() > 36 * 60 * 60 * 1000 ? '<br><span class="err">데이터가 36시간 넘게 갱신되지 않았습니다. Actions 실행을 확인하세요.</span>' : "")
       + (meta.errors.length ? `<br><span class="err">지난 실행 오류 ${meta.errors.length}건: ${esc(meta.errors.join(" / "))}</span>` : "");
     render();
   })
