@@ -13,6 +13,7 @@
 | `config.json` | 검색어, 기간, 최소 별 수, 감시 목록 |
 | `docs/index.html` | GitHub Pages 웹페이지 |
 | `docs/data/*.json` | 수집 결과(Actions가 매일 커밋) |
+| `docs/feed.xml` | RSS 피드: https://hecksin-byte.github.io/econ-github-radar/feed.xml |
 | `.github/workflows/radar.yml` | 매일 06:17 KST 실행 |
 
 ## 바꾸는 법

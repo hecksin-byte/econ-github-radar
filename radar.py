@@ -7,6 +7,7 @@ Results go to docs/data/*.json, which docs/index.html reads. Standard library on
 """
 
 import datetime as dt
+import email.utils
 import json
 import os
 import re
@@ -16,6 +17,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
+from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "docs" / "data"
@@ -89,6 +91,35 @@ def merge_repo(repos, item, query, today):
     return repos
 
 
+def build_feed(repos, watch, site, limit=100):
+    """RSS 2.0 feed of new repositories and links added to watched lists after their baseline."""
+    items = []
+    for name, r in repos.items():
+        items.append((r["first_seen"], f"[새 저장소] {name}", r["url"], f"repo:{name}",
+                      f"★ {r['stars']} · 만든 날 {r['created_at']} · {r['description']}"))
+    for name, w in watch.items():
+        for url, l in w["links"].items():
+            if l["first_seen"] > w["baseline_date"] and "removed" not in l:
+                where = f"{name} › {l['section']}" if l["section"] else name
+                items.append((l["first_seen"], f"[{where}] {l['text'] or url}", url, f"link:{name}:{url}",
+                              f"{w['url']} 목록에 추가된 링크: {url}"))
+    items.sort(key=lambda i: (i[0], i[1]), reverse=True)
+
+    def pub(day):
+        return email.utils.format_datetime(dt.datetime.fromisoformat(day).replace(tzinfo=dt.timezone.utc))
+
+    out = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0"><channel>',
+           "<title>Econ GitHub Radar</title>", f"<link>{escape(site)}</link>",
+           "<description>경제학자에게 쓸모 있는 새 GitHub 저장소와 큐레이션 목록의 새 항목</description>",
+           "<language>ko</language>"]
+    for day, title, link, guid, desc in items[:limit]:
+        out.append(f"<item><title>{escape(title)}</title><link>{escape(link)}</link>"
+                   f'<guid isPermaLink="false">{escape(guid)}</guid><pubDate>{pub(day)}</pubDate>'
+                   f"<description>{escape(desc)}</description></item>")
+    out.append("</channel></rss>")
+    return "\n".join(out) + "\n"
+
+
 def gh(path, accept="application/vnd.github+json"):
     req = urllib.request.Request(API + path, headers={"Accept": accept, "User-Agent": "econ-github-radar"})
     token = os.environ.get("GITHUB_TOKEN")
@@ -158,6 +189,8 @@ def main():
     run_watch(cfg, watch, today, errors)
     save("repos.json", repos)
     save("watch.json", watch)
+    with open(ROOT / "docs" / "feed.xml", "w", encoding="utf-8", newline="\n") as f:
+        f.write(build_feed(repos, watch, cfg["site_url"]))
     save("meta.json", {"last_run": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
                        "search_hits": hits, "errors": errors,
                        "lookback_days": cfg["search"]["lookback_days"],

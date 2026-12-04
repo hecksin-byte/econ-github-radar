@@ -69,5 +69,21 @@ class MergeRepos(unittest.TestCase):
         self.assertEqual(r["queries"], ["topic:economics", "economists in:description"])
 
 
+class Feed(unittest.TestCase):
+    def test_feed_has_new_repos_and_new_links_but_not_baseline_links(self):
+        repos = {"o/r": {"url": "https://github.com/o/r", "description": "econ & data", "stars": 7,
+                         "topics": [], "first_seen": "2026-12-04", "created_at": "2026-12-01"}}
+        watch = radar.merge_watch(None, {"https://old": {"text": "old", "section": "S"}}, "2026-12-01")
+        watch = radar.merge_watch(watch, {"https://old": {"text": "old", "section": "S"},
+                                          "https://new": {"text": "New data", "section": "Labor"}}, "2026-12-05")
+        watch["url"] = "https://github.com/a/list"
+        xml = radar.build_feed(repos, {"a/list": watch}, "https://example.org/radar/")
+        self.assertIn("<title>[새 저장소] o/r</title>", xml)
+        self.assertIn("econ &amp; data", xml)
+        self.assertIn("<title>[a/list › Labor] New data</title>", xml)
+        self.assertNotIn("https://old", xml)
+        self.assertLess(xml.index("New data"), xml.index("o/r"))  # newest first
+
+
 if __name__ == "__main__":
     unittest.main()
