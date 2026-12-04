@@ -71,6 +71,10 @@ class ParseFormats(unittest.TestCase):
         self.assertIn("Reserve Bank of Australia", row["text"])
         self.assertEqual(links["https://www.bcentral.cl"]["text"], "BCCh")
 
+    def test_bare_url_in_bibtex_ends_before_braces(self):
+        links = radar.parse_links("url = {https://github.com/o/r}}")
+        self.assertEqual(set(links), {"https://github.com/o/r"})
+
     def test_images_are_not_links(self):
         links = radar.parse_links(TABLE)
         self.assertNotIn("https://img.example.org/logo.png", links)
@@ -90,6 +94,30 @@ class ParseFormats(unittest.TestCase):
         kept = radar.exclude_urls(links, ["/meta.yml"])
         self.assertNotIn("https://github.com/x/meta.yml", kept)
         self.assertIn("https://crops.example.org", kept)
+
+
+class RunWatch(unittest.TestCase):
+    def test_drops_self_links_and_workflows(self):
+        from unittest import mock
+
+        readme = """https://github.com/o/r
+https://github.com/o/r.git
+https://github.com/o/r/commits/main
+https://github.com/o/r/
+https://GitHub.com/O/R
+https://github.com/o/r#readme
+https://github.com/o/r?tab=readme
+https://github.com/o/r-extra/actions/workflows/parity.yml
+https://github.com/o/r-extra
+https://github.com/o/r.github.io
+https://example.org/paper
+"""
+        watch = {}
+        with mock.patch.object(radar, "gh", side_effect=[{"html_url": "https://github.com/o/r"}, readme]):
+            radar.run_watch({"watch": ["o/r"]}, watch, "2026-12-04", [])
+        self.assertEqual(set(watch["o/r"]["links"]), {
+            "https://github.com/o/r-extra", "https://github.com/o/r.github.io", "https://example.org/paper",
+        })
 
 
 class Retry(unittest.TestCase):

@@ -28,7 +28,7 @@ MD_LINK = re.compile(r"(?<!!)\[([^\[\]]*)\]\((https?://[^)\s]+)\)")
 HTML_LINK = re.compile(r"<a\s[^>]*href=\"(https?://[^\"]+)\"[^>]*>(.*?)</a>", re.I | re.S)
 RST_LINK = re.compile(r"`([^`<]*?)\s*<(https?://[^>\s]+)>`_{1,2}")
 IMAGE = re.compile(r"!\[[^\]]*\]\([^)]*\)")
-BARE_URL = re.compile(r"https?://[^\s<>()\[\]|`\"']+")
+BARE_URL = re.compile(r"https?://[^\s<>()\[\]{}|`\"']+")
 HEADING = re.compile(r"^(#{1,6})\s+(.*?)\s*#*\s*$")
 RST_UNDERLINE = re.compile(r"^([-=~^*+\"'`#])\1{2,}\s*$")
 TAG = re.compile(r"<[^>]+>")
@@ -91,6 +91,11 @@ def filter_sections(links, sections):
 
 def exclude_urls(links, patterns):
     return {u: l for u, l in links.items() if not any(p in u for p in patterns)}
+
+
+def drop_noise(links, repo):
+    self_url = re.compile(rf"https://github\.com/{re.escape(repo)}(?:\.git)?(?:$|[/#?])", re.I)
+    return {u: l for u, l in links.items() if not self_url.match(u) and "/actions/workflows/" not in u}
 
 
 def merge_watch(old, links, today):
@@ -240,6 +245,7 @@ def run_watch(cfg, watch, today, errors):
             errors.append(f"watch '{name}': {e}")
             continue
         links = exclude_urls(parse_links(readme), exclude)
+        links = drop_noise(links, name)
         if sections:
             links = filter_sections(links, sections)
         entry = merge_watch(watch.get(name), links, today)
