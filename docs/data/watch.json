@@ -1458,7 +1458,7 @@
    }
   },
   "pushed_at": "2023-08-26",
-  "stars": 1790,
+  "stars": 1791,
   "url": "https://github.com/antontarasenko/awesome-economics"
  },
  "awelist/awesome-economics": {
@@ -2416,7 +2416,7 @@
    }
   },
   "pushed_at": "2026-12-03",
-  "stars": 80640,
+  "stars": 80645,
   "url": "https://github.com/awesomedata/awesome-public-datasets"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
@@ -2540,41 +2540,49 @@
    },
    "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-04",
     "section": "",
     "text": ""
    },
    "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills.git": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-04",
     "section": "3.2 手动安装",
     "text": "git clone --recurse-submodules"
    },
    "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/actions/workflows/validate-catalog.yml": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-04",
     "section": "",
     "text": ""
    },
    "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/commits/main": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-04",
     "section": "7. 项目历程",
     "text": "Commits"
    },
    "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/pull/17": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-04",
     "section": "5. 合集目录",
     "text": "本仓库 PR #17"
    },
    "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/pull/21": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-04",
     "section": "5. 合集目录",
     "text": "本仓库 PR #21"
    },
    "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills/pull/22": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-04",
     "section": "5. 合集目录",
     "text": "本仓库 PR #22"
    },
    "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills}": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-04",
     "section": "8. 引用",
     "text": "url     = {"
    },
@@ -2850,7 +2858,7 @@
    }
   },
   "pushed_at": "2026-12-04",
-  "stars": 5433,
+  "stars": 5437,
   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"
  },
  "brycewang-stanford/Awesome-Journal-Skills": {
@@ -2949,11 +2957,13 @@
    },
    "https://github.com/brycewang-stanford/awesome-journal-skills": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-04",
     "section": "✅ 投稿前打磨：先跑一遍机检，再让\"审稿人\"挑刺",
     "text": "/plugin marketplace add"
    },
    "https://github.com/brycewang-stanford/awesome-journal-skills.git": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-04",
     "section": "🗂 仓库结构",
     "text": "git clone"
    },
@@ -3039,7 +3049,7 @@
    }
   },
   "pushed_at": "2026-12-02",
-  "stars": 1501,
+  "stars": 1502,
   "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
@@ -3230,21 +3240,25 @@
    },
    "https://github.com/brycewang-stanford/awesome-econometric-books-with-code": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-04",
     "section": "StatsPAI ecosystem",
     "text": "awesome-econometric-books-with-code"
    },
    "https://github.com/brycewang-stanford/awesome-econometric-books-with-code.git": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-04",
     "section": "快速开始",
     "text": "git clone"
    },
    "https://github.com/brycewang-stanford/awesome-econometric-books-with-code/actions/workflows/parity.yml": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-04",
     "section": "计量经济学教材及其代码：StatsPAI 复现与 Stata 核对",
     "text": ""
    },
    "https://github.com/brycewang-stanford/awesome-econometric-books-with-code}}": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-04",
     "section": "引用",
     "text": "howpublished = {\\url{"
    },
@@ -3680,7 +3694,7 @@
    }
   },
   "pushed_at": "2026-12-04",
-  "stars": 3,
+  "stars": 4,
   "url": "https://github.com/brycewang-stanford/awesome-econometric-books-with-code"
  },
  "brycewang-stanford/lit-review-agent-tools": {
@@ -4158,6 +4172,7 @@
    },
    "https://github.com/dkgaraujo/OpenSourcedMacroModels/pulls": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-04",
     "section": "Objective",
     "text": "here"
    },
@@ -5471,6 +5486,7 @@
    },
    "https://github.com/hanlulong/awesome-ai-for-economists/commits/main": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-04",
     "section": "Awesome AI for Economists [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
     "text": ""
    },
@@ -6750,6 +6766,7 @@
    },
    "https://github.com/toddrjones/datasets/blob/main/contributing.md": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-04",
     "section": "Free Datasets for Social Science and Economic Research",
     "text": "contribute"
    },
@@ -7640,7 +7657,7 @@
    }
   },
   "pushed_at": "2026-12-01",
-  "stars": 682,
+  "stars": 683,
   "url": "https://github.com/toddrjones/datasets"
  }
 }

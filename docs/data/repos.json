@@ -312,7 +312,7 @@
   "queries": [
    "economists in:name,description"
   ],
-  "stars": 12,
+  "stars": 13,
   "topics": [
    "academic-writing",
    "adversarial-training",
@@ -604,7 +604,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 682,
+  "stars": 683,
   "topics": [
    "applied-microeconomics",
    "awesome-list",
