@@ -185,13 +185,36 @@
   ],
   "url": "https://github.com/autorekt/autorekt"
  },
+ "brycewang-stanford/awesome-econometric-books-with-code": {
+  "created_at": "2026-11-27",
+  "description": "Econometrics textbooks with code, and a Python version of each in StatsPAI, checked against Stata",
+  "first_seen": "2026-12-05",
+  "hidden": false,
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-12-05",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 8,
+  "topics": [
+   "causal-inference",
+   "econometrics",
+   "python",
+   "replication",
+   "reproducible-research",
+   "stata",
+   "statspai",
+   "textbook"
+  ],
+  "url": "https://github.com/brycewang-stanford/awesome-econometric-books-with-code"
+ },
  "brycewang-stanford/p-hacking-skills": {
   "created_at": "2026-09-03",
   "description": "How fast can a coding agent p-hack? Measured: on known-zero data, realistic searches manufacture p<.05 on 33-97% of null draws, in ~1 second each. Instrumented specification-search engine + 11 Claude Code skills for econometric designs; every search leaves a verifiable ledger and an honest p-value. Research and teaching use only.",
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-02",
+  "pushed_at": "2026-12-04",
   "queries": [
    "topic:econometrics"
   ],
@@ -308,7 +331,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-01",
+  "pushed_at": "2026-12-04",
   "queries": [
    "economists in:name,description"
   ],
@@ -351,7 +374,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-03",
+  "pushed_at": "2026-12-04",
   "queries": [
    "topic:econometrics"
   ],
@@ -506,7 +529,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 45,
+  "stars": 46,
   "topics": [
    "bloomberg-terminal",
    "finance",
@@ -604,7 +627,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 683,
+  "stars": 687,
   "topics": [
    "applied-microeconomics",
    "awesome-list",

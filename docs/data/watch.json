@@ -2415,8 +2415,8 @@
     "text": "ZnajdzNajem Polish Rental Price Index - Open dataset of long-term residential rental market [...]"
    }
   },
-  "pushed_at": "2026-12-03",
-  "stars": 80645,
+  "pushed_at": "2026-12-04",
+  "stars": 80663,
   "url": "https://github.com/awesomedata/awesome-public-datasets"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
@@ -2858,7 +2858,7 @@
    }
   },
   "pushed_at": "2026-12-04",
-  "stars": 5437,
+  "stars": 5442,
   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"
  },
  "brycewang-stanford/Awesome-Journal-Skills": {
@@ -3049,7 +3049,7 @@
    }
   },
   "pushed_at": "2026-12-02",
-  "stars": 1502,
+  "stars": 1505,
   "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
@@ -3367,10 +3367,15 @@
     "section": "时间序列与预测",
     "text": "fpp3"
    },
+   "https://github.com/scunning1975/causal-inference-class": {
+    "first_seen": "2026-12-05",
+    "section": "因果推断与政策评估",
+    "text": "causal-inference-class"
+   },
    "https://github.com/scunning1975/mixtape": {
     "first_seen": "2026-12-04",
     "section": "因果推断与政策评估",
-    "text": "代码"
+    "text": "代码与数据"
    },
    "https://github.com/tidy-finance/website": {
     "first_seen": "2026-12-04",
@@ -3417,10 +3422,15 @@
     "section": "因果推断与政策评估",
     "text": "*Causal Inference: What If*"
    },
+   "https://mixtape-1ed.netlify.app": {
+    "first_seen": "2026-12-05",
+    "section": "因果推断与政策评估",
+    "text": "*Causal Inference: The Mixtape*"
+   },
    "https://mixtape.scunning.com": {
     "first_seen": "2026-12-04",
     "section": "因果推断与政策评估",
-    "text": "*Causal Inference: The Mixtape*"
+    "text": "*Causal Inference: The Remix*"
    },
    "https://osmdogan.github.io/Python_Book": {
     "first_seen": "2026-12-04",
@@ -3693,8 +3703,8 @@
     "text": "*Applied Econometrics with R*"
    }
   },
-  "pushed_at": "2026-12-04",
-  "stars": 4,
+  "pushed_at": "2026-12-05",
+  "stars": 8,
   "url": "https://github.com/brycewang-stanford/awesome-econometric-books-with-code"
  },
  "brycewang-stanford/lit-review-agent-tools": {
@@ -7657,7 +7667,7 @@
    }
   },
   "pushed_at": "2026-12-01",
-  "stars": 683,
+  "stars": 687,
   "url": "https://github.com/toddrjones/datasets"
  }
 }
