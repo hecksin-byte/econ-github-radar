@@ -303,6 +303,34 @@ class Llm(unittest.TestCase):
             self.assertEqual(client.calls, [])
 
 
+class Probe(unittest.TestCase):
+    def probe(self, client, id_="kobaltgit/statcraft"):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        root = make_root(tmp.name)
+        code = enrich.probe(root, id_, client=client)
+        self.assertFalse((root / "docs/enriched.json").exists())  # a probe never saves
+        return code, client
+
+    def test_valid_result_exits_zero_and_sends_one_item(self):
+        code, client = self.probe(FakeClient([good("kobaltgit/statcraft")]))
+        self.assertEqual(code, 0)
+        self.assertEqual(len(client.calls), 1)
+        self.assertIn('"id": "kobaltgit/statcraft"', client.calls[0]["messages"][0]["content"])
+
+    def test_invalid_refused_failed_or_unknown_exits_one(self):
+        for client, id_ in ((FakeClient([good("kobaltgit/statcraft", desc_ko="English only")]), "kobaltgit/statcraft"),
+                            (FakeClient([good("kobaltgit/statcraft")], stop_reason="refusal"), "kobaltgit/statcraft"),
+                            (FakeClient([], boom=True), "kobaltgit/statcraft"),
+                            (FakeClient([]), "no/such-item")):
+            code, _ = self.probe(client, id_)
+            self.assertEqual(code, 1, id_)
+
+    def test_empty_id_probes_first_item(self):
+        code, client = self.probe(FakeClient([good("kobaltgit/statcraft")]), "")
+        self.assertEqual(code, 0)
+
+
 class Validate(unittest.TestCase):
     def test_validate_exit_codes(self):
         with tempfile.TemporaryDirectory() as tmp:

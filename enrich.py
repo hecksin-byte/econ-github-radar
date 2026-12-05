@@ -9,9 +9,11 @@ The collection must not fail because of this step.
     python enrich.py             normal run
     python enrich.py --offline   never calls the API
     python enrich.py --validate  check the whole enriched.json, exit 1 on any invalid entry
+    python enrich.py --probe ID  one real API call for one item (default: the first), checked but never saved
 """
 
 import argparse
+import copy
 import hashlib
 import json
 import os
@@ -380,6 +382,33 @@ def run(root, offline=False, client=None):
     print(f"enriched={len(enriched['items'])} pending={len(pending)} llm_stored={stored}")
 
 
+def probe(root, id_="", client=None):
+    """Translate one item with the API and check the result without saving anything. Returns an exit code."""
+    items, _ = collect(root)
+    item = items.get(id_) if id_ else next(iter(items.values()), None)
+    if item is None:
+        print(f"probe: unknown id {id_!r}")
+        return 1
+    model = os.environ.get("RADAR_MODEL") or DEFAULT_MODEL
+    trial = copy.deepcopy(load_json(root / "docs" / "enriched.json", {"version": 1, "items": {}}))
+    try:
+        if client is None:
+            import anthropic
+            client = anthropic.Anthropic()
+        results = call_llm(client, model, [item])
+    except Exception as e:
+        print(f"probe: API call failed: {type(e).__name__}: {e}")
+        return 1
+    stored = apply_llm(trial, [item], results or [], model, radar.today_kst())
+    print(f"probe: id={item['id']} model={model} results={len(results or [])} valid={stored}")
+    if not stored:
+        return 1
+    e = trial["items"][item["id"]]
+    print(json.dumps({k: e[k] for k in ("title_ko", "desc_ko", "fields", "type", "section", "relevance", "reason_ko")},
+                     ensure_ascii=False))
+    return 0
+
+
 def validate(root):
     """Check every entry; entries whose src_hash differs from the current source count as invalid."""
     enriched = load_json(root / "docs" / "enriched.json", {"items": {}})
@@ -404,9 +433,12 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--offline", action="store_true", help="never call the API")
     ap.add_argument("--validate", action="store_true", help="validate enriched.json and exit")
+    ap.add_argument("--probe", nargs="?", const="", metavar="ID", help="one API call for one item, not saved")
     args = ap.parse_args(argv)
     if args.validate:
         return validate(radar.ROOT)
+    if args.probe is not None:
+        return probe(radar.ROOT, args.probe)
     run(radar.ROOT, offline=args.offline)
     return 0
 
