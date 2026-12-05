@@ -41,7 +41,7 @@ def make_root(tmp):
 
 def good(id_, **kw):
     r = {"id": id_, "title_ko": "Rust 통계분석 패키지", "desc_ko": "Rust로 만든 통계분석 패키지예요.",
-         "fields": ["social"], "type": "tool", "relevance": "support",
+         "fields": ["social"], "type": "tool", "section": "method", "relevance": "support",
          "reason_ko": "경제학 전용은 아니지만, 범용 통계분석에 쓸 수 있어요."}
     r.update(kw)
     return r
@@ -49,7 +49,7 @@ def good(id_, **kw):
 
 def entry(**kw):
     e = {"title_ko": "경제·사회과학 데이터 모음", "desc_ko": "데이터 출처를 모았어요.", "fields": ["social"],
-         "type": "list", "relevance": "core", "reason_ko": "", "src_hash": "0123456789abcdef",
+         "type": "list", "section": "data", "relevance": "core", "reason_ko": "", "src_hash": "0123456789abcdef",
          "by": "llm", "labels_by": "llm", "model": "m", "at": TODAY}
     e.update(kw)
     return e
@@ -123,6 +123,20 @@ class RuleFallback(unittest.TestCase):
         e = enrich.rule_entry(item, TODAY)
         self.assertEqual((e["type"], e["fields"], e["relevance"]), ("list", ["macro"], "core"))
 
+    def test_section_rules(self):
+        cases = [  # (type, fields) -> section
+            (("tool", ["econometrics"]), "method"), (("tool", ["macro"]), "model"), (("tool", ["finance"]), "model"),
+            (("tool", ["social"]), "workflow"), (("data", ["macro"]), "data"), (("course", ["micro"]), "learn"),
+            (("paper", ["social"]), "papers"), (("list", ["social"]), "community"),
+            (("reading", ["social"]), "community"), (("tool", ["econometrics", "ai"]), "ai"),
+        ]
+        for (type_, fields), section in cases:
+            self.assertEqual(enrich.rule_section(type_, fields), section, (type_, fields))
+
+    def test_rule_entry_has_valid_section(self):
+        self.assertEqual(self.rule("kobaltgit/statcraft")["section"], "ai")
+        self.assertEqual(self.rule("toddrjones/datasets")["section"], "community")
+
 
 class Validator(unittest.TestCase):
     def test_width_counts_hangul_as_two(self):
@@ -137,7 +151,7 @@ class Validator(unittest.TestCase):
             entry(title_ko="가" * 17), entry(desc_ko="x" * 10), entry(desc_ko="가" * 121),
             entry(reason_ko="이유"), entry(relevance="support", reason_ko="가" * 61),
             entry(relevance="support", reason_ko=""), entry(desc_ko="링크 <b>예요"),
-            entry(desc_ko="http 주소예요"), entry(title_ko=""),
+            entry(desc_ko="http 주소예요"), entry(title_ko=""), entry(section="other"), entry(section=None),
         ]
         for c in cases:
             self.assertTrue(enrich.problems(c), c)
@@ -193,7 +207,7 @@ class Pending(unittest.TestCase):
     def stale_manual_root(self, tmp):
         root = make_root(tmp)
         stale = entry(by="manual", labels_by="manual", model=None, src_hash="a" * 16, fields=["econometrics", "macro"],
-                      type="data", relevance="support", reason_ko="연구 보조용이에요.")
+                      type="data", section="model", relevance="support", reason_ko="연구 보조용이에요.")
         write(root, "docs/enriched.json", {"version": 1, "items": {"kobaltgit/statcraft": stale}})
         return root
 
@@ -203,8 +217,8 @@ class Pending(unittest.TestCase):
             enrich.run(root, client=FakeClient([], boom=True))
             e = json.loads((root / "docs/enriched.json").read_text(encoding="utf-8"))["items"]["kobaltgit/statcraft"]
             self.assertEqual((e["title_ko"], e["desc_ko"], e["reason_ko"], e["by"]), ("", "", "", "rule"))
-            self.assertEqual((e["fields"], e["type"], e["relevance"], e["labels_by"]),
-                             (["econometrics", "macro"], "data", "support", "manual"))
+            self.assertEqual((e["fields"], e["type"], e["section"], e["relevance"], e["labels_by"]),
+                             (["econometrics", "macro"], "data", "model", "support", "manual"))
             items, _ = enrich.collect(root)
             self.assertEqual(e["src_hash"], items["kobaltgit/statcraft"]["hash"])
             ko = json.loads((root / "docs/ko.json").read_text(encoding="utf-8"))
@@ -217,10 +231,11 @@ class Pending(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = self.stale_manual_root(tmp)
             enrich.run(root, client=FakeClient([good("kobaltgit/statcraft", fields=["ai"], type="tool",
-                                                     relevance="core")]))
+                                                     section="ai", relevance="core")]))
             e = json.loads((root / "docs/enriched.json").read_text(encoding="utf-8"))["items"]["kobaltgit/statcraft"]
             self.assertEqual((e["by"], e["labels_by"]), ("llm", "manual"))
-            self.assertEqual((e["fields"], e["type"], e["relevance"]), (["econometrics", "macro"], "data", "support"))
+            self.assertEqual((e["fields"], e["type"], e["section"], e["relevance"]),
+                             (["econometrics", "macro"], "data", "model", "support"))
             self.assertEqual(e["title_ko"], "Rust 통계분석 패키지")
             self.assertEqual(enrich.problems(e), [])
 
@@ -271,6 +286,9 @@ class Llm(unittest.TestCase):
         self.assertEqual(kw["fallbacks"], "default")
         self.assertEqual(kw["betas"], ["server-side-fallback-2026-07-01"])
         self.assertIn("untrusted", kw["messages"][0]["content"])
+        item_schema = kw["output_config"]["format"]["schema"]["properties"]["items"]["items"]
+        self.assertIn("section", item_schema["required"])
+        self.assertEqual(item_schema["properties"]["section"]["enum"], enrich.SECTIONS)
 
     def test_refusal_and_api_error_are_skipped(self):
         for client in (FakeClient([good("kobaltgit/statcraft")], stop_reason="refusal"),

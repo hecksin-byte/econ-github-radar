@@ -12,6 +12,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "data",
    "src_hash": "c0a14bb4dd20e072",
    "title_ko": "일본 금융·경제 데이터 모음",
    "type": "list"
@@ -27,6 +28,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "community",
    "src_hash": "a5d43f1436734a4f",
    "title_ko": "경제학자를 위한 링크 모음",
    "type": "list"
@@ -42,6 +44,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "data",
    "src_hash": "6db9f8de1e984756",
    "title_ko": "App Store 가격지수 데이터",
    "type": "data"
@@ -58,6 +61,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "data",
    "src_hash": "f7c6fff86e2a95f1",
    "title_ko": "경제학 데이터·도구 모음",
    "type": "list"
@@ -73,6 +77,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 분야별 공개 데이터를 찾을 때 쓸 수 있어요.",
    "relevance": "support",
+   "section": "data",
    "src_hash": "bb6ac3c83e8e988d",
    "title_ko": "주제별 공개 데이터셋 모음",
    "type": "list"
@@ -89,6 +94,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "ai",
    "src_hash": "0af7a82859c594b9",
    "title_ko": "실증연구 에이전트 스킬 모음",
    "type": "list"
@@ -104,6 +110,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "learn",
    "src_hash": "de044f2421ed43b4",
    "title_ko": "계량경제학 교재와 코드 모음",
    "type": "list"
@@ -120,6 +127,7 @@
    "model": null,
    "reason_ko": "연구 내용보다 투고 형식에 가깝지만, 투고 전 점검에 쓸 수 있어요.",
    "relevance": "support",
+   "section": "ai",
    "src_hash": "004ef6ffbca24c35",
    "title_ko": "학술지별 투고 준비 스킬 모음",
    "type": "list"
@@ -135,6 +143,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 선행연구를 찾고 정리할 때 쓸 수 있어요.",
    "relevance": "support",
+   "section": "ai",
    "src_hash": "5b192b1cb8dfb19f",
    "title_ko": "문헌 검토 AI 도구 모음",
    "type": "list"
@@ -151,6 +160,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "ai",
    "src_hash": "b85f1a2980a1b619",
    "title_ko": "코딩 에이전트의 p-해킹 실험",
    "type": "paper"
@@ -166,6 +176,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "data",
    "src_hash": "1b4279d6e003ccee",
    "title_ko": "World Bank 국제 거시 데이터",
    "type": "data"
@@ -181,6 +192,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "community",
    "src_hash": "9a3738ac84d97bdd",
    "title_ko": "Grasping Reality 경제학 블로그",
    "type": "reading"
@@ -196,6 +208,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "data",
    "src_hash": "bb4ebac8a7a05e90",
    "title_ko": "개발경제학 데이터 블로그",
    "type": "list"
@@ -211,6 +224,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "community",
    "src_hash": "172e12ce3fce74e8",
    "title_ko": "EconAcademics 연구 블로그 모음",
    "type": "reading"
@@ -226,6 +240,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "learn",
    "src_hash": "73e175f3ba41115f",
    "title_ko": "경제학 수업용 온라인 게임",
    "type": "course"
@@ -241,6 +256,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "community",
    "src_hash": "58330cd3e842d37e",
    "title_ko": "경제학 Q&A 사이트",
    "type": "reading"
@@ -257,6 +273,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "learn",
    "src_hash": "e5b35a32b2c0c08a",
    "title_ko": "경제학 기본 방정식 문답",
    "type": "reading"
@@ -272,6 +289,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "workflow",
    "src_hash": "05ea19c80c126490",
    "title_ko": "경제학자가 많이 쓰는 프로그램",
    "type": "list"
@@ -287,6 +305,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "community",
    "src_hash": "28ee1f90e103b1ce",
    "title_ko": "Economist's View 경제학 블로그",
    "type": "reading"
@@ -302,6 +321,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, Python으로 계량분석을 할 때 써요.",
    "relevance": "support",
+   "section": "method",
    "src_hash": "c440f92aeb94aae4",
    "title_ko": "Python 계량분석 환경",
    "type": "tool"
@@ -317,6 +337,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "workflow",
    "src_hash": "8859230fcd0f73b7",
    "title_ko": "RePEc 소프트웨어 이용 통계",
    "type": "list"
@@ -332,6 +353,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "community",
    "src_hash": "fdd242ceb2d8acfd",
    "title_ko": "Marginal Revolution 블로그",
    "type": "reading"
@@ -347,6 +369,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "papers",
    "src_hash": "ef806519f4c59485",
    "title_ko": "NBER 워킹페이퍼",
    "type": "paper"
@@ -363,6 +386,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "learn",
    "src_hash": "28bdd879e48f2ead",
    "title_ko": "MIT OCW 경제학 강의",
    "type": "course"
@@ -378,6 +402,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 구하기 어려운 데이터를 물어볼 때 써요.",
    "relevance": "support",
+   "section": "data",
    "src_hash": "83ac6e80940a6b0f",
    "title_ko": "공개 데이터 질문 게시판",
    "type": "reading"
@@ -393,6 +418,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "papers",
    "src_hash": "175d42184a64f31c",
    "title_ko": "RePEc 경제학 연구 서비스",
    "type": "list"
@@ -408,6 +434,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "community",
    "src_hash": "639ac38f893952be",
    "title_ko": "AEA 경제학자용 링크 목록",
    "type": "list"
@@ -423,6 +450,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 선행연구를 찾고 인용을 확인할 때 써요.",
    "relevance": "support",
+   "section": "papers",
    "src_hash": "138bca4b78659629",
    "title_ko": "Google Scholar 학술 검색",
    "type": "tool"
@@ -438,6 +466,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "papers",
    "src_hash": "9f1913766d8d0652",
    "title_ko": "SSRN 경제학 워킹페이퍼",
    "type": "paper"
@@ -453,6 +482,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 분석 폴더와 코드를 정리할 때 참고해요.",
    "relevance": "support",
+   "section": "workflow",
    "src_hash": "3541bd07db3b30ea",
    "title_ko": "통계분석 프로젝트 관리 요령",
    "type": "reading"
@@ -468,6 +498,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "community",
    "src_hash": "5e22836424b8cd7d",
    "title_ko": "IGM 경제학자 정책 설문",
    "type": "reading"
@@ -483,6 +514,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "data",
    "src_hash": "4f2627885e404b53",
    "title_ko": "IMF 거시경제 데이터",
    "type": "data"
@@ -498,6 +530,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, LaTeX 논문을 쉽게 쓸 때 써요.",
    "relevance": "support",
+   "section": "workflow",
    "src_hash": "b2da5ad515d92a13",
    "title_ko": "LyX LaTeX 편집기",
    "type": "tool"
@@ -513,6 +546,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 경제모형을 풀고 최적화할 때 써요.",
    "relevance": "support",
+   "section": "model",
    "src_hash": "0a25379ea3e6de9a",
    "title_ko": "Matlab 수치계산 소프트웨어",
    "type": "tool"
@@ -528,6 +562,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 이론 모형의 식을 풀 때 써요.",
    "relevance": "support",
+   "section": "model",
    "src_hash": "37812f82a0751b5b",
    "title_ko": "Sage 무료 수학 소프트웨어",
    "type": "tool"
@@ -543,6 +578,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "method",
    "src_hash": "85133d2e0b2fbef7",
    "title_ko": "Stata 통계분석 소프트웨어",
    "type": "tool"
@@ -558,6 +594,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 논문에 넣을 도표를 그릴 때 써요.",
    "relevance": "support",
+   "section": "workflow",
    "src_hash": "f9d367bb7bd8823d",
    "title_ko": "TikZ 그래프 그리기 예제",
    "type": "tool"
@@ -573,6 +610,7 @@
    "model": null,
    "reason_ko": "연구 자료는 아니지만, 대학별 경제학 순위를 비교할 때 볼 수 있어요.",
    "relevance": "low",
+   "section": "career",
    "src_hash": "38a3bede984d40ec",
    "title_ko": "QS 경제학 대학 순위 2016",
    "type": "list"
@@ -588,6 +626,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "community",
    "src_hash": "2b40e3dabb416194",
    "title_ko": "VOX CEPR 경제학 칼럼",
    "type": "reading"
@@ -603,6 +642,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 믿을 만한 교육 자료를 찾을 때 써요.",
    "relevance": "support",
+   "section": "workflow",
    "src_hash": "54226e8b876052a6",
    "title_ko": "교육기관 사이트 검색",
    "type": "tool"
@@ -618,6 +658,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "community",
    "src_hash": "7669a14847fa53f1",
    "title_ko": "경제학 블로그 통합 검색",
    "type": "tool"
@@ -633,6 +674,7 @@
    "model": null,
    "reason_ko": "경제학 전용인지 분명하지 않지만, 데이터 출처를 한 번에 찾을 때 써요.",
    "relevance": "support",
+   "section": "data",
    "src_hash": "c244405d1ba1b113",
    "title_ko": "데이터 출처 200곳 통합 검색",
    "type": "tool"
@@ -648,6 +690,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "community",
    "src_hash": "67dfd977111f733e",
    "title_ko": "경제학 Discord 커뮤니티",
    "type": "reading"
@@ -663,6 +706,7 @@
    "model": null,
    "reason_ko": "연구 자료는 아니지만, 학위 뒤 교수·연구직을 찾을 때 써요.",
    "relevance": "support",
+   "section": "career",
    "src_hash": "c66add538203df84",
    "title_ko": "EconJobMarket 학계 채용 공고",
    "type": "list"
@@ -678,6 +722,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 큰 데이터 파일을 버전 관리할 때 써요.",
    "relevance": "support",
+   "section": "workflow",
    "src_hash": "17f1bb58f2f6b2c7",
    "title_ko": "Git 대용량 파일 저장",
    "type": "tool"
@@ -693,6 +738,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 분석 코드와 원고의 변경을 관리할 때 써요.",
    "relevance": "support",
+   "section": "workflow",
    "src_hash": "114dd4599f2ade85",
    "title_ko": "Git 버전 관리 시스템",
    "type": "tool"
@@ -708,6 +754,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 재현 코드와 데이터를 공개할 때 써요.",
    "relevance": "support",
+   "section": "workflow",
    "src_hash": "b361699b0237d08f",
    "title_ko": "GitHub 코드·데이터 저장소",
    "type": "tool"
@@ -723,6 +770,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "model",
    "src_hash": "53c75933ec23fb0a",
    "title_ko": "EconForge 경제모형 풀이 패키지",
    "type": "tool"
@@ -738,6 +786,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "model",
    "src_hash": "5099dd326a187549",
    "title_ko": "QuantEcon 정량경제학 라이브러리",
    "type": "tool"
@@ -753,6 +802,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "people",
    "src_hash": "df1b76375581552c",
    "title_ko": "Oxford 경제학자 GitHub",
    "type": "paper"
@@ -768,6 +818,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "model",
    "src_hash": "afefbf105bb9d5c8",
    "title_ko": "Python 계산경제학 저장소",
    "type": "tool"
@@ -783,6 +834,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "learn",
    "src_hash": "23c007f03f48c7cf",
    "title_ko": "ZICE 2014 계산경제학 강의",
    "type": "course"
@@ -798,6 +850,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "people",
    "src_hash": "2ae029d2d74433d5",
    "title_ko": "Bonn 대학 경제학자 GitHub",
    "type": "paper"
@@ -813,6 +866,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "model",
    "src_hash": "cc23e07081f79e42",
    "title_ko": "이질적 경제주체 모형 풀이 도구",
    "type": "tool"
@@ -828,6 +882,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "community",
    "src_hash": "4f3c9bbae6f9eff4",
    "title_ko": "거시경제학 퍼즐 목록",
    "type": "list"
@@ -843,6 +898,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "model",
    "src_hash": "cf505c87caeb1212",
    "title_ko": "DSGE 모형 풀이·추정 도구",
    "type": "tool"
@@ -858,6 +914,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "people",
    "src_hash": "280ea655e249c5ca",
    "title_ko": "Bonn 대학 경제학자 GitHub",
    "type": "paper"
@@ -873,6 +930,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "people",
    "src_hash": "e87f15028c524339",
    "title_ko": "경제학자 jesusfv의 GitHub",
    "type": "paper"
@@ -888,6 +946,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "people",
    "src_hash": "90b12e108d878836",
    "title_ko": "ANU 경제학자 GitHub",
    "type": "paper"
@@ -903,6 +962,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "learn",
    "src_hash": "45f18472a153f7dc",
    "title_ko": "NYU 계산경제학 강의 2016",
    "type": "course"
@@ -918,6 +978,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "people",
    "src_hash": "f7ce7d10ab022d68",
    "title_ko": "Northwestern 경제학자 GitHub",
    "type": "paper"
@@ -933,6 +994,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "people",
    "src_hash": "ba3a25d99bf25d0c",
    "title_ko": "IIES 경제학자 GitHub",
    "type": "paper"
@@ -948,6 +1010,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "people",
    "src_hash": "a78f463935f2956f",
    "title_ko": "ANU 경제학자 GitHub",
    "type": "paper"
@@ -964,6 +1027,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "learn",
    "src_hash": "961b6aba5510bb4d",
    "title_ko": "OpenStax 경제학 교재",
    "type": "course"
@@ -979,6 +1043,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "people",
    "src_hash": "d640694ea326f78b",
    "title_ko": "경제학자 robertdkirkby의 GitHub",
    "type": "paper"
@@ -994,6 +1059,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "model",
    "src_hash": "012aff93a6a27b32",
    "title_ko": "Python 금융경제학 계산 도구",
    "type": "tool"
@@ -1009,6 +1075,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "people",
    "src_hash": "d9dbee2eaf3537c2",
    "title_ko": "아이슬란드 통계청 경제학자",
    "type": "paper"
@@ -1024,6 +1091,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "model",
    "src_hash": "b52c8aab92fed66c",
    "title_ko": "VFI Toolkit 가치함수 반복 도구",
    "type": "tool"
@@ -1039,6 +1107,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "papers",
    "src_hash": "29aca6015125c8fd",
    "title_ko": "IDEAS 경제학 문헌 데이터베이스",
    "type": "paper"
@@ -1054,6 +1123,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "career",
    "src_hash": "e8fe636199feef1f",
    "title_ko": "RePEc 경제학 연구기관 순위",
    "type": "list"
@@ -1069,6 +1139,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "papers",
    "src_hash": "201c08bcd4db02d4",
    "title_ko": "RePEc 많이 인용된 연구",
    "type": "list"
@@ -1084,6 +1155,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "career",
    "src_hash": "d7ddc5cb054bc284",
    "title_ko": "RePEc 경제학자 순위",
    "type": "list"
@@ -1099,6 +1171,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 계산이 무거운 경제모형을 풀 때 써요.",
    "relevance": "support",
+   "section": "model",
    "src_hash": "b47bd118acaee4ec",
    "title_ko": "Julia 과학계산 언어",
    "type": "tool"
@@ -1114,6 +1187,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 연구자 홈페이지를 만들 때 써요.",
    "relevance": "support",
+   "section": "workflow",
    "src_hash": "d42fbfc57327f63c",
    "title_ko": "GitHub Pages 정적 웹사이트",
    "type": "tool"
@@ -1129,6 +1203,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "data",
    "src_hash": "f379eea88fce0659",
    "title_ko": "FRED 거시경제 시계열 데이터",
    "type": "data"
@@ -1144,6 +1219,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "data",
    "src_hash": "ce6dae5a0c11b369",
    "title_ko": "St. Louis 연준 웹 서비스 목록",
    "type": "list"
@@ -1159,6 +1235,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "data",
    "src_hash": "ab63dacdd7559870",
    "title_ko": "통화경제학 데이터 출처 정리",
    "type": "list"
@@ -1174,6 +1251,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "data",
    "src_hash": "b49258792a6e5078",
    "title_ko": "개발경제학 데이터 모음",
    "type": "list"
@@ -1189,6 +1267,7 @@
    "model": null,
    "reason_ko": "연구 자료는 아니지만, 학위 뒤 교수·연구직을 찾을 때 써요.",
    "relevance": "support",
+   "section": "career",
    "src_hash": "e48d4a691e05ebe5",
    "title_ko": "AEA 경제학 채용 게시판",
    "type": "list"
@@ -1204,6 +1283,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "community",
    "src_hash": "29272dc4b5186110",
    "title_ko": "AEA 경제학 블로그 목록",
    "type": "list"
@@ -1219,6 +1299,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 논문 발표 슬라이드를 만들 때 써요.",
    "relevance": "support",
+   "section": "workflow",
    "src_hash": "bf675448880dcf78",
    "title_ko": "Beamer 발표 자료 클래스",
    "type": "tool"
@@ -1234,6 +1315,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, Matlab 대신 경제모형을 풀 때 써요.",
    "relevance": "support",
+   "section": "model",
    "src_hash": "25698c28c278c306",
    "title_ko": "Octave 무료 수치계산 프로그램",
    "type": "tool"
@@ -1249,6 +1331,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "community",
    "src_hash": "22975d79796d06f5",
    "title_ko": "경제학 블로그 100곳 목록",
    "type": "list"
@@ -1265,6 +1348,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "learn",
    "src_hash": "3de170433ae0f3fb",
    "title_ko": "Khan Academy 경제학 강의",
    "type": "course"
@@ -1280,6 +1364,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 수식이 많은 논문을 쓸 때 써요.",
    "relevance": "support",
+   "section": "workflow",
    "src_hash": "7bce17e665440c7d",
    "title_ko": "LaTeX 문서 작성 시스템",
    "type": "tool"
@@ -1295,6 +1380,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 논문 서지를 모으고 인용할 때 써요.",
    "relevance": "support",
+   "section": "workflow",
    "src_hash": "3bd3b5b711cf02f5",
    "title_ko": "Mendeley 참고문헌 관리",
    "type": "tool"
@@ -1311,6 +1397,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "data",
    "src_hash": "6052a3b6901e77a3",
    "title_ko": "Quandl 금융·경제 데이터",
    "type": "data"
@@ -1326,6 +1413,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "community",
    "src_hash": "cd332974d8a0bb10",
    "title_ko": "Reddit 경제학 논문 토론",
    "type": "reading"
@@ -1341,6 +1429,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "community",
    "src_hash": "0923b21627188c3d",
    "title_ko": "Reddit 경제 쟁점 글 모음",
    "type": "reading"
@@ -1356,6 +1445,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 필요한 데이터셋을 요청할 때 써요.",
    "relevance": "support",
+   "section": "data",
    "src_hash": "5bcb56ef64536a85",
    "title_ko": "Reddit 데이터셋 요청 게시판",
    "type": "reading"
@@ -1371,6 +1461,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, R로 통계분석을 할 때 써요.",
    "relevance": "support",
+   "section": "method",
    "src_hash": "474b032de9968941",
    "title_ko": "RStudio R 분석 환경",
    "type": "tool"
@@ -1386,6 +1477,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 이론 모형의 식을 풀 때 써요.",
    "relevance": "support",
+   "section": "model",
    "src_hash": "a29ef791d4ed4070",
    "title_ko": "Mathematica 기호 계산 소프트웨어",
    "type": "tool"
@@ -1401,6 +1493,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 논문 서지를 모으고 인용할 때 써요.",
    "relevance": "support",
+   "section": "workflow",
    "src_hash": "413ce6b808094588",
    "title_ko": "Zotero 참고문헌 관리",
    "type": "tool"
@@ -1416,6 +1509,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "method",
    "src_hash": "c0398f59d17d5253",
    "title_ko": "R 계량경제 추정 패키지",
    "type": "tool"
@@ -1431,6 +1525,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "model",
    "src_hash": "e3c410a673e54f4a",
    "title_ko": "중앙은행 공개 거시모형 모음",
    "type": "list"
@@ -1446,6 +1541,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "method",
    "src_hash": "36efdef6b0fafc74",
    "title_ko": "연쇄 이중차분법 R 패키지",
    "type": "tool"
@@ -1461,6 +1557,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "learn",
    "src_hash": "7029fe5ff286d9ca",
    "title_ko": "FGV 계량경제학 I 강의 자료",
    "type": "course"
@@ -1476,6 +1573,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 문헌 검색과 코드 작성을 도울 때 쓸 수 있어요.",
    "relevance": "support",
+   "section": "ai",
    "src_hash": "266873fc849582eb",
    "title_ko": "연구 자동화 도구 모음",
    "type": "list"
@@ -1492,6 +1590,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "ai",
    "src_hash": "5e283127cfbac748",
    "title_ko": "경제학자를 위한 AI 도구 모음",
    "type": "list"
@@ -1507,6 +1606,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "learn",
    "src_hash": "ffdfbbb17d73cfba",
    "title_ko": "인과추론 교재 Mixtape 웹 버전",
    "type": "course"
@@ -1523,6 +1623,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "ai",
    "src_hash": "b5ba8d2b1e3436b4",
    "title_ko": "LLM 디지털 트윈 설문 예측 연구",
    "type": "paper"
@@ -1539,6 +1640,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "learn",
    "src_hash": "4c4b9b55c4395d2e",
    "title_ko": "베이즈 거시계량경제학 교재 코드",
    "type": "course"
@@ -1554,6 +1656,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "data",
    "src_hash": "5d589baf67ab8f4d",
    "title_ko": "미국 고빈도 경제지표 자료 모음",
    "type": "list"
@@ -1570,6 +1673,7 @@
    "model": null,
    "reason_ko": "경제 현상을 다루진 않지만, LLM 글쓰기 평가 방법을 참고할 수 있어요.",
    "relevance": "support",
+   "section": "ai",
    "src_hash": "8c8fb22374714150",
    "title_ko": "언어모형 경제학 글쓰기 연구",
    "type": "paper"
@@ -1586,6 +1690,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "method",
    "src_hash": "e5b81761b4c41e0c",
    "title_ko": "경제학 연구용 기록 연결 도구",
    "type": "tool"
@@ -1601,6 +1706,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "learn",
    "src_hash": "e37064315e5eb704",
    "title_ko": "인과추론 대화형 학습 도구",
    "type": "course"
@@ -1616,6 +1722,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 범용 통계분석에 쓸 수 있어요.",
    "relevance": "support",
+   "section": "method",
    "src_hash": "4099f6bd2a9fbb77",
    "title_ko": "Rust 통계분석 패키지",
    "type": "tool"
@@ -1632,6 +1739,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "model",
    "src_hash": "80cf22163ff86ce7",
    "title_ko": "Lean 4로 형식화한 경제이론",
    "type": "tool"
@@ -1648,6 +1756,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "learn",
    "src_hash": "171ab104f00e6522",
    "title_ko": "경제·금융 머신러닝 강의 자료",
    "type": "course"
@@ -1664,6 +1773,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "learn",
    "src_hash": "72e5db5861250486",
    "title_ko": "거시경제학 계량방법 강의",
    "type": "course"
@@ -1680,6 +1790,7 @@
    "model": null,
    "reason_ko": "시장 대시보드라 연구 방법은 아니지만, 시장 자료를 훑어볼 때 쓸 수 있어요.",
    "relevance": "support",
+   "section": "model",
    "src_hash": "cbe39e21734fa010",
    "title_ko": "PC용 오픈소스 시장 분석 터미널",
    "type": "tool"
@@ -1695,6 +1806,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "learn",
    "src_hash": "a8b4c1005febd918",
    "title_ko": "인과추론·연구 설계 강의 자료",
    "type": "course"
@@ -1710,6 +1822,7 @@
    "model": null,
    "reason_ko": "경제학 전용은 아니지만, 패널 자료의 키와 누출을 점검할 때 쓸 수 있어요.",
    "relevance": "support",
+   "section": "method",
    "src_hash": "a24df1d938db879a",
    "title_ko": "패널 데이터 검증 도구",
    "type": "tool"
@@ -1726,6 +1839,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "ai",
    "src_hash": "e91542684627dff1",
    "title_ko": "AI 에이전트 경제모형 작업실",
    "type": "tool"
@@ -1742,6 +1856,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "data",
    "src_hash": "2b9438523b4a9e44",
    "title_ko": "경제·사회과학 데이터 모음",
    "type": "list"
@@ -1758,6 +1873,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "model",
    "src_hash": "07ceb168c3286a7b",
    "title_ko": "분쟁·금융위기 확률 예측 모형",
    "type": "tool"
@@ -1773,6 +1889,7 @@
    "model": null,
    "reason_ko": "시각화 앱이라 분석 도구로는 얕지만, 국가별 성장 추이를 빠르게 볼 수 있어요.",
    "relevance": "support",
+   "section": "data",
    "src_hash": "e5f3cd176ebb2b97",
    "title_ko": "World Bank 거시 시계열 대시보드",
    "type": "tool"
@@ -1788,6 +1905,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "data",
    "src_hash": "8835d8bd6ded1052",
    "title_ko": "Wikidata 기반 역사 전쟁 데이터",
    "type": "data"
@@ -1803,6 +1921,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "method",
    "src_hash": "2cb65973bff41f7e",
    "title_ko": "Stata 구문 호환 계량경제 도구",
    "type": "tool"
@@ -1819,6 +1938,7 @@
    "model": null,
    "reason_ko": "",
    "relevance": "core",
+   "section": "learn",
    "src_hash": "7182ccb7666650ba",
    "title_ko": "계산경제학 Python 강의",
    "type": "course"
