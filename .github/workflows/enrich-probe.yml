@@ -1,0 +1,30 @@
+name: enrich probe
+
+# Manual check that the Claude API step works: translates one item, validates it, saves nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "enriched.json item id (empty = first item)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install anthropic
+      - name: Probe
+        run: python enrich.py --probe "$PROBE_ID"
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RADAR_MODEL: ${{ vars.RADAR_MODEL }}
+          PROBE_ID: ${{ inputs.id }}

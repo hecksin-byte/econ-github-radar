@@ -37,3 +37,4 @@
 - AI 번역을 쓰려면 GitHub 저장소의 Settings > Secrets and variables > Actions에 비밀 값 `ANTHROPIC_API_KEY`를 직접 추가합니다. 없으면 규칙으로 만든 분류만 채우고 번역은 비워 둡니다. API 오류가 나도 워크플로는 실패하지 않습니다.
 - 모델은 Actions 변수 `RADAR_MODEL`로 바꿉니다(기본 `claude-opus-5-5`). 한 번에 최대 40개 항목을 처리합니다.
 - `python enrich.py --offline`: API를 부르지 않습니다. `python enrich.py --validate`: `enriched.json` 전체를 검사하고, 틀린 항목이나 원문과 어긋난 `src_hash`가 있으면 종료 코드 1을 냅니다.
+- `python enrich.py --probe ID`: 항목 하나만 실제 API로 번역해 검사하고 저장하지 않습니다. 결과가 틀리거나 호출이 실패하면 종료 코드 1을 냅니다. Actions 탭의 `enrich probe`로 같은 시험을 돌릴 수 있습니다(비밀 값 사용).
