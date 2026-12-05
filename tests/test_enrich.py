@@ -56,6 +56,21 @@ def entry(**kw):
 
 
 class Ids(unittest.TestCase):
+    def test_duplicate_curated_url_first_occurrence_wins(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = make_root(tmp)
+            write(root, "docs/curated.json", [
+                {"url": "https://julialang.org", "title": "Julia", "note": "First note."},
+                {"url": "https://julialang.org/", "title": "Julia 2", "note": "Second note."}])
+            write(root, "docs/ko.json", {"First note.": "첫째", "Second note.": "둘째"})
+            items, ko_sources = enrich.collect(root)
+            self.assertEqual(items["curated:https://julialang.org"]["src"], "Julia
+First note.")
+            self.assertNotIn("Second note.", ko_sources)
+            enrich.run(root, offline=True)
+            ko = json.loads((root / "docs/ko.json").read_text(encoding="utf-8"))
+            self.assertEqual(ko, {"First note.": "첫째"})
+
     def test_link_and_curated_ids(self):
         self.assertEqual(enrich.link_id("https://github.com/Foo/Bar.git/"), "foo/bar")
         self.assertEqual(enrich.link_id("https://www.github.com/Foo/Bar/tree/main"), "foo/bar")

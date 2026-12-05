@@ -165,6 +165,8 @@ def collect(root):
         ko_sources.add(w["description"])
         add(repo_id(name), kind="list", src=w["description"], topics=[], queries=[], ko_key=w["description"])
     for c in curated:
+        if curated_id(c["url"]) in items:  # duplicate URL: the first occurrence in file order wins
+            continue
         ko_sources.add(c["note"])
         add(curated_id(c["url"]), kind="curated", src=c["title"] + "\n" + c["note"], title=c["title"],
             note=c["note"], category=c.get("category", ""), ko_key=c["note"])
