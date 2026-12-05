@@ -64,8 +64,7 @@ class Ids(unittest.TestCase):
                 {"url": "https://julialang.org/", "title": "Julia 2", "note": "Second note."}])
             write(root, "docs/ko.json", {"First note.": "첫째", "Second note.": "둘째"})
             items, ko_sources = enrich.collect(root)
-            self.assertEqual(items["curated:https://julialang.org"]["src"], "Julia
-First note.")
+            self.assertEqual(items["curated:https://julialang.org"]["src"], "Julia\nFirst note.")
             self.assertNotIn("Second note.", ko_sources)
             enrich.run(root, offline=True)
             ko = json.loads((root / "docs/ko.json").read_text(encoding="utf-8"))
