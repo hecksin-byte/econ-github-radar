@@ -3,7 +3,8 @@
 Reads the collected data (docs/data/*.json) and docs/curated.json, keeps docs/enriched.json up to date
 and regenerates docs/ko.json from it. Items without a result yet get a deterministic `rule` entry;
 when ANTHROPIC_API_KEY is set, one Claude call replaces up to 40 of them with `llm` entries.
-`manual` entries are never changed. The collection must not fail because of this step.
+`manual` text is kept while its source text is unchanged; manual labels (`labels_by`) survive a source change.
+The collection must not fail because of this step.
 
     python enrich.py             normal run
     python enrich.py --offline   never calls the API
