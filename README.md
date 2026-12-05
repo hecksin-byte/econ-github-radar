@@ -29,10 +29,11 @@
 
 ## 한국어 보강 (`enrich.py`)
 
-수집이 끝나면 `enrich.py`가 `docs/enriched.json`에 항목마다 한국어 제목·설명, 분야(`fields`), 종류(`type`), 관련도(`relevance`)를 적고 `docs/ko.json`을 다시 만듭니다.
+수집이 끝나면 `enrich.py`가 `docs/enriched.json`에 항목마다 한국어 제목·설명, 분야(`fields`), 종류(`type`), 목차 묶음(`section`), 관련도(`relevance`)를 적고 `docs/ko.json`을 다시 만듭니다.
 
 - 항목 id: 저장소와 감시 목록은 소문자 `owner/repo`, 목록 안의 GitHub 저장소 링크도 같은 id, 그 밖의 링크는 URL, 추천 목록은 `curated:` + URL입니다.
-- `by`는 한국어 글의 출처(`manual`·`llm`·`rule`), `labels_by`는 분야·종류·관련도의 출처입니다. 영어 원문이 바뀌면(`src_hash`가 달라지면) 항목을 다시 만들고, 새 결과가 없으면 한국어 글을 비워 `rule`로 둡니다. 손으로 단 분류(`labels_by: manual`)는 유지합니다.
+- `section`은 허브 화면의 목차 묶음 10개 중 하나입니다: `ai` AI·연구 자동화, `data` 데이터·자료 출처, `learn` 강의·교재, `method` 계량·인과추론 도구, `model` 경제모형·계산 도구, `workflow` 논문 작업 환경, `people` 경제학자 코드 저장소, `papers` 논문·워킹페이퍼, `career` 학계 동향, `community` 블로그·커뮤니티·링크. API 결과가 없으면 종류와 분야로 정합니다(`rule_section`).
+- `by`는 한국어 글의 출처(`manual`·`llm`·`rule`), `labels_by`는 분야·종류·목차 묶음·관련도의 출처입니다. 영어 원문이 바뀌면(`src_hash`가 달라지면) 항목을 다시 만들고, 새 결과가 없으면 한국어 글을 비워 `rule`로 둡니다. 손으로 단 분류(`labels_by: manual`)는 유지합니다.
 - AI 번역을 쓰려면 GitHub 저장소의 Settings > Secrets and variables > Actions에 비밀 값 `ANTHROPIC_API_KEY`를 직접 추가합니다. 없으면 규칙으로 만든 분류만 채우고 번역은 비워 둡니다. API 오류가 나도 워크플로는 실패하지 않습니다.
 - 모델은 Actions 변수 `RADAR_MODEL`로 바꿉니다(기본 `claude-opus-5-5`). 한 번에 최대 40개 항목을 처리합니다.
 - `python enrich.py --offline`: API를 부르지 않습니다. `python enrich.py --validate`: `enriched.json` 전체를 검사하고, 틀린 항목이나 원문과 어긋난 `src_hash`가 있으면 종료 코드 1을 냅니다.

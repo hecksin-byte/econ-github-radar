@@ -1,4 +1,4 @@
-"""Korean enrichment for the radar: titles, descriptions, fields, type and relevance.
+"""Korean enrichment for the radar: titles, descriptions, fields, type, section and relevance.
 
 Reads the collected data (docs/data/*.json) and docs/curated.json, keeps docs/enriched.json up to date
 and regenerates docs/ko.json from it. Items without a result yet get a deterministic `rule` entry;
@@ -24,6 +24,8 @@ import radar
 FIELDS = ["econometrics", "macro", "micro", "finance", "social", "agenv", "ai"]
 TYPES = ["data", "tool", "course", "paper", "list", "reading"]
 RELEVANCE = ["core", "support", "low"]
+# Table-of-contents groups on the hub screen, in display order.
+SECTIONS = ["ai", "data", "learn", "method", "model", "workflow", "people", "papers", "career", "community"]
 BATCH = 40
 DEFAULT_MODEL = "claude-opus-5-5"
 
@@ -52,6 +54,9 @@ Return one result per item, with the same id, in the required JSON format.
   econometrics 계량·인과추론 / macro 거시·경제모형 / micro 미시·산업조직 / finance 금융·시장 / social 사회과학 일반 / agenv 농업·환경 / ai AI·연구 자동화
 - type: exactly one of:
   data 데이터 / tool 도구(software, packages, apps) / course 강의·교재 / paper 논문·재현 코드 / list 자료 모음(curated lists, portals, link collections) / reading 읽을거리(blogs, discussions, articles, forums)
+- section: exactly one table-of-contents group, the place a researcher would look for this item first:
+  ai AI·연구 자동화 (LLM agents, research automation, studies of AI in research) / data 데이터·자료 출처 (datasets, data portals and APIs, lists of data sources, data request forums) / learn 강의·교재 (courses, textbooks, lecture notes, teaching material and lists of these) / method 계량·인과추론 도구 (statistics and econometrics software, causal-inference packages) / model 경제모형·계산 도구 (model solvers, numerical computing, simulation and forecasting models, market terminals) / workflow 논문 작업 환경 (writing and typesetting, reference managers, version control, literature search, project management) / people 경제학자 코드 저장소 (GitHub pages of economists and research groups) / papers 논문·워킹페이퍼 (paper series, replication code, bibliographic databases, citation lists) / career 학계 동향 (rankings, academic job markets) / community 블로그·커뮤니티·링크 (blogs, forums, discussions, general link collections)
+  - If fields contains ai, choose ai. Otherwise choose by what the reader does with the item, not by its format: a list of datasets is data, a list of textbooks is learn.
 - relevance: core 직접 관련 / support 연구 보조 / low 관련 적음.
   - core: the item studies, measures, teaches or implements something in economics or social science, or a method used mainly there (causal inference, econometrics, DSGE/CGE, survey/census data, prices and indices, conflict and crisis data, computational social science).
   - support: useful to an economics researcher for a concrete research task, but with no disciplinary purpose of its own (general statistics packages, data-quality tools, market dashboards, generic research-automation tools).
@@ -99,10 +104,11 @@ SCHEMA = {
             "desc_ko": {"type": "string"},
             "fields": {"type": "array", "items": {"type": "string", "enum": FIELDS}},
             "type": {"type": "string", "enum": TYPES},
+            "section": {"type": "string", "enum": SECTIONS},
             "relevance": {"type": "string", "enum": RELEVANCE},
             "reason_ko": {"type": "string"},
         },
-        "required": ["id", "title_ko", "desc_ko", "fields", "type", "relevance", "reason_ko"],
+        "required": ["id", "title_ko", "desc_ko", "fields", "type", "section", "relevance", "reason_ko"],
         "additionalProperties": False,
     }}},
     "required": ["items"],
@@ -179,8 +185,17 @@ def collect(root):
     return items, ko_sources
 
 
+def rule_section(type_, fields):
+    """Deterministic table-of-contents group from type and fields (placeholder until an LLM or manual label)."""
+    if "ai" in fields:
+        return "ai"
+    if type_ == "tool":
+        return {"econometrics": "method", "macro": "model", "micro": "model", "finance": "model"}.get(fields[0], "workflow")
+    return {"data": "data", "course": "learn", "paper": "papers"}.get(type_, "community")
+
+
 def rule_entry(item, today):
-    """Deterministic placeholder: fields, type and relevance only."""
+    """Deterministic placeholder: fields, type, section and relevance only."""
     tokens = list(item.get("topics", []))
     for q in item.get("queries", []):
         tokens += re.findall(r"topic:(\S+)", q)
@@ -201,7 +216,8 @@ def rule_entry(item, today):
         type_ = "tool"
     haystack = (item["src"] + " " + " ".join(topics)).lower()
     relevance = "core" if any(w in haystack for w in CORE_WORDS) else "support"
-    return {"title_ko": "", "desc_ko": "", "fields": fields[:2] or ["social"], "type": type_,
+    fields = fields[:2] or ["social"]
+    return {"title_ko": "", "desc_ko": "", "fields": fields, "type": type_, "section": rule_section(type_, fields),
             "relevance": relevance, "reason_ko": "", "src_hash": item["hash"], "by": "rule",
             "labels_by": "rule", "model": None, "at": today}
 
@@ -225,6 +241,8 @@ def problems(e):
         bad.append("fields")
     if e.get("type") not in TYPES:
         bad.append("type")
+    if e.get("section") not in SECTIONS:
+        bad.append("section")
     if e.get("relevance") not in RELEVANCE:
         bad.append("relevance")
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(e.get("at", ""))):
@@ -257,10 +275,10 @@ def apply_llm(enriched, batch, results, model, today):
         item = by_id.get(r.get("id"))
         if item is None:
             continue
-        entry = {k: r.get(k) for k in ("title_ko", "desc_ko", "fields", "type", "relevance", "reason_ko")}
+        entry = {k: r.get(k) for k in ("title_ko", "desc_ko", "fields", "type", "section", "relevance", "reason_ko")}
         old = enriched["items"].get(item["id"], {})
         if old.get("labels_by") == "manual":  # manual labels survive a regenerated text
-            entry.update({k: old[k] for k in ("fields", "type", "relevance")})
+            entry.update({k: old[k] for k in ("fields", "type", "section", "relevance")})
             if entry["relevance"] == "core":
                 entry["reason_ko"] = ""
         entry.update(src_hash=item["hash"], by="llm", labels_by="manual" if old.get("labels_by") == "manual" else "llm",
@@ -336,7 +354,7 @@ def run(root, offline=False, client=None):
         # Placeholder: Korean text blanked (a stale text must not look current); manual labels are kept.
         new = rule_entry(item, today)
         if e and e.get("labels_by") == "manual":
-            new.update({k: e[k] for k in ("fields", "type", "relevance")}, labels_by="manual")
+            new.update({k: e[k] for k in ("fields", "type", "section", "relevance")}, labels_by="manual")
         if not (e and {**e, "at": today} == new):
             enriched["items"][id_] = new
         pending.append(item)

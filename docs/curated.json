@@ -288,14 +288,6 @@
   "added": "2026-12-04"
  },
  {
-  "url": "https://julialang.org",
-  "title": "Julia",
-  "note": "An open source scientific computing softerware.",
-  "category": "Research › Software",
-  "source": "antontarasenko/awesome-economics (CC0 1.0)",
-  "added": "2026-12-04"
- },
- {
   "url": "https://github.com",
   "title": "GitHub",
   "note": "A repository for code and data. Publishing research here is not a common practice, but it's more convenient that alternatives (university home page, DropBox, etc.).",
@@ -315,14 +307,6 @@
   "url": "https://git-lfs.github.com",
   "title": "GitHub LFS",
   "note": "Large file storage.",
-  "category": "Research › Software",
-  "source": "antontarasenko/awesome-economics (CC0 1.0)",
-  "added": "2026-12-04"
- },
- {
-  "url": "http://ipython.org",
-  "title": "IPython Notebooks",
-  "note": "An interactive alternative to LaTeX and Word. See examples how notebooks look like in [data-science-ipython-notebooks](https://github.com/donnemartin/data-science-ipython-notebooks) and [the gallery](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks).",
   "category": "Research › Software",
   "source": "antontarasenko/awesome-economics (CC0 1.0)",
   "added": "2026-12-04"
