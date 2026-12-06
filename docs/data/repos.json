@@ -94,13 +94,45 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 51,
+  "stars": 52,
   "topics": [
    "economics",
    "lean",
    "macroeconomics"
   ],
   "url": "https://github.com/LeanEconomics/LeanEconomics"
+ },
+ "MeluS/como-va-espana-mcp": {
+  "created_at": "2026-12-04",
+  "description": "Servidor MCP con los datos oficiales de España, siempre con su fuente y su periodo. Remoto, gratis y sin clave: https://comovaespana.es/mcp",
+  "first_seen": "2026-12-06",
+  "hidden": false,
+  "language": "Python",
+  "pushed_at": "2026-12-05",
+  "queries": [
+   "topic:open-data topic:economics"
+  ],
+  "stars": 17,
+  "topics": [
+   "chatgpt",
+   "claude",
+   "datos-abiertos",
+   "economics",
+   "elections",
+   "espana",
+   "eurostat",
+   "gemini",
+   "ine",
+   "mcp",
+   "mcp-server",
+   "model-context-protocol",
+   "official-statistics",
+   "open-data",
+   "open-datasets",
+   "remote-mcp-server",
+   "spain"
+  ],
+  "url": "https://github.com/MeluS/como-va-espana-mcp"
  },
  "VincenzoManto/HistWarDB": {
   "created_at": "2026-10-08",
@@ -139,7 +171,7 @@
   "queries": [
    "topic:difference-in-differences"
   ],
-  "stars": 24,
+  "stars": 23,
   "topics": [
    "antimicrobial-stewardship",
    "benchmark",
@@ -195,7 +227,7 @@
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 8,
+  "stars": 9,
   "topics": [
    "causal-inference",
    "econometrics",
@@ -270,6 +302,31 @@
    "graduate-course"
   ],
   "url": "https://github.com/epge-classes/econometrics-fgv-2026"
+ },
+ "jerrydzj/situation-aware-llm-twins": {
+  "created_at": "2026-10-19",
+  "description": "When do LLM digital twins beat supervised models on survey answers that move with external conditions? Preregistered first study: Llama 3.1 8B on the Michigan Surveys of Consumers.",
+  "first_seen": "2026-12-06",
+  "hidden": false,
+  "language": "Jupyter Notebook",
+  "pushed_at": "2026-12-05",
+  "queries": [
+   "topic:macroeconomics"
+  ],
+  "stars": 5,
+  "topics": [
+   "computational-social-science",
+   "consumer-sentiment",
+   "digital-twins",
+   "distribution-shift",
+   "llm",
+   "macroeconomics",
+   "preregistration",
+   "silicon-sampling",
+   "survey-research",
+   "synthetic-respondents"
+  ],
+  "url": "https://github.com/jerrydzj/situation-aware-llm-twins"
  },
  "jerrydzj/state-dependent-twins": {
   "created_at": "2026-10-19",
@@ -374,7 +431,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-04",
+  "pushed_at": "2026-12-05",
   "queries": [
    "topic:econometrics"
   ],
@@ -525,11 +582,11 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-04",
+  "pushed_at": "2026-12-05",
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 46,
+  "stars": 47,
   "topics": [
    "bloomberg-terminal",
    "finance",
@@ -627,7 +684,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 687,
+  "stars": 689,
   "topics": [
    "applied-microeconomics",
    "awesome-list",
@@ -715,7 +772,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "C++",
-  "pushed_at": "2026-12-03",
+  "pushed_at": "2026-12-05",
   "queries": [
    "topic:econometrics"
   ],

@@ -1611,6 +1611,23 @@
    "title_ko": "인과추론 교재 Mixtape 웹 버전",
    "type": "course"
   },
+  "jerrydzj/situation-aware-llm-twins": {
+   "at": "2026-12-06",
+   "by": "llm",
+   "desc_ko": "외부 여건에 따라 달라지는 설문 응답에서 LLM 디지털 트윈이 지도학습 모델보다 나은 때를 살펴요. Michigan 소비자 조사에 Llama 3.1 8B를 쓴 사전등록 연구예요.",
+   "fields": [
+    "ai",
+    "social"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "ai",
+   "src_hash": "b5ba8d2b1e3436b4",
+   "title_ko": "소비자 설문 LLM 디지털 트윈 연구",
+   "type": "paper"
+  },
   "jerrydzj/state-dependent-twins": {
    "at": "2026-12-05",
    "by": "manual",
@@ -1760,6 +1777,23 @@
    "src_hash": "171ab104f00e6522",
    "title_ko": "경제·금융 머신러닝 강의 자료",
    "type": "course"
+  },
+  "melus/como-va-espana-mcp": {
+   "at": "2026-12-06",
+   "by": "llm",
+   "desc_ko": "스페인 공식 통계를 출처와 기간과 함께 LLM에 제공하는 MCP 서버예요. 원격으로 키 없이 무료로 쓸 수 있다고 소개해요.",
+   "fields": [
+    "ai",
+    "macro"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "연구 자체는 아니지만, LLM으로 스페인 통계를 조회할 때 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "ai",
+   "src_hash": "f069dfac54e91246",
+   "title_ko": "스페인 공식 통계 MCP 서버",
+   "type": "tool"
   },
   "mikkelpm/macro_econometrics": {
    "at": "2026-12-05",
