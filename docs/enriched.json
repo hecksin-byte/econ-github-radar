@@ -805,7 +805,7 @@
    "section": "people",
    "src_hash": "df1b76375581552c",
    "title_ko": "Oxford 경제학자 GitHub",
-   "type": "paper"
+   "type": "list"
   },
   "curated:https://github.com/davidrpugh/pyeconomics": {
    "at": "2026-12-05",
@@ -852,8 +852,8 @@
    "relevance": "core",
    "section": "people",
    "src_hash": "2ae029d2d74433d5",
-   "title_ko": "Bonn 대학 경제학자 GitHub",
-   "type": "paper"
+   "title_ko": "Bonn 대학 gboehl의 GitHub",
+   "type": "list"
   },
   "curated:https://github.com/gboehl/econpizza": {
    "at": "2026-12-05",
@@ -916,8 +916,8 @@
    "relevance": "core",
    "section": "people",
    "src_hash": "280ea655e249c5ca",
-   "title_ko": "Bonn 대학 경제학자 GitHub",
-   "type": "paper"
+   "title_ko": "Bonn 대학 hmgaudecker의 GitHub",
+   "type": "list"
   },
   "curated:https://github.com/jesusfv": {
    "at": "2026-12-05",
@@ -933,7 +933,7 @@
    "section": "people",
    "src_hash": "e87f15028c524339",
    "title_ko": "경제학자 jesusfv의 GitHub",
-   "type": "paper"
+   "type": "list"
   },
   "curated:https://github.com/jstac": {
    "at": "2026-12-05",
@@ -948,8 +948,8 @@
    "relevance": "core",
    "section": "people",
    "src_hash": "90b12e108d878836",
-   "title_ko": "ANU 경제학자 GitHub",
-   "type": "paper"
+   "title_ko": "ANU jstac의 GitHub",
+   "type": "list"
   },
   "curated:https://github.com/jstac/quantecon_nyu_2016": {
    "at": "2026-12-05",
@@ -981,7 +981,7 @@
    "section": "people",
    "src_hash": "f7ce7d10ab022d68",
    "title_ko": "Northwestern 경제학자 GitHub",
-   "type": "paper"
+   "type": "list"
   },
   "curated:https://github.com/nathanlane": {
    "at": "2026-12-05",
@@ -997,7 +997,7 @@
    "section": "people",
    "src_hash": "ba3a25d99bf25d0c",
    "title_ko": "IIES 경제학자 GitHub",
-   "type": "paper"
+   "type": "list"
   },
   "curated:https://github.com/nealbob": {
    "at": "2026-12-05",
@@ -1012,8 +1012,8 @@
    "relevance": "core",
    "section": "people",
    "src_hash": "a78f463935f2956f",
-   "title_ko": "ANU 경제학자 GitHub",
-   "type": "paper"
+   "title_ko": "ANU nealbob의 GitHub",
+   "type": "list"
   },
   "curated:https://github.com/philschatz/economics-book": {
    "at": "2026-12-05",
@@ -1046,7 +1046,7 @@
    "section": "people",
    "src_hash": "d640694ea326f78b",
    "title_ko": "경제학자 robertdkirkby의 GitHub",
-   "type": "paper"
+   "type": "list"
   },
   "curated:https://github.com/rsvp/fecon235": {
    "at": "2026-12-05",
@@ -1078,7 +1078,7 @@
    "section": "people",
    "src_hash": "d9dbee2eaf3537c2",
    "title_ko": "아이슬란드 통계청 경제학자",
-   "type": "paper"
+   "type": "list"
   },
   "curated:https://github.com/vfitoolkit": {
    "at": "2026-12-05",
