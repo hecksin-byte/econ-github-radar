@@ -23,6 +23,7 @@
  "A topic-centric list of HQ open datasets.": "품질이 높다고 소개하는 공개 데이터셋을 주제별로 정리한 목록이에요.",
  "A version control system. Useful if you want to revert changes done months ago or collaborate with other authors. DropBox also has version control, but Git is more explicit. A [short intro](http://rogerdudler.github.io/git-guide/). Or use [GitHub Desktop](https://desktop.github.com/) if you like it simple.": "버전 관리 시스템이에요. 몇 달 전 변경을 되돌리거나 다른 저자와 함께 작업할 때 쓸모 있어요.",
  "Aggregate financial and economic data from multiple sources. Some data vendors sell their data via this service. Good integration with statistical software.": "여러 출처의 금융·경제 데이터를 모아 제공해요. 일부 업체는 여기서 데이터를 팔고, 통계 소프트웨어와 잘 연동된다고 해요.",
+ "Algorithms and implementation techniques for accelerating heterogeneous-firm dynamic models.": "이질적 기업 동태모형을 더 빨리 풀기 위한 알고리즘과 구현 기법을 담은 저장소예요.",
  "An R-based environment. R is the standard language among statisticians, so the R repositories often contain specialized libraries not available in other languages.": "R 기반 분석 환경이에요. R은 통계학자의 표준 언어라서 다른 언어에 없는 전문 라이브러리가 많다고 해요.",
  "An extension for drawing graphs. A [how-to](http://cremeronline.com/LaTeX/minimaltikz.pdf) and a [manual](http://www.texample.net/media/pgf/builds/pgfmanualCVS2012-11-04.pdf).": "그래프를 그리는 확장 기능이에요. 사용 안내와 매뉴얼도 함께 소개해요.",
  "An industry standard for modeling and numerical optimization in economics. Free alternatives:": "경제학에서 모형 풀이와 수치최적화의 업계 표준으로 쓰인다고 소개해요.",

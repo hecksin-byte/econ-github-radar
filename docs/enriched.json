@@ -1611,6 +1611,23 @@
    "title_ko": "인과추론 교재 Mixtape 웹 버전",
    "type": "course"
   },
+  "jayjiangecon/faster-firm-dynamics": {
+   "at": "2026-12-07",
+   "by": "llm",
+   "desc_ko": "이질적 기업 동태모형을 더 빨리 풀기 위한 알고리즘과 구현 기법을 담은 저장소예요.",
+   "fields": [
+    "macro",
+    "micro"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "model",
+   "src_hash": "aac8c54056151b6c",
+   "title_ko": "이질적 기업 동태모형 가속 기법",
+   "type": "tool"
+  },
   "jerrydzj/situation-aware-llm-twins": {
    "at": "2026-12-06",
    "by": "llm",
@@ -1811,6 +1828,22 @@
    "src_hash": "72e5db5861250486",
    "title_ko": "거시경제학 계량방법 강의",
    "type": "course"
+  },
+  "ricky5932tw/market-terminal": {
+   "at": "2026-12-07",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "macro"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "model",
+   "src_hash": "339b99963a801cc5",
+   "title_ko": "",
+   "type": "tool"
   },
   "samlazs/libre-terminal": {
    "at": "2026-12-05",
