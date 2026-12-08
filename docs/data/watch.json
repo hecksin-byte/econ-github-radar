@@ -1458,7 +1458,7 @@
    }
   },
   "pushed_at": "2023-08-26",
-  "stars": 1792,
+  "stars": 1793,
   "url": "https://github.com/antontarasenko/awesome-economics"
  },
  "awelist/awesome-economics": {
@@ -1741,7 +1741,7 @@
     "text": ""
    }
   },
-  "pushed_at": "2026-11-29",
+  "pushed_at": "2026-12-07",
   "stars": 19,
   "url": "https://github.com/awelist/awesome-economics"
  },
@@ -2415,8 +2415,8 @@
     "text": "ZnajdzNajem Polish Rental Price Index - Open dataset of long-term residential rental market [...]"
    }
   },
-  "pushed_at": "2026-12-06",
-  "stars": 80690,
+  "pushed_at": "2026-12-07",
+  "stars": 80734,
   "url": "https://github.com/awesomedata/awesome-public-datasets"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
@@ -2857,8 +2857,8 @@
     "text": ""
    }
   },
-  "pushed_at": "2026-12-04",
-  "stars": 5488,
+  "pushed_at": "2026-12-07",
+  "stars": 5509,
   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"
  },
  "brycewang-stanford/Awesome-Journal-Skills": {
@@ -3049,12 +3049,12 @@
    }
   },
   "pushed_at": "2026-12-02",
-  "stars": 1514,
+  "stars": 1523,
   "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
   "baseline_date": "2026-12-04",
-  "description": "Econometrics textbooks with code, and a Python version of each in StatsPAI, checked against Stata",
+  "description": "92 econometrics textbooks with code; 49 of them redone in Python with StatsPAI and checked against Stata",
   "links": {
    "http://www.econometrics-stata.com": {
     "first_seen": "2026-12-04",
@@ -3081,30 +3081,85 @@
     "section": "入门与综合计量经济学",
     "text": "*Using R for Introductory Econometrics*"
    },
+   "https://academic.oup.com/book/6350": {
+    "first_seen": "2026-12-08",
+    "section": "时间序列与预测",
+    "text": "*Bayesian Inference in Dynamic Econometric Models*"
+   },
    "https://aeturrell.github.io/coding-for-economists": {
     "first_seen": "2026-12-04",
     "section": "经济学编程及相关教材",
     "text": "*Coding for Economists*"
+   },
+   "https://andresramirezhassan-introduction-bayesian-econometrics-gui.share.connect.posit.cloud": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "*Introduction to Bayesian Econometrics: A GUIded Toolkit using R*"
    },
    "https://arxiv.org/abs/2305.18793": {
     "first_seen": "2026-12-04",
     "section": "因果推断与政策评估",
     "text": "*A First Course in Causal Inference*"
    },
+   "https://asdar-book.org": {
+    "first_seen": "2026-12-08",
+    "section": "经济学编程及相关教材",
+    "text": "作者按章提供的第 2 版数据包和 R 脚本"
+   },
    "https://avehtari.github.io/ROS-Examples": {
     "first_seen": "2026-12-04",
     "section": "经济学编程及相关教材",
     "text": "*Regression and Other Stories*"
+   },
+   "https://bcs.wiley.com/he-bcs/Books?action=resource&bcsId=10946&itemId=1119148650&resourceId=43281": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "Wiley 分章数据（需教师账号）"
+   },
+   "https://book.declaredesign.org": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "*Research Design in the Social Sciences: Declaration, Diagnosis, and Redesign*"
    },
    "https://bookdown.org/ccolonescu/RPoE4": {
     "first_seen": "2026-12-04",
     "section": "入门与综合计量经济学",
     "text": "*Principles of Econometrics with R*"
    },
+   "https://bookdown.org/compfinezbook/introFinRbook": {
+    "first_seen": "2026-12-08",
+    "section": "金融计量经济学",
+    "text": "*Introduction to Computational Finance and Financial Econometrics with R*"
+   },
+   "https://bookdown.org/compfinezbook/introFinRbook/Return-Calculations.html": {
+    "first_seen": "2026-12-08",
+    "section": "金融计量经济学",
+    "text": "在线草稿，含 R 示例与股票收益率案例数据"
+   },
    "https://books.core-econ.org/doing-economics/index.html": {
     "first_seen": "2026-12-04",
     "section": "入门与综合计量经济学",
     "text": "*Doing Economics*"
+   },
+   "https://bpfaff.r-universe.dev/FRAPO": {
+    "first_seen": "2026-12-08",
+    "section": "金融计量经济学",
+    "text": "*Financial Risk Modelling and Portfolio Optimisation with R*"
+   },
+   "https://cameron.econ.ucdavis.edu/aed/aedRprograms.html": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "R 脚本"
+   },
+   "https://cameron.econ.ucdavis.edu/aed/aeddata.html": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "*Analysis of Economics Data: An Introduction to Econometrics*"
+   },
+   "https://cameron.econ.ucdavis.edu/aed/aedprograms.html": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "Stata 与 Gretl 程序"
    },
    "https://cameron.econ.ucdavis.edu/mmabook/mma.html": {
     "first_seen": "2026-12-04",
@@ -3116,6 +3171,21 @@
     "section": "微观计量与面板数据",
     "text": "程序"
    },
+   "https://cameron.econ.ucdavis.edu/racd/count.html": {
+    "first_seen": "2026-12-08",
+    "section": "微观计量与面板数据",
+    "text": "*Regression Analysis of Count Data*"
+   },
+   "https://cameron.econ.ucdavis.edu/racd2/RACD2programs.html": {
+    "first_seen": "2026-12-08",
+    "section": "微观计量与面板数据",
+    "text": "作者的分章数据与 Stata 程序，另含部分 R 示例"
+   },
+   "https://causalmedanalysis.github.io": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "*Causal Mediation Analysis*"
+   },
    "https://causalml-book.org": {
     "first_seen": "2026-12-04",
     "section": "因果推断与政策评估",
@@ -3125,6 +3195,51 @@
     "first_seen": "2026-12-04",
     "section": "入门与综合计量经济学",
     "text": "AER"
+   },
+   "https://cran.r-project.org/package=Benchmarking": {
+    "first_seen": "2026-12-08",
+    "section": "微观计量与面板数据",
+    "text": "作者的 R 包，含效率分析例题与 milkProd 等数据"
+   },
+   "https://cran.r-project.org/package=DOS2": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "作者的 DOS2 包：R 代码、数据与例题"
+   },
+   "https://cran.r-project.org/package=FRAPO": {
+    "first_seen": "2026-12-08",
+    "section": "金融计量经济学",
+    "text": "作者的 FRAPO 包：R 示例与金融数据集"
+   },
+   "https://cran.r-project.org/package=MTS": {
+    "first_seen": "2026-12-08",
+    "section": "时间序列与预测",
+    "text": "MTS 包；作者书页另提供分章数据与部分 R 命令"
+   },
+   "https://cran.r-project.org/package=NTS": {
+    "first_seen": "2026-12-08",
+    "section": "时间序列与预测",
+    "text": "NTS 包；作者书页提供教材数据与部分 R 命令"
+   },
+   "https://cran.r-project.org/package=TSA": {
+    "first_seen": "2026-12-08",
+    "section": "时间序列与预测",
+    "text": "TSA 数据与函数；作者书页另附逐章 R 脚本"
+   },
+   "https://cran.r-project.org/package=astsa": {
+    "first_seen": "2026-12-08",
+    "section": "时间序列与预测",
+    "text": "作者的 astsa 包：R 脚本与数据集"
+   },
+   "https://cran.r-project.org/package=bayesm": {
+    "first_seen": "2026-12-08",
+    "section": "微观计量与面板数据",
+    "text": "作者的 bayesm 包：R 模型代码与消费者数据集"
+   },
+   "https://cran.r-project.org/package=iTOS": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "iTOS：两项观测研究的数据与 R 分析代码"
    },
    "https://cran.r-project.org/package=micsr": {
     "first_seen": "2026-12-04",
@@ -3136,15 +3251,50 @@
     "section": "微观计量与面板数据",
     "text": "pder"
    },
+   "https://cran.r-project.org/package=peopleanalyticsdata": {
+    "first_seen": "2026-12-08",
+    "section": "经济学编程及相关教材",
+    "text": "章节含 R 与 Python 示例；配套数据包"
+   },
    "https://cran.r-project.org/package=plm": {
     "first_seen": "2026-12-04",
     "section": "微观计量与面板数据",
     "text": "plm"
    },
+   "https://cran.r-project.org/package=urca": {
+    "first_seen": "2026-12-08",
+    "section": "时间序列与预测",
+    "text": "作者的 urca 包：单位根与协整检验的 R 示例和数据"
+   },
    "https://cran.r-project.org/package=wooldridge": {
     "first_seen": "2026-12-04",
     "section": "入门与综合计量经济学",
     "text": "R"
+   },
+   "https://declaredesign.org/r/rdss": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "作者的 rdss 包：R 辅助函数与配套数据"
+   },
+   "https://doi.org/10.1017/CBO9781139025751": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "*Causal Inference for Statistics, Social, and Biomedical Sciences: An Introduction*"
+   },
+   "https://doi.org/10.1201/9781003226055": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "*The Effect: An Introduction to Research Design and Causality*"
+   },
+   "https://doi.org/10.1596/978-0-8213-8028-4": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "*Handbook on Impact Evaluation: Quantitative Methods and Practices*"
+   },
+   "https://doi.org/10.60600/YU/VUH8KD": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "耶鲁 Dataverse：按书中例题整理的 R 脚本与数据"
    },
    "https://doi.org/10.7910/DVN/ZX3VEV": {
     "first_seen": "2026-12-04",
@@ -3156,6 +3306,31 @@
     "section": "因果推断与政策评估",
     "text": "官方"
    },
+   "https://econweb.ucsd.edu/~jhamilto/RcompHam94_0.1.zip": {
+    "first_seen": "2026-12-08",
+    "section": "时间序列与预测",
+    "text": "Bell 与 Stigler 的部分 R 复现与数据（ZIP）"
+   },
+   "https://econweb.ucsd.edu/~jhamilto/software.htm#book": {
+    "first_seen": "2026-12-08",
+    "section": "时间序列与预测",
+    "text": "*Time Series Analysis*"
+   },
+   "https://eml.berkeley.edu/Software/abstracts/train1006mxlmsl.html": {
+    "first_seen": "2026-12-08",
+    "section": "微观计量与面板数据",
+    "text": "作者的混合 Logit 示例：MATLAB 程序、数据与输出"
+   },
+   "https://eml.berkeley.edu/books/choice2.html": {
+    "first_seen": "2026-12-08",
+    "section": "微观计量与面板数据",
+    "text": "*Discrete Choice Methods with Simulation*"
+   },
+   "https://extras.springer.com/downloads/sgw-extras/2021/978-3-030-53953-5": {
+    "first_seen": "2026-12-08",
+    "section": "微观计量与面板数据",
+    "text": "Springer 配套数据（ZIP）"
+   },
    "https://faculty.chicagobooth.edu/ruey-s-tsay/research/an-introduction-to-analysis-of-financial-data-with-r": {
     "first_seen": "2026-12-04",
     "section": "金融计量经济学",
@@ -3165,6 +3340,16 @@
     "first_seen": "2026-12-04",
     "section": "时间序列与预测",
     "text": "*Analysis of Financial Time Series*"
+   },
+   "https://faculty.chicagobooth.edu/ruey-s-tsay/research/multivariate-time-series-analysis-with-r-and-financial-applications": {
+    "first_seen": "2026-12-08",
+    "section": "时间序列与预测",
+    "text": "*Multivariate Time Series Analysis with R and Financial Applications*"
+   },
+   "https://faculty.chicagobooth.edu/ruey-s-tsay/research/nonlinear-time-series-analysis": {
+    "first_seen": "2026-12-08",
+    "section": "时间序列与预测",
+    "text": "*Nonlinear Time Series Analysis*"
    },
    "https://gabors-data-analysis.com": {
     "first_seen": "2026-12-04",
@@ -3186,15 +3371,35 @@
     "section": "因果推断与政策评估",
     "text": "notebooks"
    },
+   "https://github.com/MatsuuraKentaro/reproducing_references/tree/main/Imbens_and_Rubin_2015/chap10": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "Matsuura 对第 10.7 节的 R/Stan 复现与 CSV 数据"
+   },
    "https://github.com/NickCH-K/causaldata": {
     "first_seen": "2026-12-04",
     "section": "因果推断与政策评估",
     "text": "数据"
    },
+   "https://github.com/PacktPublishing/Causal-Inference-and-Discovery-in-Python": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "*Causal Inference and Discovery in Python*"
+   },
+   "https://github.com/PacktPublishing/Causal-Inference-and-Discovery-in-Python/tree/main/data": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "出版社章节笔记本使用的数据目录"
+   },
    "https://github.com/bashtage/python-introduction": {
     "first_seen": "2026-12-04",
     "section": "经济学编程及相关教材",
     "text": "代码"
+   },
+   "https://github.com/besmarter/BSTApp": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "配套 R 程序、模拟数据（DataSim）和实证数据（DataApp）"
    },
    "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills": {
     "first_seen": "2026-12-04",
@@ -3277,6 +3482,11 @@
     "section": "StatsPAI ecosystem",
     "text": "statspai-book"
    },
+   "https://github.com/causalMedAnalysis/repFiles": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "作者的 R、Stata 复现程序及配套数据"
+   },
    "https://github.com/ccolonescu/PoEdata": {
     "first_seen": "2026-12-04",
     "section": "入门与综合计量经济学",
@@ -3286,6 +3496,11 @@
     "first_seen": "2026-12-04",
     "section": "入门与综合计量经济学",
     "text": "代码"
+   },
+   "https://github.com/danielbr2/U.FIE/tree/main/Julia": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "作者的 Julia 脚本，使用 WooldridgeDatasets 数据包"
    },
    "https://github.com/gabors-data-analysis/da_case_studies": {
     "first_seen": "2026-12-04",
@@ -3316,6 +3531,11 @@
     "first_seen": "2026-12-04",
     "section": "入门与综合计量经济学",
     "text": "*Quantitative Social Science*"
+   },
+   "https://github.com/lachlandeer/hayashir": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "Lachlan Deer 的 hayashir：R 复现与数据"
    },
    "https://github.com/matheusfacure/causal-inference-in-python-code": {
     "first_seen": "2026-12-04",
@@ -3382,6 +3602,11 @@
     "section": "金融计量经济学",
     "text": "代码"
    },
+   "https://github.com/tlverse/tlverse-handbook": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "作者的 R 源码"
+   },
    "https://github.com/vikjam/mostly-harmless-replication": {
     "first_seen": "2026-12-04",
     "section": "因果推断与政策评估",
@@ -3392,15 +3617,65 @@
     "section": "微观计量与面板数据",
     "text": "全书源文件"
    },
+   "https://homepage.stat.uiowa.edu/~kchan/TSA.htm": {
+    "first_seen": "2026-12-08",
+    "section": "时间序列与预测",
+    "text": "*Time Series Analysis with Applications in R*"
+   },
+   "https://isps.yale.edu/field-experiments-design-analysis-and-interpretation": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "*Field Experiments: Design, Analysis, and Interpretation*"
+   },
    "https://jupytext.readthedocs.io": {
     "first_seen": "2026-12-04",
     "section": "StatsPAI",
     "text": "jupytext"
    },
+   "https://lfbeisermcgrath.github.io/rimpactevaluation": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "Beiser-McGrath 的 R 改写"
+   },
+   "https://link.springer.com/book/10.1007/978-0-387-75967-8": {
+    "first_seen": "2026-12-08",
+    "section": "时间序列与预测",
+    "text": "*Analysis of Integrated and Cointegrated Time Series with R*"
+   },
+   "https://link.springer.com/book/10.1007/978-1-4419-7961-2": {
+    "first_seen": "2026-12-08",
+    "section": "微观计量与面板数据",
+    "text": "*Benchmarking with DEA, SFA, and R*"
+   },
+   "https://link.springer.com/book/10.1007/978-1-4614-7618-4": {
+    "first_seen": "2026-12-08",
+    "section": "经济学编程及相关教材",
+    "text": "*Applied Spatial Data Analysis with R*"
+   },
+   "https://link.springer.com/book/10.1007/978-3-030-46405-9": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "*Design of Observational Studies*"
+   },
+   "https://link.springer.com/book/10.1007/978-3-030-53953-5": {
+    "first_seen": "2026-12-08",
+    "section": "微观计量与面板数据",
+    "text": "*Econometric Analysis of Panel Data*"
+   },
+   "https://link.springer.com/book/10.1007/978-3-031-90494-3": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "*An Introduction to the Theory of Observational Studies*"
+   },
    "https://matheusfacure.github.io/python-causality-handbook": {
     "first_seen": "2026-12-04",
     "section": "因果推断与政策评估",
     "text": "*Causal Inference for the Brave and True*"
+   },
+   "https://microdata.worldbank.org/index.php/catalog/436": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "世界银行的 Stata 习题程序与孟加拉国小额信贷数据"
    },
    "https://miguelhernan.org/s/Rcode_WhatIf_part2.zip": {
     "first_seen": "2026-12-04",
@@ -3432,6 +3707,11 @@
     "section": "因果推断与政策评估",
     "text": "*Causal Inference: The Remix*"
    },
+   "https://onlinelibrary.wiley.com/book/10.1002/0470863692": {
+    "first_seen": "2026-12-08",
+    "section": "微观计量与面板数据",
+    "text": "*Bayesian Statistics and Marketing*"
+   },
    "https://osmdogan.github.io/Python_Book": {
     "first_seen": "2026-12-04",
     "section": "入门与综合计量经济学",
@@ -3447,10 +3727,30 @@
     "section": "时间序列与预测",
     "text": "*the Pythonic Way*"
    },
+   "https://pages.stern.nyu.edu/~wgreene/Text/Edition7/tablelist8new.htm": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "作者按表整理的数据"
+   },
+   "https://pages.stern.nyu.edu/~wgreene/Text/Frame1.htm": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "*Econometric Analysis*"
+   },
    "https://people.orie.cornell.edu/davidr/SDAFE2": {
     "first_seen": "2026-12-04",
     "section": "金融计量经济学",
     "text": "*Statistics and Data Analysis for Financial Engineering*"
+   },
+   "https://peopleanalytics-regression-book.org": {
+    "first_seen": "2026-12-08",
+    "section": "经济学编程及相关教材",
+    "text": "*Handbook of Regression Modeling in People Analytics*"
+   },
+   "https://perso.uclouvain.be/luc.bauwens/Bayes/bayesian.htm": {
+    "first_seen": "2026-12-08",
+    "section": "时间序列与预测",
+    "text": "作者提供的部分 ARCH、货币需求与进口需求例题程序和数据"
    },
    "https://press.princeton.edu/isbn/9780691264172": {
     "first_seen": "2026-12-04",
@@ -3472,6 +3772,11 @@
     "section": "经济学编程及相关教材",
     "text": "*QuantEcon Lectures*"
    },
+   "https://raw.githubusercontent.com/lfbeisermcgrath/rimpactevaluation/master/data/evaluation.dta": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "HISP 案例数据"
+   },
    "https://rdpackages.github.io/references/Cattaneo-Idrobo-Titiunik_2020_CUP.pdf": {
     "first_seen": "2026-12-04",
     "section": "因果推断与政策评估",
@@ -3487,10 +3792,40 @@
     "section": "首批复现的十本教材：代码与数据来源",
     "text": "Murray 版"
    },
+   "https://sites.google.com/view/fumio-hayashis-hp/hayashi-econometrics": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "*Econometrics*"
+   },
    "https://sites.google.com/view/microeconometricswithr": {
     "first_seen": "2026-12-04",
     "section": "入门与综合计量经济学",
     "text": "网站"
+   },
+   "https://solomonegash.com/econometrics/baltagi/baltagi_panel_data_stata_code.html": {
+    "first_seen": "2026-12-08",
+    "section": "微观计量与面板数据",
+    "text": "Negash 的 Stata 复现"
+   },
+   "https://solomonegash.com/econometrics/greene8": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "Negash 的部分 R 复现"
+   },
+   "https://solomonegash.com/econometrics/verbeek5": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "Negash 的 R 与 Stata 复现"
+   },
+   "https://ssw.unc.edu/psa": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "第 3–11 章 Stata 示例与数据，另附 R 代码和数据"
+   },
+   "https://stats.oarc.ucla.edu/other/examples/methods-matter": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "*Methods Matter: Improving Causal Inference in Educational and Social Science Research*"
    },
    "https://stats.oarc.ucla.edu/stata/examples/eacspd": {
     "first_seen": "2026-12-04",
@@ -3500,7 +3835,37 @@
    "https://theeffectbook.net": {
     "first_seen": "2026-12-04",
     "section": "因果推断与政策评估",
-    "text": "*The Effect*"
+    "text": "*The Effect: An Introduction to Research Design and Causality*"
+   },
+   "https://theeffectbook.net/ch-PartialIdentification.html": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "章节代码"
+   },
+   "https://time-series.net/data_sets": {
+    "first_seen": "2026-12-08",
+    "section": "时间序列与预测",
+    "text": "分章数据"
+   },
+   "https://time-series.net/home": {
+    "first_seen": "2026-12-08",
+    "section": "时间序列与预测",
+    "text": "*Applied Econometric Time Series*"
+   },
+   "https://tlverse.org/tlverse-handbook": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "*Targeted Learning in R*"
+   },
+   "https://tlverse.org/tlverse-handbook/example-datasets.html": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "案例数据"
+   },
+   "https://urfie.net/downloads/PDF/UJfIE_web.pdf": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "*Using Julia for Introductory Econometrics*"
    },
    "https://users.ssc.wisc.edu/~behansen/econometrics": {
     "first_seen": "2026-12-04",
@@ -3522,6 +3887,11 @@
     "section": "入门与综合计量经济学",
     "text": "*Probability and Statistics for Economists*"
    },
+   "https://web.ics.purdue.edu/~jltobias/bayesmethods.html": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "*Bayesian Econometric Methods*"
+   },
    "https://www.cambridge.org/features/economics/brooks": {
     "first_seen": "2026-12-04",
     "section": "金融计量经济学",
@@ -3541,6 +3911,16 @@
     "first_seen": "2026-12-04",
     "section": "入门与综合计量经济学",
     "text": "*Introduction to Econometrics with R*"
+   },
+   "https://www.financialriskforecasting.com": {
+    "first_seen": "2026-12-08",
+    "section": "金融计量经济学",
+    "text": "*Financial Risk Forecasting*"
+   },
+   "https://www.financialriskforecasting.com/book-code": {
+    "first_seen": "2026-12-08",
+    "section": "金融计量经济学",
+    "text": "官方 R、MATLAB、Python、Julia 代码与配套数据"
    },
    "https://www.kevinsheppard.com/teaching/python/notes": {
     "first_seen": "2026-12-04",
@@ -3582,6 +3962,41 @@
     "section": "入门与综合计量经济学",
     "text": "*Learning Microeconometrics with R*"
    },
+   "https://www.routledge.com/Time-Series-A-Data-Analysis-Approach-Using-R/Shumway-Stoffer/p/book/9781041031642": {
+    "first_seen": "2026-12-08",
+    "section": "时间序列与预测",
+    "text": "*Time Series: A Data Analysis Approach Using R*"
+   },
+   "https://www.stata-press.com/data/bas.html": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "*Bayesian Analysis with Stata*"
+   },
+   "https://www.stata-press.com/data/bas/bas.zip": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "出版社的 Stata 程序与数据（ZIP）"
+   },
+   "https://www.stata-press.com/data/daus4.html": {
+    "first_seen": "2026-12-08",
+    "section": "经济学编程及相关教材",
+    "text": "*Data Analysis Using Stata*"
+   },
+   "https://www.stata-press.com/data/daus4/daus4.zip": {
+    "first_seen": "2026-12-08",
+    "section": "经济学编程及相关教材",
+    "text": "出版社的 Stata 程序与数据（ZIP）"
+   },
+   "https://www.stata-press.com/data/glmext4.html": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "*Generalized Linear Models and Extensions*"
+   },
+   "https://www.stata-press.com/data/hh4/glme4.zip": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "出版社的 Stata 程序与数据（ZIP）"
+   },
    "https://www.stata-press.com/data/imeus2.html": {
     "first_seen": "2026-12-04",
     "section": "入门与综合计量经济学",
@@ -3597,6 +4012,16 @@
     "section": "微观计量与面板数据",
     "text": "数据"
    },
+   "https://www.stata-press.com/data/ml5.html": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "*Maximum Likelihood Estimation with Stata*"
+   },
+   "https://www.stata-press.com/data/ml5/ml5.zip": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "出版社的 Stata 程序与数据（ZIP）"
+   },
    "https://www.stata-press.com/data/mlmus4.html": {
     "first_seen": "2026-12-04",
     "section": "微观计量与面板数据",
@@ -3611,6 +4036,11 @@
     "first_seen": "2026-12-04",
     "section": "首批复现的十本教材：代码与数据来源",
     "text": "mus2.zip"
+   },
+   "https://www.stata.com/bookstore/applied-health-economics": {
+    "first_seen": "2026-12-08",
+    "section": "微观计量与面板数据",
+    "text": "*Applied Health Economics*"
    },
    "https://www.stata.com/bookstore/econometric-analysis-cross-section-panel-data": {
     "first_seen": "2026-12-04",
@@ -3652,6 +4082,11 @@
     "section": "微观计量与面板数据",
     "text": "*Multilevel and Longitudinal Modeling Using Stata*"
    },
+   "https://www.stata.com/bookstore/propensity-score-analysis": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "*Propensity Score Analysis: Statistical Methods and Applications*"
+   },
    "https://www.stata.com/bookstore/regression-models-categorical-dependent-variables": {
     "first_seen": "2026-12-04",
     "section": "微观计量与面板数据",
@@ -3687,15 +4122,40 @@
     "section": "经济学编程及相关教材",
     "text": "*An Introduction to Statistical Learning*"
    },
+   "https://www.the-smooth-operators.com/replication": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "*Applied Nonparametric Econometrics*"
+   },
    "https://www.tidy-finance.org": {
     "first_seen": "2026-12-04",
     "section": "金融计量经济学",
     "text": "*Tidy Finance with R* / *with Python*"
    },
+   "https://www.time-series.net/manuals__code": {
+    "first_seen": "2026-12-08",
+    "section": "时间序列与预测",
+    "text": "RATS 程序与手册"
+   },
    "https://www.wiley.com/en-us/Panel+Data+Econometrics+with+R-p-9781118949160": {
     "first_seen": "2026-12-04",
     "section": "微观计量与面板数据",
     "text": "*Panel Data Econometrics with R*"
+   },
+   "https://www.wiley.com/en-us/a-guide-to-modern-econometrics-5th-edition-p-9781119401155": {
+    "first_seen": "2026-12-08",
+    "section": "入门与综合计量经济学",
+    "text": "*A Guide to Modern Econometrics*"
+   },
+   "https://www.worldbank.org/en/programs/sief-trust-fund/publication/impact-evaluation-in-practice": {
+    "first_seen": "2026-12-08",
+    "section": "因果推断与政策评估",
+    "text": "*Impact Evaluation in Practice*"
+   },
+   "https://www.york.ac.uk/economics/hedg/software": {
+    "first_seen": "2026-12-08",
+    "section": "微观计量与面板数据",
+    "text": "作者的分章 Stata 程序与数据，含 BHPS、HALS 调查子样本"
    },
    "https://www.zeileis.org/teaching/AER": {
     "first_seen": "2026-12-04",
@@ -3703,7 +4163,7 @@
     "text": "*Applied Econometrics with R*"
    }
   },
-  "pushed_at": "2026-12-05",
+  "pushed_at": "2026-12-08",
   "stars": 11,
   "url": "https://github.com/brycewang-stanford/awesome-econometric-books-with-code"
  },
@@ -4052,8 +4512,8 @@
     "text": "awesome-ai-auto-research"
    }
   },
-  "pushed_at": "2026-11-30",
-  "stars": 64,
+  "pushed_at": "2026-12-07",
+  "stars": 65,
   "url": "https://github.com/brycewang-stanford/lit-review-agent-tools"
  },
  "dkgaraujo/OpenSourcedMacroModels": {
@@ -4836,8 +5296,8 @@
     "text": "View the interactive Star History chart"
    }
   },
-  "pushed_at": "2026-11-30",
-  "stars": 1322,
+  "pushed_at": "2026-12-07",
+  "stars": 1323,
   "url": "https://github.com/handsome-rich/Awesome-Auto-Research-Tools"
  },
  "hanlulong/awesome-ai-for-economists": {
@@ -6507,7 +6967,7 @@
    }
   },
   "pushed_at": "2026-11-07",
-  "stars": 740,
+  "stars": 742,
   "url": "https://github.com/hanlulong/awesome-ai-for-economists"
  },
  "toddrjones/datasets": {
@@ -7667,7 +8127,7 @@
    }
   },
   "pushed_at": "2026-12-01",
-  "stars": 689,
+  "stars": 690,
   "url": "https://github.com/toddrjones/datasets"
  }
 }

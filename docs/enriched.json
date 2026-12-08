@@ -82,6 +82,22 @@
    "title_ko": "주제별 공개 데이터셋 모음",
    "type": "list"
   },
+  "besmarter/bstapp": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "ede777bbbae3b3b5",
+   "title_ko": "",
+   "type": "tool"
+  },
   "brycewang-stanford/auto-empirical-research-skills": {
    "at": "2026-12-05",
    "by": "manual",
@@ -100,19 +116,19 @@
    "type": "list"
   },
   "brycewang-stanford/awesome-econometric-books-with-code": {
-   "at": "2026-12-05",
-   "by": "manual",
-   "desc_ko": "코드가 있는 계량경제학 교재를 모았어요. 교재마다 StatsPAI로 만든 Python 버전을 Stata 결과와 대조했어요.",
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "코드를 제공하는 계량경제학 교재 92권을 모았어요. 이 중 49권은 StatsPAI로 Python 재현 후 Stata와 대조했다고 해요.",
    "fields": [
     "econometrics"
    ],
    "labels_by": "manual",
-   "model": null,
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
    "section": "learn",
-   "src_hash": "de044f2421ed43b4",
-   "title_ko": "계량경제학 교재와 코드 모음",
+   "src_hash": "68bd6b852ca33b10",
+   "title_ko": "코드가 있는 계량경제학 교재 모음",
    "type": "list"
   },
   "brycewang-stanford/awesome-journal-skills": {
@@ -164,6 +180,22 @@
    "src_hash": "b85f1a2980a1b619",
    "title_ko": "코딩 에이전트의 p-해킹 실험",
    "type": "paper"
+  },
+  "causalmedanalysis/repfiles": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "41f6b67b55ccd8e0",
+   "title_ko": "",
+   "type": "tool"
   },
   "curated:http://data.worldbank.org": {
    "at": "2026-12-05",
@@ -1498,6 +1530,22 @@
    "title_ko": "Zotero 참고문헌 관리",
    "type": "tool"
   },
+  "danielbr2/u.fie": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "4d4f971354788bbc",
+   "title_ko": "",
+   "type": "tool"
+  },
   "davidbustamantel/econr": {
    "at": "2026-12-05",
    "by": "manual",
@@ -1595,6 +1643,773 @@
    "title_ko": "경제학자를 위한 AI 도구 모음",
    "type": "list"
   },
+  "https://academic.oup.com/book/6350": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "동태 계량경제 모형에 베이즈 추론을 적용하는 방법을 다룬 교재예요.",
+   "fields": [
+    "econometrics",
+    "macro"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "e7c53be96a4a4338",
+   "title_ko": "동태 계량모형의 베이즈 추론 교재",
+   "type": "course"
+  },
+  "https://andresramirezhassan-introduction-bayesian-econometrics-gui.share.connect.posit.cloud": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "GUI 도구와 R로 베이즈 계량경제학을 익히는 입문 교재예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "4df9934116b61856",
+   "title_ko": "R 베이즈 계량경제학 입문서",
+   "type": "course"
+  },
+  "https://asdar-book.org": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "87d23d612e872bdf",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://bcs.wiley.com/he-bcs/Books?action=resource&bcsId=10946&itemId=1119148650&resourceId=43281": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "계량경제학 입문 교재의 장별 데이터예요. 교원 계정이 있어야 받을 수 있어요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "ea4fa60763572d05",
+   "title_ko": "Wiley 계량 교재 장별 데이터",
+   "type": "data"
+  },
+  "https://book.declaredesign.org": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "연구설계를 선언하고 진단하고 다시 설계하는 과정을 다룬 사회과학 교재예요.",
+   "fields": [
+    "econometrics",
+    "social"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "324b21f052404eda",
+   "title_ko": "사회과학 연구설계 교재",
+   "type": "course"
+  },
+  "https://bookdown.org/compfinezbook/introFinRbook": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "R로 계산금융과 금융계량경제학을 익히는 온라인 교재예요.",
+   "fields": [
+    "finance",
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "51ca120871815c92",
+   "title_ko": "R 계산금융·금융계량 입문서",
+   "type": "course"
+  },
+  "https://bookdown.org/compfinezbook/introFinRbook/Return-Calculations.html": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "R 예제와 주식 수익률 사례 데이터가 담긴 온라인 초안 장이에요.",
+   "fields": [
+    "finance",
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "b2fca6f643cff502",
+   "title_ko": "수익률 계산 장 온라인 초안",
+   "type": "course"
+  },
+  "https://bpfaff.r-universe.dev/FRAPO": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "0b0d1bc6ff802861",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://cameron.econ.ucdavis.edu/aed/aedRprograms.html": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "Cameron의 경제자료 분석 입문 교재에 딸린 R 스크립트예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "754016b43576b89f",
+   "title_ko": "경제자료 분석 교재 R 스크립트",
+   "type": "course"
+  },
+  "https://cameron.econ.ucdavis.edu/aed/aeddata.html": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "Cameron의 계량경제학 입문 교재와 데이터를 제공하는 페이지예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "5f2aaad2e913f525",
+   "title_ko": "경제자료 분석 계량 입문서 데이터",
+   "type": "course"
+  },
+  "https://cameron.econ.ucdavis.edu/aed/aedprograms.html": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "be5f3bd4879d4a4f",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://cameron.econ.ucdavis.edu/racd/count.html": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "계수 자료(count data) 회귀분석을 다룬 Cameron과 Trivedi의 교재예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "a407f924352acdee",
+   "title_ko": "계수 자료 회귀분석 교재",
+   "type": "course"
+  },
+  "https://cameron.econ.ucdavis.edu/racd2/RACD2programs.html": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "저자가 장별로 제공하는 데이터와 Stata 프로그램이에요. 일부 R 예제도 있어요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "e85666b80ad39281",
+   "title_ko": "계수 자료 회귀 2판 데이터와 코드",
+   "type": "course"
+  },
+  "https://causalmedanalysis.github.io": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "인과 매개분석 방법을 다룬 교재 사이트예요.",
+   "fields": [
+    "econometrics",
+    "social"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "4be2272a9a3a206d",
+   "title_ko": "인과 매개분석 교재",
+   "type": "course"
+  },
+  "https://cran.r-project.org/package=Benchmarking": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "교재 저자의 R 패키지로, 효율성 분석 예제와 milkProd 등의 데이터가 들어 있어요.",
+   "fields": [
+    "micro",
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "fdbdef0a5eb6cb45",
+   "title_ko": "효율성 분석 R 패키지",
+   "type": "tool"
+  },
+  "https://cran.r-project.org/package=DOS2": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "저자의 DOS2 패키지로, 교재의 R 코드와 데이터, 예제를 담았어요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "99b11f4d19e6e4e1",
+   "title_ko": "관찰연구 설계 교재 R 패키지",
+   "type": "tool"
+  },
+  "https://cran.r-project.org/package=FRAPO": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "저자의 FRAPO 패키지로, R 예제와 금융 데이터셋을 담았어요.",
+   "fields": [
+    "finance"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "model",
+   "src_hash": "e6f69480d95c720f",
+   "title_ko": "금융위험 모형화 R 패키지",
+   "type": "tool"
+  },
+  "https://cran.r-project.org/package=MTS": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "다변량 시계열 분석용 MTS 패키지예요. 저자 페이지에 장별 데이터와 R 명령도 있어요.",
+   "fields": [
+    "econometrics",
+    "finance"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "4959c69832c7aa93",
+   "title_ko": "다변량 시계열 R 패키지",
+   "type": "tool"
+  },
+  "https://cran.r-project.org/package=NTS": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "비선형 시계열 분석용 NTS 패키지예요. 저자 페이지에 교재 데이터와 R 명령도 있어요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "2781af33e72b516b",
+   "title_ko": "비선형 시계열 R 패키지",
+   "type": "tool"
+  },
+  "https://cran.r-project.org/package=TSA": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "시계열 교재의 데이터와 함수를 담은 TSA 패키지예요. 저자 페이지에 장별 R 스크립트도 있어요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "통계학 교재용이지만, 경제 시계열 분석 연습에 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "method",
+   "src_hash": "65893d1e5e2f8509",
+   "title_ko": "시계열 분석 교재 R 패키지",
+   "type": "tool"
+  },
+  "https://cran.r-project.org/package=astsa": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "저자의 astsa 패키지로, R 스크립트와 데이터셋을 담았어요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "범용 통계 시계열 도구지만, 경제 자료 분석에도 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "method",
+   "src_hash": "c097d548619b0e32",
+   "title_ko": "응용 시계열 분석 R 패키지",
+   "type": "tool"
+  },
+  "https://cran.r-project.org/package=bayesm": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "저자의 bayesm 패키지로, R 모형 코드와 소비자 데이터셋을 담았어요.",
+   "fields": [
+    "econometrics",
+    "micro"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "f5fa75fcb138a22b",
+   "title_ko": "베이즈 마케팅·미시계량 R 패키지",
+   "type": "tool"
+  },
+  "https://cran.r-project.org/package=iTOS": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "관찰연구 두 건의 데이터와 R 분석 코드를 담은 iTOS 패키지예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "d5b524c85e3d5839",
+   "title_ko": "관찰연구 사례 R 데이터와 코드",
+   "type": "tool"
+  },
+  "https://cran.r-project.org/package=peopleanalyticsdata": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "fc14a325e9a55b30",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://cran.r-project.org/package=urca": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "저자의 urca 패키지로, 단위근과 공적분 검정의 R 예제와 데이터를 담았어요.",
+   "fields": [
+    "econometrics",
+    "macro"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "9a0d2faa5cf74455",
+   "title_ko": "단위근·공적분 검정 R 패키지",
+   "type": "tool"
+  },
+  "https://declaredesign.org/r/rdss": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "저자의 rdss 패키지로, R 보조 함수와 교재 데이터를 담았어요.",
+   "fields": [
+    "econometrics",
+    "social"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "ed79067975041e2f",
+   "title_ko": "연구설계 교재 R 보조 패키지",
+   "type": "tool"
+  },
+  "https://doi.org/10.1017/CBO9781139025751": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "통계학과 사회과학, 의생명과학을 위한 인과추론 입문 교재예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "5125410c093f857b",
+   "title_ko": "Imbens·Rubin 인과추론 입문서",
+   "type": "course"
+  },
+  "https://doi.org/10.1201/9781003226055": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "4bb65f462a96d8a3",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://doi.org/10.1596/978-0-8213-8028-4": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "정책 영향평가의 정량적 방법과 실무를 다룬 세계은행 핸드북이에요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "c5ea988034242996",
+   "title_ko": "세계은행 영향평가 핸드북",
+   "type": "course"
+  },
+  "https://doi.org/10.60600/YU/VUH8KD": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "65c00a8f88439925",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://econweb.ucsd.edu/~jhamilto/RcompHam94_0.1.zip": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "Bell과 Stigler가 만든 Hamilton 교재 일부의 R 재현 코드와 데이터 압축 파일이에요.",
+   "fields": [
+    "econometrics",
+    "macro"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "f784a2751990c270",
+   "title_ko": "Hamilton 시계열 교재 R 재현 자료",
+   "type": "course"
+  },
+  "https://econweb.ucsd.edu/~jhamilto/software.htm#book": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "Hamilton의 시계열 분석 교재와 관련 소프트웨어를 제공하는 페이지예요.",
+   "fields": [
+    "econometrics",
+    "macro"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "aed4298401011192",
+   "title_ko": "Hamilton 시계열 분석 교재",
+   "type": "course"
+  },
+  "https://eml.berkeley.edu/Software/abstracts/train1006mxlmsl.html": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "Train이 제공하는 혼합 Logit 추정 MATLAB 프로그램과 데이터, 출력 결과예요.",
+   "fields": [
+    "econometrics",
+    "micro"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "8c5b8f3774416128",
+   "title_ko": "혼합 Logit MATLAB 예제",
+   "type": "tool"
+  },
+  "https://eml.berkeley.edu/books/choice2.html": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "시뮬레이션을 이용한 이산선택 모형 추정을 다룬 Train의 교재예요.",
+   "fields": [
+    "econometrics",
+    "micro"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "5e64f97e9f645c7f",
+   "title_ko": "시뮬레이션 이산선택 교재",
+   "type": "course"
+  },
+  "https://extras.springer.com/downloads/sgw-extras/2021/978-3-030-53953-5": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "미시계량·패널 교재에 딸린 Springer 배포 데이터 압축 파일이에요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "65da11dafbd72478",
+   "title_ko": "Springer 교재 배포 데이터",
+   "type": "data"
+  },
+  "https://faculty.chicagobooth.edu/ruey-s-tsay/research/multivariate-time-series-analysis-with-r-and-financial-applications": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "R로 다변량 시계열을 분석하고 금융에 응용하는 Tsay의 교재 페이지예요.",
+   "fields": [
+    "econometrics",
+    "finance"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "4d700ed1c3675340",
+   "title_ko": "R 다변량 시계열·금융 응용 교재",
+   "type": "course"
+  },
+  "https://faculty.chicagobooth.edu/ruey-s-tsay/research/nonlinear-time-series-analysis": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "비선형 시계열 분석을 다룬 Tsay의 교재 페이지예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "c0727e1a393238b1",
+   "title_ko": "Tsay 비선형 시계열 분석 교재",
+   "type": "course"
+  },
+  "https://homepage.stat.uiowa.edu/~kchan/TSA.htm": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "79aa443bd9794672",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://isps.yale.edu/field-experiments-design-analysis-and-interpretation": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "e1e82fea71e2bc38",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://lfbeisermcgrath.github.io/rimpactevaluation": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "b7f7e4c3e53de1d0",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://link.springer.com/book/10.1007/978-0-387-75967-8": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "31ed376a5da619a1",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://link.springer.com/book/10.1007/978-1-4419-7961-2": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "055176a36abf6303",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://link.springer.com/book/10.1007/978-1-4614-7618-4": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "74877c25adb89cf3",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://link.springer.com/book/10.1007/978-3-030-46405-9": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "74e33a33621977af",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://link.springer.com/book/10.1007/978-3-030-53953-5": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "04a6be4a07f7945c",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://link.springer.com/book/10.1007/978-3-031-90494-3": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "326805736b3d2e00",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://microdata.worldbank.org/index.php/catalog/436": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "dbddfb2cec123021",
+   "title_ko": "",
+   "type": "tool"
+  },
   "https://mixtape-1ed.netlify.app": {
    "at": "2026-12-05",
    "by": "manual",
@@ -1610,6 +2425,598 @@
    "src_hash": "ffdfbbb17d73cfba",
    "title_ko": "인과추론 교재 Mixtape 웹 버전",
    "type": "course"
+  },
+  "https://onlinelibrary.wiley.com/book/10.1002/0470863692": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "029867cc3aa7f937",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://pages.stern.nyu.edu/~wgreene/Text/Edition7/tablelist8new.htm": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "3e7c6931c8d7f3f1",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://pages.stern.nyu.edu/~wgreene/Text/Frame1.htm": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "1be5f26ef09d2528",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://peopleanalytics-regression-book.org": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "2a604348606c72e6",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://perso.uclouvain.be/luc.bauwens/Bayes/bayesian.htm": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "b8571249f0b9c52b",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://raw.githubusercontent.com/lfbeisermcgrath/rimpactevaluation/master/data/evaluation.dta": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "dddcf9e998221161",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://sites.google.com/view/fumio-hayashis-hp/hayashi-econometrics": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "cf2688d9b6d8c807",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://solomonegash.com/econometrics/baltagi/baltagi_panel_data_stata_code.html": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "75d56f4c84887b7d",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://solomonegash.com/econometrics/greene8": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "f50c3a48e9118ab5",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://solomonegash.com/econometrics/verbeek5": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "83dfc75f22b9833a",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://ssw.unc.edu/psa": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "ea6db4c2925274c5",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://stats.oarc.ucla.edu/other/examples/methods-matter": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "dab74c0ff3629071",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://theeffectbook.net/ch-PartialIdentification.html": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "6018abb53329e497",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://time-series.net/data_sets": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "6cfe3a07d90c474e",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://time-series.net/home": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "d07afc6ad126b511",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://tlverse.org/tlverse-handbook": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "31a6ece13ff35b4a",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://tlverse.org/tlverse-handbook/example-datasets.html": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "6b4237c79d89ae18",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://urfie.net/downloads/PDF/UJfIE_web.pdf": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "49b4c5fd1db6c7bb",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://web.ics.purdue.edu/~jltobias/bayesmethods.html": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "a4b2211bf9db45dc",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.financialriskforecasting.com": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "6eaa96d1c8c8a628",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.financialriskforecasting.com/book-code": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "b9b926f9b1f52f6d",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.routledge.com/Time-Series-A-Data-Analysis-Approach-Using-R/Shumway-Stoffer/p/book/9781041031642": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "46d250d7c3ca3632",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.stata-press.com/data/bas.html": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "8f151beab864b37a",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.stata-press.com/data/bas/bas.zip": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "60b528b2021832ae",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.stata-press.com/data/daus4.html": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "91794e92ed572990",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.stata-press.com/data/daus4/daus4.zip": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "60b528b2021832ae",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.stata-press.com/data/glmext4.html": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "7ea3beb4c4631127",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.stata-press.com/data/hh4/glme4.zip": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "60b528b2021832ae",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.stata-press.com/data/ml5.html": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "037a8a66ae15dd37",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.stata-press.com/data/ml5/ml5.zip": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "60b528b2021832ae",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.stata.com/bookstore/applied-health-economics": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "d7b5ac1456bbd9ec",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.stata.com/bookstore/propensity-score-analysis": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "dcdd19f6c081d4e5",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.the-smooth-operators.com/replication": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "e88a4afef6fade0b",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.time-series.net/manuals__code": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "6ff139b3e09ecba6",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.wiley.com/en-us/a-guide-to-modern-econometrics-5th-edition-p-9781119401155": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "5f9246bea1165bdd",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.worldbank.org/en/programs/sief-trust-fund/publication/impact-evaluation-in-practice": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "cd1ecca5eed1b525",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.york.ac.uk/economics/hedg/software": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "72ad9e1fccfbca25",
+   "title_ko": "",
+   "type": "tool"
   },
   "jayjiangecon/faster-firm-dynamics": {
    "at": "2026-12-07",
@@ -1761,6 +3168,22 @@
    "title_ko": "Rust 통계분석 패키지",
    "type": "tool"
   },
+  "lachlandeer/hayashir": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "d2c086fc5e074d83",
+   "title_ko": "",
+   "type": "tool"
+  },
   "leaneconomics/leaneconomics": {
    "at": "2026-12-05",
    "by": "manual",
@@ -1776,6 +3199,38 @@
    "section": "model",
    "src_hash": "80cf22163ff86ce7",
    "title_ko": "Lean 4로 형식화한 경제이론",
+   "type": "tool"
+  },
+  "marcelobear8052/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide": {
+   "at": "2026-12-08",
+   "by": "llm",
+   "desc_ko": "CoreGold 결제 서비스로 클라우드 GPU와 추론 비용을 관리하라고 홍보하는 저장소예요.",
+   "fields": [
+    "ai"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "결제 서비스 홍보물이라 경제학 연구에 쓸 곳이 거의 없어요.",
+   "relevance": "low",
+   "section": "ai",
+   "src_hash": "8a1d6c614b68b903",
+   "title_ko": "AI 연산 비용 결제 서비스 홍보 글",
+   "type": "reading"
+  },
+  "matsuurakentaro/reproducing_references": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "a15b1b0960d26659",
+   "title_ko": "",
    "type": "tool"
   },
   "mehmetsongur/machine-learning-in-economics-and-finance": {
@@ -1828,6 +3283,22 @@
    "src_hash": "72e5db5861250486",
    "title_ko": "거시경제학 계량방법 강의",
    "type": "course"
+  },
+  "packtpublishing/causal-inference-and-discovery-in-python": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "cb177063558212ec",
+   "title_ko": "",
+   "type": "tool"
   },
   "ricky5932tw/market-terminal": {
    "at": "2026-12-07",
@@ -1909,6 +3380,22 @@
    "section": "ai",
    "src_hash": "e91542684627dff1",
    "title_ko": "AI 에이전트 경제모형 작업실",
+   "type": "tool"
+  },
+  "tlverse/tlverse-handbook": {
+   "at": "2026-12-08",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "5c8b27eb361a90d2",
+   "title_ko": "",
    "type": "tool"
   },
   "toddrjones/datasets": {

@@ -35,7 +35,7 @@
    "topic:economics topic:dataset",
    "topic:open-data topic:economics"
   ],
-  "stars": 32,
+  "stars": 33,
   "topics": [
    "app-store",
    "csv",
@@ -113,7 +113,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "Lean",
-  "pushed_at": "2026-12-02",
+  "pushed_at": "2026-12-07",
   "queries": [
    "topic:macroeconomics"
   ],
@@ -125,13 +125,34 @@
   ],
   "url": "https://github.com/LeanEconomics/LeanEconomics"
  },
+ "MarceloBear8052/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide": {
+  "created_at": "2026-12-07",
+  "description": "Oxford's Our World in Data urged leading AI labs on December 7, 2026, to disclose model training compute metrics—learn how independent builders and ML engineers track their own cloud GPU and inference unit economics with CoreGold.",
+  "first_seen": "2026-12-08",
+  "hidden": false,
+  "language": "",
+  "pushed_at": "2026-12-07",
+  "queries": [
+   "economics data in:name,description"
+  ],
+  "stars": 5,
+  "topics": [
+   "applepay",
+   "coregold",
+   "google",
+   "googlepay",
+   "usdt",
+   "usdt-checkout"
+  ],
+  "url": "https://github.com/MarceloBear8052/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide"
+ },
  "MeluS/como-va-espana-mcp": {
   "created_at": "2026-12-04",
   "description": "Servidor MCP con los datos oficiales de España, siempre con su fuente y su periodo. Remoto, gratis y sin clave: https://comovaespana.es/mcp",
   "first_seen": "2026-12-06",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-06",
+  "pushed_at": "2026-12-07",
   "queries": [
    "topic:open-data topic:economics"
   ],
@@ -242,11 +263,11 @@
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
   "created_at": "2026-11-27",
-  "description": "Econometrics textbooks with code, and a Python version of each in StatsPAI, checked against Stata",
+  "description": "92 econometrics textbooks with code; 49 of them redone in Python with StatsPAI and checked against Stata",
   "first_seen": "2026-12-05",
   "hidden": false,
   "language": "Jupyter Notebook",
-  "pushed_at": "2026-12-05",
+  "pushed_at": "2026-12-08",
   "queries": [
    "topic:econometrics"
   ],
@@ -269,7 +290,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-04",
+  "pushed_at": "2026-12-07",
   "queries": [
    "topic:econometrics"
   ],
@@ -382,7 +403,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "R",
-  "pushed_at": "2026-11-30",
+  "pushed_at": "2026-12-07",
   "queries": [
    "topic:econometrics"
   ],
@@ -454,7 +475,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-06",
+  "pushed_at": "2026-12-07",
   "queries": [
    "topic:econometrics"
   ],
@@ -605,11 +626,11 @@
   "first_seen": "2026-12-07",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-06",
+  "pushed_at": "2026-12-08",
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 162,
+  "stars": 161,
   "topics": [
    "candlestick-chart",
    "financial-analysis",
@@ -640,7 +661,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 48,
+  "stars": 50,
   "topics": [
    "bloomberg-terminal",
    "finance",
@@ -738,7 +759,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 689,
+  "stars": 690,
   "topics": [
    "applied-microeconomics",
    "awesome-list",

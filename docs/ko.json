@@ -1,5 +1,6 @@
 {
  "380,000 (macro) time series from 80 sources. Supports plugins for importing data into Excel, Stata, R, and others. Has a mobile app.": "80개 출처에서 모은 거시경제 시계열 38만 개를 제공해요. Excel, Stata, R 등으로 불러오는 플러그인과 모바일 앱이 있어요.",
+ "92 econometrics textbooks with code; 49 of them redone in Python with StatsPAI and checked against Stata": "코드를 제공하는 계량경제학 교재 92권을 모았어요. 이 중 49권은 StatsPAI로 Python 재현 후 Stata와 대조했다고 해요.",
  "A CLI that gives AI agents market data from free public sources: prices, dollar liquidity, swap spreads, positioning, options gamma, prediction-market odds and news, as compact text.": "무료 공개 출처에서 가격, 달러 유동성(dollar liquidity), 스왑 스프레드(swap spreads), 포지셔닝(positioning), 옵션 감마(options gamma), 예측시장 배당률(prediction-market odds), 뉴스를 수집해 AI 에이전트에 간결한 텍스트로 제공하는 시장 데이터 CLI",
  "A Dynamic Wikidata-Based Historical War Dataset": "Wikidata를 바탕으로 과거 전쟁을 모은 동적 데이터셋이에요.",
  "A Google-based search service for aforementioned blogs.": "경제학 블로그 여러 곳을 한 번에 검색하는 Google 기반 서비스예요.",
@@ -44,7 +45,6 @@
  "Development economics datasets. Updated regularly.": "개발경제학 데이터셋을 소개하는 블로그예요. 정기적으로 갱신한다고 해요.",
  "Discussing economic papers.": "경제학 논문을 두고 토론하는 곳이에요.",
  "EconR is a developing R package for econometric estimation with a consistent interface and model-specific missing-data handling.": "일관된 인터페이스로 계량경제 모형을 추정하는 R 패키지예요. 결측자료를 모형마다 따로 처리하고, 아직 개발 중이에요.",
- "Econometrics textbooks with code, and a Python version of each in StatsPAI, checked against Stata": "코드가 있는 계량경제학 교재를 모았어요. 교재마다 StatsPAI로 만든 Python 버전을 Stata 결과와 대조했어요.",
  "Economic modeling studio: 157 specialist agents and 114 skills for gap, DSGE, CGE, trade, climate and other econometric models. Also lets you work with each model as a plug-and-play lego set.": "gap, DSGE, CGE, 무역, 기후 등 경제모형을 다루는 전문 에이전트 157개와 스킬 114개를 모았다고 소개해요. 모형을 레고처럼 조립해 쓸 수 있다고 해요.",
  "Economic theory and the algorithms that solve economic models, formalised in Lean 4 against Mathlib": "경제이론과 경제모형을 푸는 알고리즘을 Mathlib 기반으로 Lean 4에서 형식화했어요.",
  "Economics Textbook (Openstax).": "OpenStax 경제학 교재의 저장소예요.",
@@ -79,6 +79,7 @@
  "Out-of-sample probabilistic forecasting of armed conflicts, currency crises & banking crises across 174 countries (EN / RU) · Селдон: прогноз войн и кризисов": "174개국의 무력 분쟁, 외환위기, 은행위기를 표본 외(out-of-sample)로 확률 예측해요. 영어와 러시아어로 제공해요.",
  "Over 100 courses covering all major fields of economics. Courses include prerequisites, recommended textbooks, lecture slides, and assignments. Undergraduate and graduate programs.": "경제학 주요 분야를 모두 다루는 강의를 100개 이상 모았어요. 선수과목, 추천 교재, 슬라이드, 과제를 함께 제공하고 학부와 대학원 과정이 있어요.",
  "Overview of macro data sources.": "거시경제 데이터를 어디서 구할 수 있는지 한눈에 정리했어요.",
+ "Oxford's Our World in Data urged leading AI labs on December 7, 2026, to disclose model training compute metrics—learn how independent builders and ML engineers track their own cloud GPU and inference unit economics with CoreGold.": "CoreGold 결제 서비스로 클라우드 GPU와 추론 비용을 관리하라고 홍보하는 저장소예요.",
  "PIET + CoBrA — a free, offline, Stata-syntax-compatible econometrics tool (GPL-3.0-or-later): desktop app + C++ engine": "Stata 구문과 호환되는 무료 오프라인 계량경제학 도구예요. 데스크톱 앱과 C++ 엔진으로 이루어져 있어요.",
  "R package for evaluating continuous predictions and their quantified uncertainty using complementary performance metrics and diagnostic visualisations, including Taylor, solar, and target diagrams.": "Taylor, solar, target 도표(diagram) 등 진단용 시각화(diagnostic visualisations)와 서로 보완하는 성능 지표(performance metrics)로 연속형 예측값(continuous predictions)과 그 예측값에 대해 정량화한 불확실성(quantified uncertainty)을 평가하는 R 패키지",
  "Record linkage for economists: write the match rule in plain English, get a probability per pair, audit it, cite it. Python, CLI, Stata and R.": "일치 규칙을 평이한 영어로 쓰면 레코드 쌍마다 확률을 주는 기록 연결(record linkage) 도구예요. Python, CLI, Stata, R에서 쓸 수 있어요.",
