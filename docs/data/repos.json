@@ -117,7 +117,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 52,
+  "stars": 53,
   "topics": [
    "economics",
    "lean",
@@ -135,7 +135,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 5,
+  "stars": 15,
   "topics": [
    "applepay",
    "coregold",
@@ -151,8 +151,8 @@
   "description": "Servidor MCP con los datos oficiales de España, siempre con su fuente y su periodo. Remoto, gratis y sin clave: https://comovaespana.es/mcp",
   "first_seen": "2026-12-06",
   "hidden": false,
-  "language": "Python",
-  "pushed_at": "2026-12-07",
+  "language": "JavaScript",
+  "pushed_at": "2026-12-09",
   "queries": [
    "topic:open-data topic:economics"
   ],
@@ -177,6 +177,27 @@
    "spain"
   ],
   "url": "https://github.com/MeluS/como-va-espana-mcp"
+ },
+ "SophieCecil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide": {
+  "created_at": "2026-12-08",
+  "description": "Oxford's Our World in Data urged leading AI labs on December 7, 2026, to disclose model training compute metrics—learn how independent builders and ML engineers track their own cloud GPU and inference unit economics with CoreGold.",
+  "first_seen": "2026-12-09",
+  "hidden": false,
+  "language": "",
+  "pushed_at": "2026-12-08",
+  "queries": [
+   "economics data in:name,description"
+  ],
+  "stars": 16,
+  "topics": [
+   "ai",
+   "coregold",
+   "gpu",
+   "token",
+   "usdt",
+   "vcc"
+  ],
+  "url": "https://github.com/SophieCecil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide"
  },
  "VincenzoManto/HistWarDB": {
   "created_at": "2026-10-08",
@@ -263,11 +284,11 @@
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
   "created_at": "2026-11-27",
-  "description": "92 econometrics textbooks with code; 49 of them redone in Python with StatsPAI and checked against Stata",
+  "description": "Econometrics textbooks with code, redone in Python with StatsPAI and checked against Stata 18 number by number",
   "first_seen": "2026-12-05",
   "hidden": false,
   "language": "Jupyter Notebook",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "queries": [
    "topic:econometrics"
   ],
@@ -283,6 +304,30 @@
    "textbook"
   ],
   "url": "https://github.com/brycewang-stanford/awesome-econometric-books-with-code"
+ },
+ "brycewang-stanford/p-hacking-lab": {
+  "created_at": "2026-09-03",
+  "description": "How fast can a coding agent p-hack? Measured: on known-zero data, realistic searches manufacture p<.05 on 33-97% of null draws, in ~1 second each. Instrumented specification-search engine + 11 Claude Code skills for econometric designs; every search leaves a verifiable ledger and an honest p-value. Research and teaching use only.",
+  "first_seen": "2026-12-09",
+  "hidden": false,
+  "language": "Python",
+  "pushed_at": "2026-12-08",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 10,
+  "topics": [
+   "agent-evaluation",
+   "agent-skills",
+   "econometrics",
+   "multiverse-analysis",
+   "p-hacking",
+   "reproducibility",
+   "research-integrity",
+   "specification-curve",
+   "statspai"
+  ],
+  "url": "https://github.com/brycewang-stanford/p-hacking-lab"
  },
  "brycewang-stanford/p-hacking-skills": {
   "created_at": "2026-09-03",
@@ -475,7 +520,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-08",
   "queries": [
    "topic:econometrics"
   ],
@@ -630,7 +675,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 161,
+  "stars": 162,
   "topics": [
    "candlestick-chart",
    "financial-analysis",
@@ -657,11 +702,11 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-05",
+  "pushed_at": "2026-12-09",
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 50,
+  "stars": 52,
   "topics": [
    "bloomberg-terminal",
    "finance",
@@ -726,7 +771,7 @@
    "topic:dsge",
    "topic:macroeconomics"
   ],
-  "stars": 13,
+  "stars": 14,
   "topics": [
    "ai-agents",
    "cge",
@@ -759,7 +804,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 690,
+  "stars": 693,
   "topics": [
    "applied-microeconomics",
    "awesome-list",

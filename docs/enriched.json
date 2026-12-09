@@ -83,20 +83,20 @@
    "type": "list"
   },
   "besmarter/bstapp": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "교재용 R 프로그램과 모의 데이터, 실증 데이터를 함께 제공해요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "ede777bbbae3b3b5",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "베이지안 계량 교재 R 프로그램",
+   "type": "course"
   },
   "brycewang-stanford/auto-empirical-research-skills": {
    "at": "2026-12-05",
@@ -116,9 +116,9 @@
    "type": "list"
   },
   "brycewang-stanford/awesome-econometric-books-with-code": {
-   "at": "2026-12-08",
+   "at": "2026-12-09",
    "by": "llm",
-   "desc_ko": "코드를 제공하는 계량경제학 교재 92권을 모았어요. 이 중 49권은 StatsPAI로 Python 재현 후 Stata와 대조했다고 해요.",
+   "desc_ko": "계량경제학 교재를 StatsPAI로 Python에서 다시 구현하고, Stata 18 결과와 숫자 단위로 대조했다고 소개해요.",
    "fields": [
     "econometrics"
    ],
@@ -127,7 +127,7 @@
    "reason_ko": "",
    "relevance": "core",
    "section": "learn",
-   "src_hash": "68bd6b852ca33b10",
+   "src_hash": "17ee502a4fe3f630",
    "title_ko": "코드가 있는 계량경제학 교재 모음",
    "type": "list"
   },
@@ -164,6 +164,23 @@
    "title_ko": "문헌 검토 AI 도구 모음",
    "type": "list"
   },
+  "brycewang-stanford/p-hacking-lab": {
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "코딩 에이전트가 얼마나 빨리 p-hacking을 하는지 측정한 실험 도구예요. 모든 탐색을 기록하는 사양 탐색 엔진과 Claude Code 스킬 11개를 담았어요.",
+   "fields": [
+    "ai",
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "ai",
+   "src_hash": "b85f1a2980a1b619",
+   "title_ko": "코딩 에이전트 p-hacking 실험실",
+   "type": "tool"
+  },
   "brycewang-stanford/p-hacking-skills": {
    "at": "2026-12-05",
    "by": "manual",
@@ -182,20 +199,21 @@
    "type": "paper"
   },
   "causalmedanalysis/repfiles": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "인과 매개분석 교재 저자의 R, Stata 재현 코드와 데이터예요.",
    "fields": [
+    "econometrics",
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "41f6b67b55ccd8e0",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "인과 매개분석 교재 재현 파일",
+   "type": "paper"
   },
   "curated:http://data.worldbank.org": {
    "at": "2026-12-05",
@@ -1531,20 +1549,20 @@
    "type": "tool"
   },
   "danielbr2/u.fie": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "WooldridgeDatasets 데이터로 계량경제학 입문 예제를 Julia로 구현한 스크립트예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "4d4f971354788bbc",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Wooldridge 교재 Julia 스크립트",
+   "type": "course"
   },
   "davidbustamantel/econr": {
    "at": "2026-12-05",
@@ -1677,20 +1695,21 @@
    "type": "course"
   },
   "https://asdar-book.org": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Applied Spatial Data Analysis with R 2판의 장별 데이터와 R 스크립트를 제공해요.",
    "fields": [
+    "econometrics",
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "공간통계 교재지만, 지역경제 분석 실습에 쓸 수 있어요.",
    "relevance": "support",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "87d23d612e872bdf",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "R 공간자료 분석 교재 자료",
+   "type": "course"
   },
   "https://bcs.wiley.com/he-bcs/Books?action=resource&bcsId=10946&itemId=1119148650&resourceId=43281": {
    "at": "2026-12-08",
@@ -1808,20 +1827,20 @@
    "type": "course"
   },
   "https://cameron.econ.ucdavis.edu/aed/aedprograms.html": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Cameron의 응용 계량경제학 교재에 맞춘 Stata와 Gretl 프로그램을 제공해요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "be5f3bd4879d4a4f",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Cameron 계량 교재 Stata 프로그램",
+   "type": "course"
   },
   "https://cameron.econ.ucdavis.edu/racd/count.html": {
    "at": "2026-12-08",
@@ -2003,6 +2022,22 @@
    "title_ko": "베이즈 마케팅·미시계량 R 패키지",
    "type": "tool"
   },
+  "https://cran.r-project.org/package=causalweight": {
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "역확률 가중 등으로 처치효과를 추정하는 R 패키지예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "2ad1d12c988813c1",
+   "title_ko": "가중치 기반 인과추론 R 패키지",
+   "type": "tool"
+  },
   "https://cran.r-project.org/package=iTOS": {
    "at": "2026-12-08",
    "by": "llm",
@@ -2020,20 +2055,20 @@
    "type": "tool"
   },
   "https://cran.r-project.org/package=peopleanalyticsdata": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Handbook of Regression Modeling in People Analytics 교재의 데이터 패키지예요. R과 Python 예제를 함께 써요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "인사 분석용이지만, 회귀분석 실습 자료로 쓸 수 있어요.",
    "relevance": "support",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "fc14a325e9a55b30",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "피플 애널리틱스 회귀 교재 데이터",
+   "type": "data"
   },
   "https://cran.r-project.org/package=urca": {
    "at": "2026-12-08",
@@ -2118,20 +2153,20 @@
    "type": "course"
   },
   "https://doi.org/10.60600/YU/VUH8KD": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "인과추론 교재 예제별로 정리한 R 스크립트와 데이터를 Yale Dataverse에 공개했어요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "65c00a8f88439925",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Yale Dataverse 교재 예제 자료",
+   "type": "data"
   },
   "https://econweb.ucsd.edu/~jhamilto/RcompHam94_0.1.zip": {
    "at": "2026-12-08",
@@ -2251,135 +2286,155 @@
    "type": "course"
   },
   "https://homepage.stat.uiowa.edu/~kchan/TSA.htm": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Time Series Analysis with Applications in R 교재의 홈페이지예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "통계학 교재지만, 경제 시계열 분석에 쓸 수 있어요.",
    "relevance": "support",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "79aa443bd9794672",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "R 시계열 분석 교재",
+   "type": "course"
   },
   "https://isps.yale.edu/field-experiments-design-analysis-and-interpretation": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Gerber와 Green의 Field Experiments 교재와 관련 자료를 제공해요.",
    "fields": [
+    "econometrics",
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
-   "src_hash": "e1e82fea71e2bc38",
-   "title_ko": "",
-   "type": "tool"
-  },
-  "https://lfbeisermcgrath.github.io/rimpactevaluation": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
-   "fields": [
-    "social"
-   ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
-   "src_hash": "b7f7e4c3e53de1d0",
-   "title_ko": "",
-   "type": "tool"
-  },
-  "https://link.springer.com/book/10.1007/978-0-387-75967-8": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
-   "fields": [
-    "social"
-   ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
-   "src_hash": "31ed376a5da619a1",
-   "title_ko": "",
-   "type": "tool"
-  },
-  "https://link.springer.com/book/10.1007/978-1-4419-7961-2": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
-   "fields": [
-    "social"
-   ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
-   "src_hash": "055176a36abf6303",
-   "title_ko": "",
-   "type": "tool"
-  },
-  "https://link.springer.com/book/10.1007/978-1-4614-7618-4": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
-   "fields": [
-    "social"
-   ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
-   "src_hash": "74877c25adb89cf3",
-   "title_ko": "",
-   "type": "tool"
-  },
-  "https://link.springer.com/book/10.1007/978-3-030-46405-9": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
-   "fields": [
-    "social"
-   ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
-   "src_hash": "74e33a33621977af",
-   "title_ko": "",
-   "type": "tool"
-  },
-  "https://link.springer.com/book/10.1007/978-3-030-53953-5": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
-   "fields": [
-    "social"
-   ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
+   "src_hash": "e1e82fea71e2bc38",
+   "title_ko": "현장실험 설계·분석 교재",
+   "type": "course"
+  },
+  "https://lfbeisermcgrath.github.io/rimpactevaluation": {
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "세계은행 Impact Evaluation in Practice 예제를 Beiser-McGrath가 R로 다시 쓴 자료예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "b7f7e4c3e53de1d0",
+   "title_ko": "영향평가 교재 R 버전",
+   "type": "course"
+  },
+  "https://link.springer.com/book/10.1007/978-0-387-75967-8": {
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Analysis of Integrated and Cointegrated Time Series with R 교재예요.",
+   "fields": [
+    "econometrics",
+    "macro"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "31ed376a5da619a1",
+   "title_ko": "R 공적분 시계열 분석 교재",
+   "type": "course"
+  },
+  "https://link.springer.com/book/10.1007/978-1-4419-7961-2": {
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Benchmarking with DEA, SFA, and R 교재로 효율성 측정을 다뤄요.",
+   "fields": [
+    "econometrics",
+    "micro"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "055176a36abf6303",
+   "title_ko": "DEA·SFA 효율성 분석 R 교재",
+   "type": "course"
+  },
+  "https://link.springer.com/book/10.1007/978-1-4614-7618-4": {
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Applied Spatial Data Analysis with R 교재예요.",
+   "fields": [
+    "econometrics",
+    "social"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "공간통계 교재지만, 지역 자료 분석에 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "learn",
+   "src_hash": "74877c25adb89cf3",
+   "title_ko": "R 공간자료 분석 교재",
+   "type": "course"
+  },
+  "https://link.springer.com/book/10.1007/978-3-030-46405-9": {
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Rosenbaum의 Design of Observational Studies 교재예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "74e33a33621977af",
+   "title_ko": "관찰연구 설계 교재",
+   "type": "course"
+  },
+  "https://link.springer.com/book/10.1007/978-3-030-53953-5": {
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Baltagi의 Econometric Analysis of Panel Data 교재예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "04a6be4a07f7945c",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Baltagi 패널자료 계량분석 교재",
+   "type": "course"
   },
   "https://link.springer.com/book/10.1007/978-3-031-90494-3": {
-   "at": "2026-12-08",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "An Introduction to the Theory of Observational Studies 교재예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "326805736b3d2e00",
+   "title_ko": "관찰연구 이론 입문서",
+   "type": "course"
+  },
+  "https://marginaleffects.com": {
+   "at": "2026-12-09",
    "by": "rule",
    "desc_ko": "",
    "fields": [
@@ -2390,25 +2445,58 @@
    "reason_ko": "",
    "relevance": "support",
    "section": "workflow",
-   "src_hash": "326805736b3d2e00",
+   "src_hash": "9e960a6700ca0d19",
    "title_ko": "",
    "type": "tool"
   },
   "https://microdata.worldbank.org/index.php/catalog/436": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "세계은행이 제공하는 방글라데시 소액금융 데이터와 Stata 연습 프로그램이에요.",
    "fields": [
-    "social"
+    "econometrics",
+    "micro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "data",
    "src_hash": "dbddfb2cec123021",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "방글라데시 소액금융 데이터",
+   "type": "data"
+  },
+  "https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/14934/Causal_Analysis_R_examples.pdf": {
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "MIT Press가 공개한 Causal Analysis 교재의 R 예제 문서예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "6b50c7912fc44d7e",
+   "title_ko": "Causal Analysis 교재 R 예제",
+   "type": "course"
+  },
+  "https://mitpress.mit.edu/9780262545914/causal-analysis": {
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Huber의 Causal Analysis로, R 예제와 함께 영향평가와 인과 머신러닝을 다뤄요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "c804f7221eac3b8f",
+   "title_ko": "영향평가·인과 머신러닝 교재",
+   "type": "course"
   },
   "https://mixtape-1ed.netlify.app": {
    "at": "2026-12-05",
@@ -2427,116 +2515,118 @@
    "type": "course"
   },
   "https://onlinelibrary.wiley.com/book/10.1002/0470863692": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Bayesian Statistics and Marketing 교재로 소비자 선택 모형 등을 다뤄요.",
    "fields": [
-    "social"
+    "econometrics",
+    "micro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "029867cc3aa7f937",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "베이지안 통계와 마케팅 교재",
+   "type": "course"
   },
   "https://pages.stern.nyu.edu/~wgreene/Text/Edition7/tablelist8new.htm": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Greene의 Econometric Analysis 교재 데이터를 표별로 정리했어요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "3e7c6931c8d7f3f1",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Greene 교재 표별 데이터",
+   "type": "data"
   },
   "https://pages.stern.nyu.edu/~wgreene/Text/Frame1.htm": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Greene의 Econometric Analysis 교재 홈페이지예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "1be5f26ef09d2528",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Greene 계량경제분석 교재",
+   "type": "course"
   },
   "https://peopleanalytics-regression-book.org": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "인사 분석 사례로 회귀모형을 다루는 온라인 교재예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "인사 분석용이지만, 회귀분석 학습에 쓸 수 있어요.",
    "relevance": "support",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "2a604348606c72e6",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "피플 애널리틱스 회귀모형 핸드북",
+   "type": "course"
   },
   "https://perso.uclouvain.be/luc.bauwens/Bayes/bayesian.htm": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Bauwens 교재의 ARCH, 화폐수요, 수입수요 예제 프로그램과 데이터 일부를 제공해요.",
    "fields": [
-    "social"
+    "econometrics",
+    "macro"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
-   "src_hash": "b8571249f0b9c52b",
-   "title_ko": "",
-   "type": "tool"
-  },
-  "https://raw.githubusercontent.com/lfbeisermcgrath/rimpactevaluation/master/data/evaluation.dta": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
-   "fields": [
-    "social"
-   ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
-   "src_hash": "dddcf9e998221161",
-   "title_ko": "",
-   "type": "tool"
-  },
-  "https://sites.google.com/view/fumio-hayashis-hp/hayashi-econometrics": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
-   "fields": [
-    "social"
-   ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
+   "src_hash": "b8571249f0b9c52b",
+   "title_ko": "베이지안 계량 교재 예제 자료",
+   "type": "course"
+  },
+  "https://raw.githubusercontent.com/lfbeisermcgrath/rimpactevaluation/master/data/evaluation.dta": {
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "영향평가 교재에서 쓰는 HISP 사례 Stata 데이터 파일이에요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "dddcf9e998221161",
+   "title_ko": "HISP 영향평가 사례 데이터",
+   "type": "data"
+  },
+  "https://sites.google.com/view/fumio-hayashis-hp/hayashi-econometrics": {
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Fumio Hayashi의 Econometrics 교재 페이지예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "cf2688d9b6d8c807",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Hayashi 계량경제학 교재",
+   "type": "course"
   },
   "https://solomonegash.com/econometrics/baltagi/baltagi_panel_data_stata_code.html": {
    "at": "2026-12-08",
@@ -2759,6 +2849,22 @@
    "relevance": "support",
    "section": "workflow",
    "src_hash": "b9b926f9b1f52f6d",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://www.mheducation.com/highered/product/business-data-science-combining-machine-learning-economics-optimize-automate-accelerate-business-decisions-taddy/M9781260452778.html": {
+   "at": "2026-12-09",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "0e93f3720051e9ff",
    "title_ko": "",
    "type": "tool"
   },
@@ -3169,20 +3275,20 @@
    "type": "tool"
   },
   "lachlandeer/hayashir": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Lachlan Deer가 Hayashi의 Econometrics 예제를 R로 재현하고 데이터를 정리했어요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "d2c086fc5e074d83",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Hayashi 계량경제학 R 재현",
+   "type": "course"
   },
   "leaneconomics/leaneconomics": {
    "at": "2026-12-05",
@@ -3218,20 +3324,20 @@
    "type": "reading"
   },
   "matsuurakentaro/reproducing_references": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Matsuura가 인과추론 교재 10.7절을 R과 Stan으로 재현한 코드와 CSV 데이터예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "a15b1b0960d26659",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "교재 10.7절 R·Stan 재현 코드",
+   "type": "paper"
   },
   "mehmetsongur/machine-learning-in-economics-and-finance": {
    "at": "2026-12-05",
@@ -3301,19 +3407,19 @@
    "type": "tool"
   },
   "ricky5932tw/market-terminal": {
-   "at": "2026-12-07",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "대만·미국·일본 시장의 캔들 차트 예측과 포트폴리오 관리를 하는 Python 터미널이에요. 몬테카를로 구간과 거시 대시보드를 담았어요.",
    "fields": [
-    "macro"
+    "finance"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "core",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "투자용 터미널이지만, 시장 자료를 훑어볼 때 쓸 수 있어요.",
+   "relevance": "support",
    "section": "model",
    "src_hash": "339b99963a801cc5",
-   "title_ko": "",
+   "title_ko": "다중 자산 캔들 예측 터미널",
    "type": "tool"
   },
   "samlazs/libre-terminal": {
@@ -3349,6 +3455,22 @@
    "title_ko": "인과추론·연구 설계 강의 자료",
    "type": "course"
   },
+  "sophiececil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide": {
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "CoreGold 서비스로 클라우드 GPU와 추론 단위 비용을 관리하는 방법을 소개하는 홍보성 저장소예요.",
+   "fields": [
+    "ai"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "결제 서비스 홍보 성격이 강해 연구에 쓰기는 어려워요.",
+   "relevance": "low",
+   "section": "ai",
+   "src_hash": "8a1d6c614b68b903",
+   "title_ko": "AI 연산 비용 결제 홍보 가이드",
+   "type": "reading"
+  },
   "stemmatics/paneldx": {
    "at": "2026-12-05",
    "by": "manual",
@@ -3364,6 +3486,22 @@
    "src_hash": "a24df1d938db879a",
    "title_ko": "패널 데이터 검증 도구",
    "type": "tool"
+  },
+  "taddylab/bds": {
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "Matt Taddy의 Business Data Science 교재 코드와 데이터예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "816200528c3d1a50",
+   "title_ko": "Business Data Science 교재 코드",
+   "type": "course"
   },
   "tatashbar/economic-modeling-studio": {
    "at": "2026-12-05",
@@ -3383,20 +3521,20 @@
    "type": "tool"
   },
   "tlverse/tlverse-handbook": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "tlverse로 표적 최대우도 추정 기반 인과추론을 배우는 핸드북의 R 소스예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "5c8b27eb361a90d2",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "표적 학습 tlverse 핸드북",
+   "type": "course"
   },
   "toddrjones/datasets": {
    "at": "2026-12-05",
@@ -3446,6 +3584,22 @@
    "section": "data",
    "src_hash": "e5f3cd176ebb2b97",
    "title_ko": "World Bank 거시 시계열 대시보드",
+   "type": "tool"
+  },
+  "vincentarelbundock/marginaleffects": {
+   "at": "2026-12-09",
+   "by": "llm",
+   "desc_ko": "통계모형의 한계효과, 예측값, 대비를 계산하고 해석하는 R과 Python 패키지예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "e8bed17077d143b3",
+   "title_ko": "한계효과 계산 R·Python 패키지",
    "type": "tool"
   },
   "vincenzomanto/histwardb": {

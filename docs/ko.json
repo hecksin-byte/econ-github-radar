@@ -1,6 +1,5 @@
 {
  "380,000 (macro) time series from 80 sources. Supports plugins for importing data into Excel, Stata, R, and others. Has a mobile app.": "80개 출처에서 모은 거시경제 시계열 38만 개를 제공해요. Excel, Stata, R 등으로 불러오는 플러그인과 모바일 앱이 있어요.",
- "92 econometrics textbooks with code; 49 of them redone in Python with StatsPAI and checked against Stata": "코드를 제공하는 계량경제학 교재 92권을 모았어요. 이 중 49권은 StatsPAI로 Python 재현 후 Stata와 대조했다고 해요.",
  "A CLI that gives AI agents market data from free public sources: prices, dollar liquidity, swap spreads, positioning, options gamma, prediction-market odds and news, as compact text.": "무료 공개 출처에서 가격, 달러 유동성(dollar liquidity), 스왑 스프레드(swap spreads), 포지셔닝(positioning), 옵션 감마(options gamma), 예측시장 배당률(prediction-market odds), 뉴스를 수집해 AI 에이전트에 간결한 텍스트로 제공하는 시장 데이터 CLI",
  "A Dynamic Wikidata-Based Historical War Dataset": "Wikidata를 바탕으로 과거 전쟁을 모은 동적 데이터셋이에요.",
  "A Google-based search service for aforementioned blogs.": "경제학 블로그 여러 곳을 한 번에 검색하는 Google 기반 서비스예요.",
@@ -45,6 +44,7 @@
  "Development economics datasets. Updated regularly.": "개발경제학 데이터셋을 소개하는 블로그예요. 정기적으로 갱신한다고 해요.",
  "Discussing economic papers.": "경제학 논문을 두고 토론하는 곳이에요.",
  "EconR is a developing R package for econometric estimation with a consistent interface and model-specific missing-data handling.": "일관된 인터페이스로 계량경제 모형을 추정하는 R 패키지예요. 결측자료를 모형마다 따로 처리하고, 아직 개발 중이에요.",
+ "Econometrics textbooks with code, redone in Python with StatsPAI and checked against Stata 18 number by number": "계량경제학 교재를 StatsPAI로 Python에서 다시 구현하고, Stata 18 결과와 숫자 단위로 대조했다고 소개해요.",
  "Economic modeling studio: 157 specialist agents and 114 skills for gap, DSGE, CGE, trade, climate and other econometric models. Also lets you work with each model as a plug-and-play lego set.": "gap, DSGE, CGE, 무역, 기후 등 경제모형을 다루는 전문 에이전트 157개와 스킬 114개를 모았다고 소개해요. 모형을 레고처럼 조립해 쓸 수 있다고 해요.",
  "Economic theory and the algorithms that solve economic models, formalised in Lean 4 against Mathlib": "경제이론과 경제모형을 푸는 알고리즘을 Mathlib 기반으로 Lean 4에서 형식화했어요.",
  "Economics Textbook (Openstax).": "OpenStax 경제학 교재의 저장소예요.",
@@ -58,7 +58,7 @@
  "Hagstofa Íslands, Iceland.": "아이슬란드 통계청(Hagstofa Íslands)에 소속된 경제학자의 GitHub 계정이에요.",
  "High-level dynamic programming language designed to address the needs of high-performance numerical analysis and computational science.": "고성능 수치해석과 계산과학에 맞춰 설계한 고수준 동적 프로그래밍 언어예요.",
  "High-performance, memory-safe, and open-source statistical analysis package in 100% pure Safe Rust": "Safe Rust로만 만든 오픈소스 통계분석 패키지예요. 빠른 속도와 메모리 안전성을 강조해요.",
- "How fast can a coding agent p-hack? Measured: on known-zero data, realistic searches manufacture p<.05 on 33-97% of null draws, in ~1 second each. Instrumented specification-search engine + 11 Claude Code skills for econometric designs; every search leaves a verifiable ledger and an honest p-value. Research and teaching use only.": "코딩 에이전트가 얼마나 빨리 p-해킹하는지 잰 연구예요. 효과가 0인 자료에서도 귀무 표본의 33~97%에서 p값 0.05 미만이 나왔다고 해요.",
+ "How fast can a coding agent p-hack? Measured: on known-zero data, realistic searches manufacture p<.05 on 33-97% of null draws, in ~1 second each. Instrumented specification-search engine + 11 Claude Code skills for econometric designs; every search leaves a verifiable ledger and an honest p-value. Research and teaching use only.": "코딩 에이전트가 얼마나 빨리 p-hacking을 하는지 측정한 실험 도구예요. 모든 탐색을 기록하는 사양 탐색 엔진과 Claude Code 스킬 11개를 담았어요.",
  "If you haven't found the data you were looking for, you can ask it here.": "찾던 데이터를 구하지 못했을 때 여기에 물어볼 수 있어요.",
  "Institute for International Economic Studies, Stockholm, Sweden.": "스웨덴 스톡홀름의 Institute for International Economic Studies에 소속된 경제학자의 GitHub 계정이에요.",
  "Institute for New Economic Thinking, Oxford Martin School; Oxford Mathematical Institute, Oxford, UK.": "Oxford Martin School의 Institute for New Economic Thinking과 Oxford Mathematical Institute에 소속된 경제학자의 GitHub 계정이에요.",
@@ -111,7 +111,7 @@
  "Working papers by major researchers. Many of these papers get published in peer-reviewed journal.": "주요 연구자들의 워킹페이퍼를 모았어요. 이 가운데 많은 논문이 동료 심사 학술지에 실린다고 해요.",
  "Working papers, no journal publications.": "경제학 워킹페이퍼를 모은 곳이에요. 학술지에 실린 논문은 싣지 않아요.",
  "calibre recipe for The Economist that fetches through your own Chromium over the DevTools Protocol": "사용자의 Chromium에 DevTools Protocol로 연결해 The Economist 기사를 가져오는 calibre 레시피(recipe)",
- "跨資產 K 線預測與艙位決策終端 — K 線圖表整合 AI 4 模型／蒙地卡羅分位數預測與多市場獨立｜跨資產 K 線預測與艙位決策終端記帳艙位管理    Zero-dependency Python cross-asset K-bar forecasting & portfolio terminal with TradingView Lightweight Charts, 4-model AI / Monte Carlo intervals, multi-market ledger (TW/US/JP), macro dashboard & 4-language i18n.": "교차 자산(cross-asset) K선 예측·포지션 결정 터미널 — K선 차트에 AI 모형 4개와 몬테카를로 분위수 예측, 시장별 독립｜교차 자산 K선 예측·포지션 결정 터미널 기장(記帳)·포지션 관리를 통합 / TradingView Lightweight Charts, AI 모형 4개·몬테카를로 구간, 다중 시장 원장(TW/US/JP), 거시 대시보드, 4개 언어 지원(i18n)을 갖춘 외부 의존성 없는(zero-dependency) Python 기반 교차 자산 K선 예측·포트폴리오 터미널",
+ "跨資產 K 線預測與艙位決策終端 — K 線圖表整合 AI 4 模型／蒙地卡羅分位數預測與多市場獨立｜跨資產 K 線預測與艙位決策終端記帳艙位管理    Zero-dependency Python cross-asset K-bar forecasting & portfolio terminal with TradingView Lightweight Charts, 4-model AI / Monte Carlo intervals, multi-market ledger (TW/US/JP), macro dashboard & 4-language i18n.": "대만·미국·일본 시장의 캔들 차트 예측과 포트폴리오 관리를 하는 Python 터미널이에요. 몬테카를로 구간과 거시 대시보드를 담았어요.",
  "🔬 A curated collection of 23,000+ agent skills for reproducible empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖 8 大社会科学学科的可复现实证研究，支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP, the team behind StatsPAI.": "사회과학 8개 분야의 재현 가능한 실증연구용 에이전트 스킬을 23,000개 이상 모았어요. 사용자가 스킬을 올릴 수도 있어요.",
  "🤖 The strongest curated list of open-source AI-agent tools for literature review — 70+ tools across 11 categories (Claude Code skills, deep research, MCP servers, PDF parsing, systematic review). 面向智能体文献综述的最强工具大全。": "문헌 검토에 쓰는 오픈소스 AI 에이전트 도구 70개 이상을 11개 범주로 모았어요. Claude Code 스킬, MCP 서버, PDF 파싱 도구 등이 있어요."
 }

@@ -1458,7 +1458,7 @@
    }
   },
   "pushed_at": "2023-08-26",
-  "stars": 1793,
+  "stars": 1795,
   "url": "https://github.com/antontarasenko/awesome-economics"
  },
  "awelist/awesome-economics": {
@@ -2415,8 +2415,8 @@
     "text": "ZnajdzNajem Polish Rental Price Index - Open dataset of long-term residential rental market [...]"
    }
   },
-  "pushed_at": "2026-12-07",
-  "stars": 80734,
+  "pushed_at": "2026-12-08",
+  "stars": 80796,
   "url": "https://github.com/awesomedata/awesome-public-datasets"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
@@ -2615,6 +2615,11 @@
     "first_seen": "2026-12-04",
     "section": "5. 合集目录",
     "text": "brycewang-stanford/lit-review-agent-tools"
+   },
+   "https://github.com/brycewang-stanford/p-hacking-lab": {
+    "first_seen": "2026-12-09",
+    "section": "StatsPAI ecosystem",
+    "text": "p-hacking-lab"
    },
    "https://github.com/brycewang-stanford/p-hacking-skills": {
     "first_seen": "2026-12-04",
@@ -2857,8 +2862,8 @@
     "text": ""
    }
   },
-  "pushed_at": "2026-12-07",
-  "stars": 5509,
+  "pushed_at": "2026-12-08",
+  "stars": 5520,
   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"
  },
  "brycewang-stanford/Awesome-Journal-Skills": {
@@ -3049,12 +3054,12 @@
    }
   },
   "pushed_at": "2026-12-02",
-  "stars": 1523,
+  "stars": 1526,
   "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
   "baseline_date": "2026-12-04",
-  "description": "92 econometrics textbooks with code; 49 of them redone in Python with StatsPAI and checked against Stata",
+  "description": "Econometrics textbooks with code, redone in Python with StatsPAI and checked against Stata 18 number by number",
   "links": {
    "http://www.econometrics-stata.com": {
     "first_seen": "2026-12-04",
@@ -3236,6 +3241,11 @@
     "section": "微观计量与面板数据",
     "text": "作者的 bayesm 包：R 模型代码与消费者数据集"
    },
+   "https://cran.r-project.org/package=causalweight": {
+    "first_seen": "2026-12-09",
+    "section": "因果推断与政策评估",
+    "text": "causalweight"
+   },
    "https://cran.r-project.org/package=iTOS": {
     "first_seen": "2026-12-08",
     "section": "因果推断与政策评估",
@@ -3390,6 +3400,11 @@
     "first_seen": "2026-12-08",
     "section": "因果推断与政策评估",
     "text": "出版社章节笔记本使用的数据目录"
+   },
+   "https://github.com/TaddyLab/BDS": {
+    "first_seen": "2026-12-09",
+    "section": "经济学编程及相关教材",
+    "text": "代码与数据"
    },
    "https://github.com/bashtage/python-introduction": {
     "first_seen": "2026-12-04",
@@ -3612,6 +3627,11 @@
     "section": "因果推断与政策评估",
     "text": "社区版"
    },
+   "https://github.com/vincentarelbundock/marginaleffects": {
+    "first_seen": "2026-12-09",
+    "section": "微观计量与面板数据",
+    "text": "marginaleffects"
+   },
    "https://github.com/ycroissant/micsr_book": {
     "first_seen": "2026-12-04",
     "section": "微观计量与面板数据",
@@ -3667,6 +3687,11 @@
     "section": "因果推断与政策评估",
     "text": "*An Introduction to the Theory of Observational Studies*"
    },
+   "https://marginaleffects.com": {
+    "first_seen": "2026-12-09",
+    "section": "微观计量与面板数据",
+    "text": "*Model to Meaning: How to Interpret Statistical Models in R and Python*"
+   },
    "https://matheusfacure.github.io/python-causality-handbook": {
     "first_seen": "2026-12-04",
     "section": "因果推断与政策评估",
@@ -3696,6 +3721,16 @@
     "first_seen": "2026-12-04",
     "section": "因果推断与政策评估",
     "text": "*Causal Inference: What If*"
+   },
+   "https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/14934/Causal_Analysis_R_examples.pdf": {
+    "first_seen": "2026-12-09",
+    "section": "因果推断与政策评估",
+    "text": "MIT Press 的 R 示例"
+   },
+   "https://mitpress.mit.edu/9780262545914/causal-analysis": {
+    "first_seen": "2026-12-09",
+    "section": "因果推断与政策评估",
+    "text": "*Causal Analysis: Impact Evaluation and Causal Machine Learning with Applications in R*"
    },
    "https://mixtape-1ed.netlify.app": {
     "first_seen": "2026-12-05",
@@ -3937,6 +3972,11 @@
     "section": "因果推断与政策评估",
     "text": "do 文件"
    },
+   "https://www.mheducation.com/highered/product/business-data-science-combining-machine-learning-economics-optimize-automate-accelerate-business-decisions-taddy/M9781260452778.html": {
+    "first_seen": "2026-12-09",
+    "section": "经济学编程及相关教材",
+    "text": "*Business Data Science: Combining Machine Learning and Economics to Optimize, Automate, and Accelerate Business Decisions*"
+   },
    "https://www.mostlyharmlesseconometrics.com": {
     "first_seen": "2026-12-04",
     "section": "因果推断与政策评估",
@@ -4163,7 +4203,7 @@
     "text": "*Applied Econometrics with R*"
    }
   },
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "stars": 11,
   "url": "https://github.com/brycewang-stanford/awesome-econometric-books-with-code"
  },
@@ -8127,7 +8167,7 @@
    }
   },
   "pushed_at": "2026-12-01",
-  "stars": 690,
+  "stars": 693,
   "url": "https://github.com/toddrjones/datasets"
  }
 }
