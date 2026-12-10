@@ -1580,6 +1580,22 @@
    "title_ko": "R 계량경제 추정 패키지",
    "type": "tool"
   },
+  "djachoc/hansen-books-lean": {
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "Bruce E. Hansen의 계량경제학·확률통계 교재를 기록 3,673개, Lean 4 증명 1,069개, 지식 그래프로 정리했어요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "d16881464dbd075c",
+   "title_ko": "Hansen 계량교재 Lean 4 형식 증명",
+   "type": "course"
+  },
   "dkgaraujo/opensourcedmacromodels": {
    "at": "2026-12-05",
    "by": "manual",
@@ -2645,52 +2661,52 @@
    "type": "tool"
   },
   "https://solomonegash.com/econometrics/greene8": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "Negash가 Greene 계량경제학 교재 8판의 일부 예제를 R로 재현했어요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "f50c3a48e9118ab5",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Greene 계량경제학 R 재현 코드",
+   "type": "course"
   },
   "https://solomonegash.com/econometrics/verbeek5": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "Negash가 Verbeek의 현대 계량경제학 교재 5판 예제를 R과 Stata로 재현했어요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "83dfc75f22b9833a",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Verbeek 교재 R·Stata 재현 코드",
+   "type": "course"
   },
   "https://ssw.unc.edu/psa": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "성향점수 분석 교재 3–11장의 Stata 예제와 데이터, R 코드를 제공해요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "ea6db4c2925274c5",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "성향점수 분석 교재 예제와 데이터",
+   "type": "course"
   },
   "https://stats.oarc.ucla.edu/other/examples/methods-matter": {
    "at": "2026-12-08",
@@ -2709,20 +2725,20 @@
    "type": "tool"
   },
   "https://theeffectbook.net/ch-PartialIdentification.html": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "The Effect 교재의 부분식별 장 내용과 코드예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "6018abb53329e497",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "The Effect 부분식별 장 코드",
+   "type": "course"
   },
   "https://time-series.net/data_sets": {
    "at": "2026-12-08",
@@ -2741,84 +2757,85 @@
    "type": "tool"
   },
   "https://time-series.net/home": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "Applied Econometric Time Series 교재 홈페이지예요. 데이터와 코드를 함께 제공해요.",
    "fields": [
-    "social"
+    "econometrics",
+    "macro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "d07afc6ad126b511",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Enders 응용 계량 시계열 교재",
+   "type": "course"
   },
   "https://tlverse.org/tlverse-handbook": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "R의 tlverse로 표적학습(targeted learning) 기반 인과추론을 배우는 핸드북이에요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "31a6ece13ff35b4a",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "R 표적학습 핸드북",
+   "type": "course"
   },
   "https://tlverse.org/tlverse-handbook/example-datasets.html": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "Targeted Learning in R 핸드북에서 쓰는 예제 데이터셋을 소개해요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "6b4237c79d89ae18",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "tlverse 핸드북 예제 데이터",
+   "type": "data"
   },
   "https://urfie.net/downloads/PDF/UJfIE_web.pdf": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "Wooldridge 기초 계량경제학 예제를 Julia로 실습하는 교재 PDF예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "49b4c5fd1db6c7bb",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Julia로 배우는 기초 계량경제학",
+   "type": "course"
   },
   "https://web.ics.purdue.edu/~jltobias/bayesmethods.html": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "Bayesian Econometric Methods 교재의 코드와 자료를 제공하는 페이지예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "a4b2211bf9db45dc",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "베이즈 계량경제학 방법 교재 자료",
+   "type": "course"
   },
   "https://www.financialriskforecasting.com": {
    "at": "2026-12-08",
@@ -2837,20 +2854,21 @@
    "type": "tool"
   },
   "https://www.financialriskforecasting.com/book-code": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "R, MATLAB, Python, Julia 공식 코드와 데이터를 제공해요.",
    "fields": [
-    "social"
+    "finance",
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "b9b926f9b1f52f6d",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "금융위험 예측 교재 공식 코드",
+   "type": "course"
   },
   "https://www.mheducation.com/highered/product/business-data-science-combining-machine-learning-economics-optimize-automate-accelerate-business-decisions-taddy/M9781260452778.html": {
    "at": "2026-12-09",
@@ -2869,100 +2887,101 @@
    "type": "tool"
   },
   "https://www.routledge.com/Time-Series-A-Data-Analysis-Approach-Using-R/Shumway-Stoffer/p/book/9781041031642": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "Shumway와 Stoffer가 R로 시계열 분석을 설명하는 교재예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 전용은 아니지만, 시계열 분석을 익힐 때 쓸 수 있어요.",
    "relevance": "support",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "46d250d7c3ca3632",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "R 시계열 데이터 분석 교재",
+   "type": "course"
   },
   "https://www.stata-press.com/data/bas.html": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "Bayesian Analysis with Stata 교재의 데이터 페이지예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "core",
-   "section": "workflow",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "범용 통계 교재지만, Stata 베이즈 분석 실습에 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "learn",
    "src_hash": "8f151beab864b37a",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Stata 베이즈 분석 교재 자료",
+   "type": "course"
   },
   "https://www.stata-press.com/data/bas/bas.zip": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "출판사가 제공하는 교재 Stata 프로그램과 데이터 ZIP 파일이에요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "core",
-   "section": "workflow",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "범용 통계 교재 자료지만, 예제 실습에 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "learn",
    "src_hash": "60b528b2021832ae",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Stata 베이즈 분석 교재 프로그램",
+   "type": "data"
   },
   "https://www.stata-press.com/data/daus4.html": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "Data Analysis Using Stata 교재의 데이터 페이지예요.",
    "fields": [
+    "econometrics",
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "core",
-   "section": "workflow",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "범용 Stata 입문서지만, 실증 분석 기초를 익힐 수 있어요.",
+   "relevance": "support",
+   "section": "learn",
    "src_hash": "91794e92ed572990",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Stata 데이터 분석 입문 교재",
+   "type": "course"
   },
   "https://www.stata-press.com/data/daus4/daus4.zip": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "출판사가 제공하는 교재 Stata 프로그램과 데이터 ZIP 파일이에요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "core",
-   "section": "workflow",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "범용 교재 자료지만, Stata 예제 실습에 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "learn",
    "src_hash": "60b528b2021832ae",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Stata 데이터 분석 교재 프로그램",
+   "type": "data"
   },
   "https://www.stata-press.com/data/glmext4.html": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "Generalized Linear Models and Extensions 교재의 데이터 페이지예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "범용 통계 교재지만, GLM 실습에 쓸 수 있어요.",
    "relevance": "support",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "7ea3beb4c4631127",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "일반화선형모형 Stata 교재",
+   "type": "course"
   },
   "https://www.stata-press.com/data/hh4/glme4.zip": {
    "at": "2026-12-08",
@@ -2981,84 +3000,85 @@
    "type": "tool"
   },
   "https://www.stata-press.com/data/ml5.html": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "Maximum Likelihood Estimation with Stata 교재의 데이터 페이지예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "037a8a66ae15dd37",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Stata 최우추정 교재",
+   "type": "course"
   },
   "https://www.stata-press.com/data/ml5/ml5.zip": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "출판사가 제공하는 교재 Stata 프로그램과 데이터 ZIP 파일이에요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "60b528b2021832ae",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Stata 최우추정 교재 프로그램",
+   "type": "data"
   },
   "https://www.stata.com/bookstore/applied-health-economics": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "Applied Health Economics 교재 소개 페이지예요. 보건경제학 실증 방법을 다뤄요.",
    "fields": [
-    "social"
+    "micro",
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "d7b5ac1456bbd9ec",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "응용 보건경제학 교재",
+   "type": "course"
   },
   "https://www.stata.com/bookstore/propensity-score-analysis": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "성향점수 분석의 통계 방법과 응용을 다룬 교재 소개 페이지예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
-   "src_hash": "dcdd19f6c081d4e5",
-   "title_ko": "",
-   "type": "tool"
-  },
-  "https://www.the-smooth-operators.com/replication": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
-   "fields": [
-    "social"
-   ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
+   "src_hash": "dcdd19f6c081d4e5",
+   "title_ko": "성향점수 분석 방법 교재",
+   "type": "course"
+  },
+  "https://www.the-smooth-operators.com/replication": {
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "Applied Nonparametric Econometrics 교재의 재현 코드와 자료를 제공해요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "e88a4afef6fade0b",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "응용 비모수 계량경제학 재현 자료",
+   "type": "course"
   },
   "https://www.time-series.net/manuals__code": {
    "at": "2026-12-08",
@@ -3077,36 +3097,37 @@
    "type": "tool"
   },
   "https://www.wiley.com/en-us/a-guide-to-modern-econometrics-5th-edition-p-9781119401155": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "A Guide to Modern Econometrics 5판 교재 소개 페이지예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "5f9246bea1165bdd",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Verbeek 현대 계량경제학 가이드",
+   "type": "course"
   },
   "https://www.worldbank.org/en/programs/sief-trust-fund/publication/impact-evaluation-in-practice": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-10",
+   "by": "llm",
+   "desc_ko": "세계은행이 펴낸 정책 영향평가 실무 안내서예요.",
    "fields": [
+    "econometrics",
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "cd1ecca5eed1b525",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "세계은행 영향평가 실무 교재",
+   "type": "course"
   },
   "https://www.york.ac.uk/economics/hedg/software": {
    "at": "2026-12-08",

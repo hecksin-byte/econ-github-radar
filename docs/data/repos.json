@@ -117,7 +117,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 53,
+  "stars": 55,
   "topics": [
    "economics",
    "lean",
@@ -135,7 +135,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 15,
+  "stars": 40,
   "topics": [
    "applepay",
    "coregold",
@@ -152,11 +152,11 @@
   "first_seen": "2026-12-06",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-09",
+  "pushed_at": "2026-12-10",
   "queries": [
    "topic:open-data topic:economics"
   ],
-  "stars": 18,
+  "stars": 20,
   "topics": [
    "chatgpt",
    "claude",
@@ -188,7 +188,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 16,
+  "stars": 40,
   "topics": [
    "ai",
    "coregold",
@@ -292,7 +292,7 @@
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 11,
+  "stars": 13,
   "topics": [
    "causal-inference",
    "econometrics",
@@ -352,6 +352,34 @@
    "statspai"
   ],
   "url": "https://github.com/brycewang-stanford/p-hacking-skills"
+ },
+ "djachoc/hansen-books-lean": {
+  "created_at": "2026-12-06",
+  "description": "hansen-books-lean: 3,673 records, 1,069 Lean 4 proofs and a knowledge graph for Bruce E. Hansen's Probability and Statistics for Economists and Econometrics",
+  "first_seen": "2026-12-10",
+  "hidden": false,
+  "language": "Lean",
+  "pushed_at": "2026-12-07",
+  "queries": [
+   "topic:econometrics",
+   "economists in:name,description"
+  ],
+  "stars": 6,
+  "topics": [
+   "econometrics",
+   "economics",
+   "formal-verification",
+   "graphify",
+   "knowledge-graph",
+   "lean4",
+   "mathlib",
+   "probability",
+   "proof-assistant",
+   "statistics",
+   "textbook",
+   "theorem-proving"
+  ],
+  "url": "https://github.com/djachoc/hansen-books-lean"
  },
  "dvbn/cdid": {
   "created_at": "2026-10-30",
@@ -520,7 +548,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "queries": [
    "topic:econometrics"
   ],
@@ -553,7 +581,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "Rust",
-  "pushed_at": "2026-12-02",
+  "pushed_at": "2026-12-09",
   "queries": [
    "topic:econometrics"
   ],
@@ -671,11 +699,11 @@
   "first_seen": "2026-12-07",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-09",
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 162,
+  "stars": 164,
   "topics": [
    "candlestick-chart",
    "financial-analysis",
@@ -706,7 +734,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 52,
+  "stars": 57,
   "topics": [
    "bloomberg-terminal",
    "finance",
@@ -804,7 +832,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 693,
+  "stars": 694,
   "topics": [
    "applied-microeconomics",
    "awesome-list",
@@ -896,7 +924,7 @@
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 16,
+  "stars": 17,
   "topics": [
    "cpp",
    "econometrics",
