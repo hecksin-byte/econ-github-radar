@@ -135,7 +135,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 40,
+  "stars": 59,
   "topics": [
    "applepay",
    "coregold",
@@ -152,7 +152,7 @@
   "first_seen": "2026-12-06",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-11",
   "queries": [
    "topic:open-data topic:economics"
   ],
@@ -188,7 +188,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 40,
+  "stars": 59,
   "topics": [
    "ai",
    "coregold",
@@ -548,7 +548,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-09",
+  "pushed_at": "2026-12-10",
   "queries": [
    "topic:econometrics"
   ],
@@ -730,11 +730,11 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-09",
+  "pushed_at": "2026-12-11",
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 57,
+  "stars": 58,
   "topics": [
    "bloomberg-terminal",
    "finance",
@@ -832,7 +832,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 694,
+  "stars": 703,
   "topics": [
    "applied-microeconomics",
    "awesome-list",

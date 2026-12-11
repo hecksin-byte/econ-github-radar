@@ -2450,20 +2450,20 @@
    "type": "course"
   },
   "https://marginaleffects.com": {
-   "at": "2026-12-09",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-11",
+   "by": "llm",
+   "desc_ko": "marginaleffects로 R과 Python에서 통계모형의 결과를 해석하는 방법을 다룬 책이에요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "9e960a6700ca0d19",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "R·Python 통계모형 해석 교재",
+   "type": "course"
   },
   "https://microdata.worldbank.org/index.php/catalog/436": {
    "at": "2026-12-09",
@@ -2709,20 +2709,21 @@
    "type": "course"
   },
   "https://stats.oarc.ucla.edu/other/examples/methods-matter": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-11",
+   "by": "llm",
+   "desc_ko": "교육·사회과학 연구의 인과추론 교재 Methods Matter의 예제를 UCLA에서 정리했어요.",
    "fields": [
+    "econometrics",
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "dab74c0ff3629071",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Methods Matter 교재 예제 코드",
+   "type": "course"
   },
   "https://theeffectbook.net/ch-PartialIdentification.html": {
    "at": "2026-12-10",
@@ -2741,20 +2742,21 @@
    "type": "course"
   },
   "https://time-series.net/data_sets": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-11",
+   "by": "llm",
+   "desc_ko": "시계열 분석·예측 교재의 장별 예제 데이터를 내려받을 수 있어요.",
    "fields": [
-    "social"
+    "econometrics",
+    "macro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "6cfe3a07d90c474e",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "시계열 교재 장별 데이터",
+   "type": "data"
   },
   "https://time-series.net/home": {
    "at": "2026-12-10",
@@ -2838,20 +2840,21 @@
    "type": "course"
   },
   "https://www.financialriskforecasting.com": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-11",
+   "by": "llm",
+   "desc_ko": "금융 리스크 예측 방법을 다룬 교재 Financial Risk Forecasting의 사이트예요.",
    "fields": [
-    "social"
+    "finance",
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "6eaa96d1c8c8a628",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "금융 리스크 예측 교재와 코드",
+   "type": "course"
   },
   "https://www.financialriskforecasting.com/book-code": {
    "at": "2026-12-10",
@@ -2871,20 +2874,21 @@
    "type": "course"
   },
   "https://www.mheducation.com/highered/product/business-data-science-combining-machine-learning-economics-optimize-automate-accelerate-business-decisions-taddy/M9781260452778.html": {
-   "at": "2026-12-09",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-11",
+   "by": "llm",
+   "desc_ko": "머신러닝과 경제학을 결합해 비즈니스 의사결정에 쓰는 법을 다룬 Taddy의 교재예요.",
    "fields": [
-    "social"
+    "econometrics",
+    "micro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "0e93f3720051e9ff",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "머신러닝과 경제학 결합 교재",
+   "type": "course"
   },
   "https://www.routledge.com/Time-Series-A-Data-Analysis-Approach-Using-R/Shumway-Stoffer/p/book/9781041031642": {
    "at": "2026-12-10",
@@ -2984,20 +2988,20 @@
    "type": "course"
   },
   "https://www.stata-press.com/data/hh4/glme4.zip": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-11",
+   "by": "llm",
+   "desc_ko": "Stata Press 교재의 예제 프로그램과 데이터를 ZIP 파일로 받을 수 있어요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "60b528b2021832ae",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "다층·종단 모형 교재 Stata 자료",
+   "type": "course"
   },
   "https://www.stata-press.com/data/ml5.html": {
    "at": "2026-12-10",
@@ -3081,20 +3085,21 @@
    "type": "course"
   },
   "https://www.time-series.net/manuals__code": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-11",
+   "by": "llm",
+   "desc_ko": "시계열 교재 예제를 RATS로 실행하는 프로그램과 매뉴얼을 모았어요.",
    "fields": [
-    "social"
+    "econometrics",
+    "macro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "6ff139b3e09ecba6",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "시계열 교재 RATS 코드와 매뉴얼",
+   "type": "course"
   },
   "https://www.wiley.com/en-us/a-guide-to-modern-econometrics-5th-edition-p-9781119401155": {
    "at": "2026-12-10",
@@ -3130,20 +3135,21 @@
    "type": "course"
   },
   "https://www.york.ac.uk/economics/hedg/software": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-11",
+   "by": "llm",
+   "desc_ko": "York 대학 HEDG의 장별 Stata 프로그램과 데이터예요. BHPS, HALS 조사 부표본을 포함해요.",
    "fields": [
-    "social"
+    "econometrics",
+    "micro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "72ad9e1fccfbca25",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "보건계량경제학 교재 Stata 코드",
+   "type": "course"
   },
   "jayjiangecon/faster-firm-dynamics": {
    "at": "2026-12-07",
@@ -3424,6 +3430,22 @@
    "relevance": "core",
    "section": "workflow",
    "src_hash": "cb177063558212ec",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "poirot1226/aihardwaredb-open-data": {
+   "at": "2026-12-11",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "3955d8a88eeba39a",
    "title_ko": "",
    "type": "tool"
   },
