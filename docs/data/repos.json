@@ -70,7 +70,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "R",
-  "pushed_at": "2026-12-06",
+  "pushed_at": "2026-12-11",
   "queries": [
    "topic:econometrics"
   ],
@@ -135,7 +135,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 59,
+  "stars": 74,
   "topics": [
    "applepay",
    "coregold",
@@ -151,8 +151,8 @@
   "description": "Servidor MCP con los datos oficiales de España, siempre con su fuente y su periodo. Remoto, gratis y sin clave: https://comovaespana.es/mcp",
   "first_seen": "2026-12-06",
   "hidden": false,
-  "language": "JavaScript",
-  "pushed_at": "2026-12-11",
+  "language": "TypeScript",
+  "pushed_at": "2026-12-12",
   "queries": [
    "topic:open-data topic:economics"
   ],
@@ -188,7 +188,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 59,
+  "stars": 72,
   "topics": [
    "ai",
    "coregold",
@@ -548,7 +548,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-10",
+  "pushed_at": "2026-12-11",
   "queries": [
    "topic:econometrics"
   ],
@@ -703,7 +703,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 164,
+  "stars": 165,
   "topics": [
    "candlestick-chart",
    "financial-analysis",
@@ -823,7 +823,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "",
-  "pushed_at": "2026-12-01",
+  "pushed_at": "2026-12-11",
   "queries": [
    "topic:economics topic:awesome-list",
    "topic:economics topic:dataset",
@@ -832,7 +832,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 703,
+  "stars": 704,
   "topics": [
    "applied-microeconomics",
    "awesome-list",

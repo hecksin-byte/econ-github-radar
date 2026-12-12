@@ -1458,7 +1458,7 @@
    }
   },
   "pushed_at": "2023-08-26",
-  "stars": 1796,
+  "stars": 1798,
   "url": "https://github.com/antontarasenko/awesome-economics"
  },
  "awelist/awesome-economics": {
@@ -2420,8 +2420,8 @@
     "text": "ZnajdzNajem Polish Rental Price Index - Open dataset of long-term residential rental market [...]"
    }
   },
-  "pushed_at": "2026-12-11",
-  "stars": 80855,
+  "pushed_at": "2026-12-12",
+  "stars": 80870,
   "url": "https://github.com/awesomedata/awesome-public-datasets"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
@@ -2868,7 +2868,7 @@
    }
   },
   "pushed_at": "2026-12-08",
-  "stars": 5548,
+  "stars": 5552,
   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"
  },
  "brycewang-stanford/Awesome-Journal-Skills": {
@@ -3059,7 +3059,7 @@
    }
   },
   "pushed_at": "2026-12-02",
-  "stars": 1551,
+  "stars": 1556,
   "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
@@ -7012,7 +7012,7 @@
    }
   },
   "pushed_at": "2026-11-07",
-  "stars": 744,
+  "stars": 746,
   "url": "https://github.com/hanlulong/awesome-ai-for-economists"
  },
  "toddrjones/datasets": {
@@ -8102,7 +8102,7 @@
    },
    "https://www.toddrjones.com": {
     "first_seen": "2026-12-04",
-    "section": "Free Datasets for Social Science and Economic Research",
+    "section": "Free Datasets for Social Science and Economics Research",
     "text": "Todd Jones"
    },
    "https://www.toddrjones.com/papers/School_Crime_most_recent.pdf": {
@@ -8171,8 +8171,8 @@
     "text": "Newswire"
    }
   },
-  "pushed_at": "2026-12-01",
-  "stars": 703,
+  "pushed_at": "2026-12-11",
+  "stars": 704,
   "url": "https://github.com/toddrjones/datasets"
  }
 }
