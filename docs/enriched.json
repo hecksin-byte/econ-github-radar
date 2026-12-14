@@ -3434,20 +3434,21 @@
    "type": "tool"
   },
   "poirot1226/aihardwaredb-open-data": {
-   "at": "2026-12-11",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-14",
+   "by": "llm",
+   "desc_ko": "소비자용 AI 하드웨어 34종의 24개월 비용을 모은 데이터셋이에요. 문서로 검증했다고 소개해요.",
    "fields": [
-    "social"
+    "micro",
+    "ai"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제 연구용은 아니지만, AI 기기 가격 분석에 참고할 수 있어요.",
    "relevance": "support",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "3955d8a88eeba39a",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "소비자용 AI 하드웨어 비용 데이터",
+   "type": "data"
   },
   "ricky5932tw/market-terminal": {
    "at": "2026-12-09",

@@ -135,7 +135,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 74,
+  "stars": 76,
   "topics": [
    "applepay",
    "coregold",
@@ -152,7 +152,7 @@
   "first_seen": "2026-12-06",
   "hidden": false,
   "language": "TypeScript",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-14",
   "queries": [
    "topic:open-data topic:economics"
   ],
@@ -188,7 +188,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 72,
+  "stars": 75,
   "topics": [
    "ai",
    "coregold",
@@ -292,7 +292,7 @@
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 13,
+  "stars": 14,
   "topics": [
    "causal-inference",
    "econometrics",
@@ -548,7 +548,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-12",
+  "pushed_at": "2026-12-13",
   "queries": [
    "topic:econometrics"
   ],
@@ -679,7 +679,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 9,
+  "stars": 73,
   "topics": [
    "bayesian-inference",
    "forecasting",
@@ -699,11 +699,11 @@
   "first_seen": "2026-12-07",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-09",
+  "pushed_at": "2026-12-13",
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 165,
+  "stars": 166,
   "topics": [
    "candlestick-chart",
    "financial-analysis",
@@ -734,7 +734,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 58,
+  "stars": 59,
   "topics": [
    "bloomberg-terminal",
    "finance",
@@ -832,7 +832,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 704,
+  "stars": 705,
   "topics": [
    "applied-microeconomics",
    "awesome-list",
