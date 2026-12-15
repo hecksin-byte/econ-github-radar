@@ -17,6 +17,23 @@
    "title_ko": "일본 금융·경제 데이터 모음",
    "type": "list"
   },
+  "allrates-today/central-bank-exchange-rates": {
+   "at": "2026-12-16",
+   "by": "llm",
+   "desc_ko": "여러 중앙은행이 발표하는 환율을 모은 데이터예요. 거시경제 분석에 쓸 수 있어요.",
+   "fields": [
+    "macro",
+    "finance"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "data",
+   "src_hash": "2f2fad9c302428cd",
+   "title_ko": "중앙은행 공시 환율 데이터",
+   "type": "data"
+  },
   "antontarasenko/awesome-economics": {
    "at": "2026-12-05",
    "by": "manual",
@@ -197,6 +214,22 @@
    "src_hash": "b85f1a2980a1b619",
    "title_ko": "코딩 에이전트의 p-해킹 실험",
    "type": "paper"
+  },
+  "calmeida2008/eviews": {
+   "at": "2026-12-16",
+   "by": "llm",
+   "desc_ko": "시계열 분석과 방정식 추정에 쓰는 EViews를 소개하는 저장소예요. 토픽이 CAD, 렌더링 등 무관한 내용으로 채워져 있어 출처를 확인하고 써야 해요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "공식 배포처가 아닌 의심스러운 저장소라 활용 가치가 낮아요.",
+   "relevance": "low",
+   "section": "method",
+   "src_hash": "40e9bd0410b43485",
+   "title_ko": "EViews 계량·예측 소프트웨어 소개",
+   "type": "tool"
   },
   "causalmedanalysis/repfiles": {
    "at": "2026-12-09",
@@ -2838,6 +2871,23 @@
    "src_hash": "a4b2211bf9db45dc",
    "title_ko": "베이즈 계량경제학 방법 교재 자료",
    "type": "course"
+  },
+  "https://worldflows.org/data": {
+   "at": "2026-12-16",
+   "by": "llm",
+   "desc_ko": "여러 나라를 아우르는 국가 간 흐름 데이터를 제공하는 사이트예요.",
+   "fields": [
+    "macro",
+    "social"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "data",
+   "src_hash": "f618774325622b79",
+   "title_ko": "국가 간 흐름 데이터 World Flows",
+   "type": "data"
   },
   "https://www.financialriskforecasting.com": {
    "at": "2026-12-11",

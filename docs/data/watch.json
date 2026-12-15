@@ -2420,8 +2420,8 @@
     "text": "ZnajdzNajem Polish Rental Price Index - Open dataset of long-term residential rental market [...]"
    }
   },
-  "pushed_at": "2026-12-14",
-  "stars": 80914,
+  "pushed_at": "2026-12-15",
+  "stars": 80937,
   "url": "https://github.com/awesomedata/awesome-public-datasets"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
@@ -2867,8 +2867,8 @@
     "text": ""
    }
   },
-  "pushed_at": "2026-12-08",
-  "stars": 5596,
+  "pushed_at": "2026-12-15",
+  "stars": 5611,
   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"
  },
  "brycewang-stanford/Awesome-Journal-Skills": {
@@ -3059,7 +3059,7 @@
    }
   },
   "pushed_at": "2026-12-02",
-  "stars": 1565,
+  "stars": 1572,
   "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
@@ -3487,8 +3487,14 @@
     "section": "引用",
     "text": "howpublished = {\\url{"
    },
+   "https://github.com/brycewang-stanford/p-hacking-lab": {
+    "first_seen": "2026-12-16",
+    "section": "StatsPAI ecosystem",
+    "text": "p-hacking-lab"
+   },
    "https://github.com/brycewang-stanford/p-hacking-skills": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-16",
     "section": "StatsPAI ecosystem",
     "text": "p-hacking-skills"
    },
@@ -4208,8 +4214,8 @@
     "text": "*Applied Econometrics with R*"
    }
   },
-  "pushed_at": "2026-12-13",
-  "stars": 14,
+  "pushed_at": "2026-12-15",
+  "stars": 15,
   "url": "https://github.com/brycewang-stanford/awesome-econometric-books-with-code"
  },
  "brycewang-stanford/lit-review-agent-tools": {
@@ -4557,8 +4563,8 @@
     "text": "awesome-ai-auto-research"
    }
   },
-  "pushed_at": "2026-12-07",
-  "stars": 67,
+  "pushed_at": "2026-12-14",
+  "stars": 69,
   "url": "https://github.com/brycewang-stanford/lit-review-agent-tools"
  },
  "dkgaraujo/OpenSourcedMacroModels": {
@@ -5341,7 +5347,7 @@
     "text": "View the interactive Star History chart"
    }
   },
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-15",
   "stars": 1325,
   "url": "https://github.com/handsome-rich/Awesome-Auto-Research-Tools"
  },
@@ -7012,7 +7018,7 @@
    }
   },
   "pushed_at": "2026-11-07",
-  "stars": 747,
+  "stars": 748,
   "url": "https://github.com/hanlulong/awesome-ai-for-economists"
  },
  "toddrjones/datasets": {
@@ -7213,6 +7219,11 @@
     "first_seen": "2026-12-04",
     "section": "Health, Public Health, and Epidemiology",
     "text": "Global Survey of School Meal Programs"
+   },
+   "https://github.com/AllRates-Today/central-bank-exchange-rates": {
+    "first_seen": "2026-12-16",
+    "section": "Macroeconomics",
+    "text": "Central Bank Exchange Rates"
    },
    "https://github.com/AlonDrilich/tld-renewal-prices": {
     "first_seen": "2026-12-04",
@@ -7614,6 +7625,11 @@
     "first_seen": "2026-12-04",
     "section": "Injury and Death",
     "text": "CDC Mortality Data"
+   },
+   "https://worldflows.org/data": {
+    "first_seen": "2026-12-16",
+    "section": "Multi-Country",
+    "text": "World Flows"
    },
    "https://www.afrobarometer.org/data": {
     "first_seen": "2026-12-04",
@@ -8171,8 +8187,8 @@
     "text": "Newswire"
    }
   },
-  "pushed_at": "2026-12-11",
-  "stars": 705,
+  "pushed_at": "2026-12-15",
+  "stars": 706,
   "url": "https://github.com/toddrjones/datasets"
  }
 }

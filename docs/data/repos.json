@@ -64,6 +64,39 @@
   "topics": [],
   "url": "https://github.com/CR0CKER/calibre-economist-cdp"
  },
+ "Calmeida2008/eviews": {
+  "created_at": "2026-12-13",
+  "description": "IHS EViews provides the econometric modeling and forecasting package used by analysts and economists, with a Windows desktop for time series analysis and equation estimation.",
+  "first_seen": "2026-12-16",
+  "hidden": false,
+  "language": "Rust",
+  "pushed_at": "2026-12-13",
+  "queries": [
+   "economists in:name,description"
+  ],
+  "stars": 83,
+  "topics": [
+   "eviews",
+   "eviews-2026",
+   "eviews-cad",
+   "eviews-cfd",
+   "eviews-demo",
+   "eviews-desktop",
+   "eviews-fea",
+   "eviews-mesher",
+   "eviews-modeling",
+   "eviews-pc",
+   "eviews-pro",
+   "eviews-rendering",
+   "eviews-review",
+   "eviews-simulation",
+   "eviews-solver",
+   "eviews-tutorial",
+   "eviews-windows",
+   "portable"
+  ],
+  "url": "https://github.com/Calmeida2008/eviews"
+ },
  "DavidBustamanteL/EconR": {
   "created_at": "2026-09-26",
   "description": "EconR is a developing R package for econometric estimation with a consistent interface and model-specific missing-data handling.",
@@ -135,7 +168,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 76,
+  "stars": 78,
   "topics": [
    "applepay",
    "coregold",
@@ -152,7 +185,7 @@
   "first_seen": "2026-12-06",
   "hidden": false,
   "language": "TypeScript",
-  "pushed_at": "2026-12-14",
+  "pushed_at": "2026-12-15",
   "queries": [
    "topic:open-data topic:economics"
   ],
@@ -188,7 +221,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 75,
+  "stars": 77,
   "topics": [
    "ai",
    "coregold",
@@ -288,11 +321,11 @@
   "first_seen": "2026-12-05",
   "hidden": false,
   "language": "Jupyter Notebook",
-  "pushed_at": "2026-12-13",
+  "pushed_at": "2026-12-15",
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 14,
+  "stars": 15,
   "topics": [
    "causal-inference",
    "econometrics",
@@ -311,7 +344,7 @@
   "first_seen": "2026-12-09",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-08",
+  "pushed_at": "2026-12-15",
   "queries": [
    "topic:econometrics"
   ],
@@ -476,7 +509,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "R",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-15",
   "queries": [
    "topic:econometrics"
   ],
@@ -548,7 +581,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-13",
+  "pushed_at": "2026-12-15",
   "queries": [
    "topic:econometrics"
   ],
@@ -616,7 +649,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 13,
+  "stars": 14,
   "topics": [
    "dataset",
    "game-data",
@@ -679,7 +712,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 73,
+  "stars": 102,
   "topics": [
    "bayesian-inference",
    "forecasting",
@@ -699,7 +732,7 @@
   "first_seen": "2026-12-07",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-13",
+  "pushed_at": "2026-12-15",
   "queries": [
    "topic:macroeconomics"
   ],
@@ -730,11 +763,11 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-13",
+  "pushed_at": "2026-12-15",
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 59,
+  "stars": 60,
   "topics": [
    "bloomberg-terminal",
    "finance",
@@ -823,7 +856,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "",
-  "pushed_at": "2026-12-11",
+  "pushed_at": "2026-12-15",
   "queries": [
    "topic:economics topic:awesome-list",
    "topic:economics topic:dataset",
@@ -832,7 +865,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 705,
+  "stars": 706,
   "topics": [
    "applied-microeconomics",
    "awesome-list",
@@ -924,7 +957,7 @@
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 17,
+  "stars": 18,
   "topics": [
    "cpp",
    "econometrics",
