@@ -115,21 +115,37 @@
    "title_ko": "베이지안 계량 교재 R 프로그램",
    "type": "course"
   },
+  "brokeexee/orb": {
+   "at": "2026-12-16",
+   "by": "llm",
+   "desc_ko": "개발 중인 새 화폐 시스템이라고 소개하는 Rust 프로젝트예요. 자원 기반 통화와 결제 인프라, AI 에이전트를 주제로 내세워요.",
+   "fields": [
+    "finance"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "암호화폐 홍보 성격이 강해 연구에 쓰기는 어려워요.",
+   "relevance": "low",
+   "section": "model",
+   "src_hash": "bb1bf1ed7eab6c96",
+   "title_ko": "Rust 기반 화폐 시스템 실험",
+   "type": "tool"
+  },
   "brycewang-stanford/auto-empirical-research-skills": {
-   "at": "2026-12-05",
-   "by": "manual",
-   "desc_ko": "사회과학 8개 분야의 재현 가능한 실증연구용 에이전트 스킬을 23,000개 이상 모았어요. 사용자가 스킬을 올릴 수도 있어요.",
+   "at": "2026-12-16",
+   "by": "llm",
+   "desc_ko": "사회과학 8개 분야의 재현 가능한 실증연구를 돕는 에이전트 스킬을 78개 합집, 1,100개 이상 모았어요. 저장소 119개의 스킬 23,000개 이상을 정리한 지도도 있어요.",
    "fields": [
     "ai",
     "social"
    ],
    "labels_by": "manual",
-   "model": null,
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
    "section": "ai",
-   "src_hash": "0af7a82859c594b9",
-   "title_ko": "실증연구 에이전트 스킬 모음",
+   "src_hash": "8cec05103495f6a8",
+   "title_ko": "실증연구용 AI 에이전트 스킬 모음",
    "type": "list"
   },
   "brycewang-stanford/awesome-econometric-books-with-code": {

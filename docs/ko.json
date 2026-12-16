@@ -97,6 +97,7 @@
  "The job board by the American Economic Association.": "미국경제학회가 운영하는 채용 게시판이에요.",
  "The largest database of economics publications (2,000,000 items). Searching through papers is easier with Google: ``site:ideas.repec.org <search term>``. Index sources mentioned below.": "경제학 출판물 200만 건을 담은 가장 큰 데이터베이스라고 소개해요. Google에서 site:ideas.repec.org를 붙여 검색하면 논문을 더 쉽게 찾을 수 있어요.",
  "The list of major economic blogs.": "주요 경제학 블로그를 모은 목록이에요.",
+ "The new monetary system in development $∅: GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump": "개발 중인 새 화폐 시스템이라고 소개하는 Rust 프로젝트예요. 자원 기반 통화와 결제 인프라, AI 에이전트를 주제로 내세워요.",
  "The standard reference for macro data.": "거시경제 데이터를 찾을 때 표준으로 삼는 자료라고 소개해요.",
  "These equations show principles behind \"thinking like an economist\". Graduate textbooks put these equiations in context.": "'경제학자처럼 생각하기'의 바탕이 되는 방정식을 모은 문답이에요. 대학원 교재가 이 방정식을 맥락 속에서 다룬다고 해요.",
  "Toolbox to solve and simulate nonlinear models with heterogeneous agents.": "이질적 경제주체가 있는 비선형 모형을 풀고 시뮬레이션하는 도구 모음이에요.",
@@ -114,6 +115,6 @@
  "calibre recipe for The Economist that fetches through your own Chromium over the DevTools Protocol": "사용자의 Chromium에 DevTools Protocol로 연결해 The Economist 기사를 가져오는 calibre 레시피(recipe)",
  "hansen-books-lean: 3,673 records, 1,069 Lean 4 proofs and a knowledge graph for Bruce E. Hansen's Probability and Statistics for Economists and Econometrics": "Bruce E. Hansen의 계량경제학·확률통계 교재를 기록 3,673개, Lean 4 증명 1,069개, 지식 그래프로 정리했어요.",
  "跨資產 K 線預測與艙位決策終端 — K 線圖表整合 AI 4 模型／蒙地卡羅分位數預測與多市場獨立｜跨資產 K 線預測與艙位決策終端記帳艙位管理    Zero-dependency Python cross-asset K-bar forecasting & portfolio terminal with TradingView Lightweight Charts, 4-model AI / Monte Carlo intervals, multi-market ledger (TW/US/JP), macro dashboard & 4-language i18n.": "대만·미국·일본 시장의 캔들 차트 예측과 포트폴리오 관리를 하는 Python 터미널이에요. 몬테카를로 구간과 거시 대시보드를 담았어요.",
- "🔬 A curated collection of 23,000+ agent skills for reproducible empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖 8 大社会科学学科的可复现实证研究，支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP, the team behind StatsPAI.": "사회과학 8개 분야의 재현 가능한 실증연구용 에이전트 스킬을 23,000개 이상 모았어요. 사용자가 스킬을 올릴 수도 있어요.",
+ "🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 78 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：78 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By CoPaper.AI from Stanford REAP, the team behind StatsPAI.": "사회과학 8개 분야의 재현 가능한 실증연구를 돕는 에이전트 스킬을 78개 합집, 1,100개 이상 모았어요. 저장소 119개의 스킬 23,000개 이상을 정리한 지도도 있어요.",
  "🤖 The strongest curated list of open-source AI-agent tools for literature review — 70+ tools across 11 categories (Claude Code skills, deep research, MCP servers, PDF parsing, systematic review). 面向智能体文献综述的最强工具大全。": "문헌 검토에 쓰는 오픈소스 AI 에이전트 도구 70개 이상을 11개 범주로 모았어요. Claude Code 스킬, MCP 서버, PDF 파싱 도구 등이 있어요."
 }
