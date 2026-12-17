@@ -56,7 +56,7 @@
   "first_seen": "2026-12-04",
   "hidden": true,
   "language": "Python",
-  "pushed_at": "2026-11-25",
+  "pushed_at": "2026-12-16",
   "queries": [
    "economists in:name,description"
   ],
@@ -74,26 +74,28 @@
   "queries": [
    "economists in:name,description"
   ],
-  "stars": 122,
+  "stars": 170,
   "topics": [
+   "ecommerce-frontend",
    "eviews",
-   "eviews-2026",
    "eviews-cad",
    "eviews-cfd",
    "eviews-demo",
    "eviews-desktop",
-   "eviews-fea",
+   "eviews-for-windows",
    "eviews-mesher",
    "eviews-modeling",
    "eviews-pc",
    "eviews-pro",
    "eviews-rendering",
    "eviews-review",
-   "eviews-simulation",
-   "eviews-solver",
    "eviews-tutorial",
    "eviews-windows",
-   "portable"
+   "google-reviews-api",
+   "how-to-install-eviews-econometrics",
+   "portable",
+   "windows-10",
+   "windows-11"
   ],
   "url": "https://github.com/Calmeida2008/eviews"
  },
@@ -103,7 +105,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "R",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-16",
   "queries": [
    "topic:econometrics"
   ],
@@ -325,7 +327,7 @@
   "queries": [
    "topic:computational-economics"
   ],
-  "stars": 30,
+  "stars": 21,
   "topics": [
    "ai-agents",
    "computational-economics",
@@ -672,7 +674,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 14,
+  "stars": 15,
   "topics": [
    "dataset",
    "game-data",
@@ -790,7 +792,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 61,
+  "stars": 62,
   "topics": [
    "bloomberg-terminal",
    "finance",
@@ -855,7 +857,7 @@
    "topic:dsge",
    "topic:macroeconomics"
   ],
-  "stars": 14,
+  "stars": 15,
   "topics": [
    "ai-agents",
    "cge",
@@ -879,7 +881,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-16",
   "queries": [
    "topic:economics topic:awesome-list",
    "topic:economics topic:dataset",
@@ -888,7 +890,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 707,
+  "stars": 708,
   "topics": [
    "applied-microeconomics",
    "awesome-list",

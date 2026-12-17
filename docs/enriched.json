@@ -2905,6 +2905,40 @@
    "title_ko": "국가 간 흐름 데이터 World Flows",
    "type": "data"
   },
+  "https://www.earthdata.nasa.gov/data/projects/black-marble": {
+   "at": "2026-12-17",
+   "by": "llm",
+   "desc_ko": "NASA Black Marble 프로젝트의 야간 조명 위성자료예요. 지역 경제활동을 대신 측정하는 대체 데이터로 쓸 수 있어요.",
+   "fields": [
+    "macro",
+    "agenv"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "data",
+   "src_hash": "2a498ed1fab93188",
+   "title_ko": "NASA 야간 조명 위성자료",
+   "type": "data"
+  },
+  "https://www.eia.gov/electricity/data/eia861": {
+   "at": "2026-12-17",
+   "by": "llm",
+   "desc_ko": "미국 EIA-861 조사로 모은 전력 판매량과 수입 자료예요. 전력 가격과 시장 연구에 쓸 수 있어요.",
+   "fields": [
+    "micro",
+    "agenv"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "data",
+   "src_hash": "689d4b69304d4f72",
+   "title_ko": "미국 전력 판매·수입 자료",
+   "type": "data"
+  },
   "https://www.financialriskforecasting.com": {
    "at": "2026-12-11",
    "by": "llm",

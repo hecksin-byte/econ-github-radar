@@ -30,6 +30,7 @@
    },
    "https://blackmarble.gsfc.nasa.gov": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-17",
     "section": "Remote Sensing & Alternative Data",
     "text": "NASA Black Marble"
    },
@@ -266,7 +267,7 @@
    "https://www.aeaweb.org/articles?id=10.1257/aeri.20210422": {
     "first_seen": "2026-12-04",
     "section": "Remote Sensing & Alternative Data",
-    "text": "Using Satellite Imagery to Understand and Promote Sustainable Development"
+    "text": "Using Neural Networks to Predict Microspatial Economic Growth"
    },
    "https://www.aeaweb.org/articles?id=10.1257/jep.31.2.87": {
     "first_seen": "2026-12-04",
@@ -408,6 +409,11 @@
     "section": "Goods Flow & Logistics",
     "text": "DAT Trendlines"
    },
+   "https://www.earthdata.nasa.gov/data/projects/black-marble": {
+    "first_seen": "2026-12-17",
+    "section": "Remote Sensing & Alternative Data",
+    "text": "NASA Black Marble"
+   },
    "https://www.economist.com/interactive/big-mac-index": {
     "first_seen": "2026-12-04",
     "section": "Prices & Inflation",
@@ -423,6 +429,11 @@
     "section": "Household Financial Health",
     "text": "EIA Utility Disconnections"
    },
+   "https://www.eia.gov/electricity/data/eia861": {
+    "first_seen": "2026-12-17",
+    "section": "Prices & Inflation",
+    "text": "EIA-861 Electricity Sales and Revenue Data"
+   },
    "https://www.eia.gov/electricity/gridmonitor": {
     "first_seen": "2026-12-04",
     "section": "Composite Trackers",
@@ -430,6 +441,7 @@
    },
    "https://www.eia.gov/electricity/sales_revenue_price": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-17",
     "section": "Prices & Inflation",
     "text": "EIA Electricity Prices and Bills"
    },
@@ -2421,7 +2433,7 @@
    }
   },
   "pushed_at": "2026-12-16",
-  "stars": 80961,
+  "stars": 80989,
   "url": "https://github.com/awesomedata/awesome-public-datasets"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
@@ -2868,7 +2880,7 @@
    }
   },
   "pushed_at": "2026-12-16",
-  "stars": 5618,
+  "stars": 5621,
   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"
  },
  "brycewang-stanford/Awesome-Journal-Skills": {
@@ -3059,7 +3071,7 @@
    }
   },
   "pushed_at": "2026-12-02",
-  "stars": 1574,
+  "stars": 1580,
   "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
@@ -5348,7 +5360,7 @@
    }
   },
   "pushed_at": "2026-12-15",
-  "stars": 1325,
+  "stars": 1326,
   "url": "https://github.com/handsome-rich/Awesome-Auto-Research-Tools"
  },
  "hanlulong/awesome-ai-for-economists": {
@@ -8187,8 +8199,8 @@
     "text": "Newswire"
    }
   },
-  "pushed_at": "2026-12-15",
-  "stars": 707,
+  "pushed_at": "2026-12-16",
+  "stars": 708,
   "url": "https://github.com/toddrjones/datasets"
  }
 }
