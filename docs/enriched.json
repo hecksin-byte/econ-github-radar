@@ -1,5 +1,22 @@
 {
  "items": {
+  "ai-eastmoney/eastmoneymcp": {
+   "at": "2026-12-18",
+   "by": "llm",
+   "desc_ko": "중국 Eastmoney의 MCP 서버로 금융 데이터 조회와 증권사 리포트 검색을 AI 에이전트에 연결할 수 있어요.",
+   "fields": [
+    "ai",
+    "finance"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "연구 전용은 아니지만, 중국 금융 데이터를 AI로 조회할 때 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "ai",
+   "src_hash": "0b4da6efe3d10490",
+   "title_ko": "Eastmoney 금융데이터 MCP 서버",
+   "type": "tool"
+  },
   "ajtgjmdjp/awesome-japan-finance-data": {
    "at": "2026-12-05",
    "by": "manual",
@@ -3530,6 +3547,22 @@
    "relevance": "core",
    "section": "workflow",
    "src_hash": "cb177063558212ec",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "plokies-2/stata-research-guard": {
+   "at": "2026-12-18",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "04c55d265d450f05",
    "title_ko": "",
    "type": "tool"
   },

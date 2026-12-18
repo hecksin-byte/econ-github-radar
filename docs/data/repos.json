@@ -70,11 +70,11 @@
   "first_seen": "2026-12-16",
   "hidden": false,
   "language": "Rust",
-  "pushed_at": "2026-12-13",
+  "pushed_at": "2026-12-17",
   "queries": [
    "economists in:name,description"
   ],
-  "stars": 170,
+  "stars": 192,
   "topics": [
    "ecommerce-frontend",
    "eviews",
@@ -105,7 +105,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "R",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-17",
   "queries": [
    "topic:econometrics"
   ],
@@ -152,7 +152,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 54,
+  "stars": 55,
   "topics": [
    "economics",
    "lean",
@@ -170,7 +170,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 78,
+  "stars": 80,
   "topics": [
    "applepay",
    "coregold",
@@ -187,7 +187,7 @@
   "first_seen": "2026-12-06",
   "hidden": false,
   "language": "TypeScript",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-18",
   "queries": [
    "topic:open-data topic:economics"
   ],
@@ -213,6 +213,28 @@
   ],
   "url": "https://github.com/MeluS/como-va-espana-mcp"
  },
+ "Plokies-2/stata-research-guard": {
+  "created_at": "2026-10-22",
+  "description": "Write readable Stata code for empirical research. Keep sample rules and model specifications visible, and check results after edits. For Codex, Claude Code, and Google Antigravity.",
+  "first_seen": "2026-12-18",
+  "hidden": false,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-17",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 6,
+  "topics": [
+   "antigravity-plugin",
+   "claude-code-plugin",
+   "codex-plugin",
+   "econometrics",
+   "replication",
+   "reproducible-research",
+   "stata"
+  ],
+  "url": "https://github.com/Plokies-2/stata-research-guard"
+ },
  "SophieCecil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide": {
   "created_at": "2026-12-08",
   "description": "Oxford's Our World in Data urged leading AI labs on December 7, 2026, to disclose model training compute metrics—learn how independent builders and ML engineers track their own cloud GPU and inference unit economics with CoreGold.",
@@ -223,7 +245,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 77,
+  "stars": 79,
   "topics": [
    "ai",
    "coregold",
@@ -260,6 +282,34 @@
    "wikidata"
   ],
   "url": "https://github.com/VincenzoManto/HistWarDB"
+ },
+ "ai-eastmoney/EastmoneyMCP": {
+  "created_at": "2026-10-31",
+  "description": "东方财富妙想 MCP：金融数据查询、研报资讯检索与 AI Agent 接入。",
+  "first_seen": "2026-12-18",
+  "hidden": false,
+  "language": "",
+  "pushed_at": "2026-11-03",
+  "queries": [
+   "topic:macroeconomics"
+  ],
+  "stars": 12,
+  "topics": [
+   "ai-agents",
+   "claude-code",
+   "codex",
+   "cursor",
+   "eastmoney",
+   "finance",
+   "financial-data",
+   "financial-research",
+   "macroeconomics",
+   "mcp",
+   "miaoxiang",
+   "model-context-protocol",
+   "stock-market"
+  ],
+  "url": "https://github.com/ai-eastmoney/EastmoneyMCP"
  },
  "anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark": {
   "created_at": "2026-12-01",
@@ -350,7 +400,7 @@
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 15,
+  "stars": 16,
   "topics": [
    "causal-inference",
    "econometrics",
@@ -422,7 +472,7 @@
    "topic:econometrics",
    "economists in:name,description"
   ],
-  "stars": 6,
+  "stars": 7,
   "topics": [
    "econometrics",
    "economics",
@@ -606,7 +656,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-17",
   "queries": [
    "topic:econometrics"
   ],
@@ -737,7 +787,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 103,
+  "stars": 153,
   "topics": [
    "bayesian-inference",
    "forecasting",
@@ -792,7 +842,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 62,
+  "stars": 63,
   "topics": [
    "bloomberg-terminal",
    "finance",
@@ -857,7 +907,7 @@
    "topic:dsge",
    "topic:macroeconomics"
   ],
-  "stars": 15,
+  "stars": 16,
   "topics": [
    "ai-agents",
    "cge",
@@ -890,7 +940,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 708,
+  "stars": 709,
   "topics": [
    "applied-microeconomics",
    "awesome-list",
