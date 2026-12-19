@@ -3535,20 +3535,20 @@
    "type": "course"
   },
   "packtpublishing/causal-inference-and-discovery-in-python": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-19",
+   "by": "llm",
+   "desc_ko": "Python으로 인과추론과 인과발견을 다루는 책의 예제 코드예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "cb177063558212ec",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Python 인과추론·인과발견 교재",
+   "type": "course"
   },
   "plokies-2/stata-research-guard": {
    "at": "2026-12-18",
