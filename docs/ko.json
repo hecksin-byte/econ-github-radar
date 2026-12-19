@@ -33,6 +33,7 @@
  "Bibliography management. Also install (a) Zotero browser plugin to import papers from RePEc to your library; (b) Zotero-LyX plugin to cite literature easily.": "참고문헌을 관리하는 프로그램이에요. 브라우저 플러그인으로 RePEc 논문을 가져오고, LyX 플러그인으로 쉽게 인용할 수 있어요.",
  "Bibliography management. Support synchronization on multiple plateforms: Mac, Windows, Ipad, Phone...": "참고문헌을 관리하는 프로그램이에요. Mac, Windows, iPad 등 여러 기기 사이의 동기화를 지원해요.",
  "Brad DeLong": "Brad DeLong의 경제학 블로그예요.",
+ "Certified decision intelligence API: predict with Krama, prove with Sankhya, decide with Parama across 18 industries.": "예측, 검증, 의사결정을 묶은 API예요. 등각 예측과 볼록 최적화를 쓰며 18개 산업에 적용된다고 소개해요.",
  "Chained difference-in-differences for complete and incomplete panels (R version)": "완전 패널과 불완전 패널에 쓸 수 있는 연쇄 이중차분법(chained DID)을 R로 구현했어요.",
  "Computational Economics: a free Python course on market power. Moment matching, one oligopoly economy, estimation, parallel and GPU computing. Every unit runs in Google Colab.": "시장지배력을 다루는 무료 Python 계산경제학 강의예요. 적률 매칭, 과점 경제 추정, 병렬·GPU 계산을 다루고 모든 단원이 Google Colab에서 돌아가요.",
  "Computational economics in Python.": "Python으로 하는 계산경제학 저장소예요.",
@@ -112,10 +113,12 @@
  "When do LLM digital twins beat supervised models on survey answers that move with external conditions? Preregistered first study: Llama 3.1 8B on the Michigan Surveys of Consumers.": "외부 여건에 따라 달라지는 설문 응답에서 LLM 디지털 트윈이 지도학습 모델보다 나은 때를 살펴요. Michigan 소비자 조사에 Llama 3.1 8B를 쓴 사전등록 연구예요.",
  "Working papers by major researchers. Many of these papers get published in peer-reviewed journal.": "주요 연구자들의 워킹페이퍼를 모았어요. 이 가운데 많은 논문이 동료 심사 학술지에 실린다고 해요.",
  "Working papers, no journal publications.": "경제학 워킹페이퍼를 모은 곳이에요. 학술지에 실린 논문은 싣지 않아요.",
+ "Write readable Stata code for empirical research. Keep sample rules and model specifications visible, and check results after edits. For Codex, Claude Code, and Google Antigravity.": "Codex, Claude Code 등에서 읽기 쉬운 Stata 실증분석 코드를 쓰게 돕는 플러그인이에요. 표본 규칙과 모형 설정을 드러내고 수정 후 결과를 점검해요.",
  "calibre recipe for The Economist that fetches through your own Chromium over the DevTools Protocol": "사용자의 Chromium에 DevTools Protocol로 연결해 The Economist 기사를 가져오는 calibre 레시피(recipe)",
  "hansen-books-lean: 3,673 records, 1,069 Lean 4 proofs and a knowledge graph for Bruce E. Hansen's Probability and Statistics for Economists and Econometrics": "Bruce E. Hansen의 계량경제학·확률통계 교재를 기록 3,673개, Lean 4 증명 1,069개, 지식 그래프로 정리했어요.",
  "东方财富妙想 MCP：金融数据查询、研报资讯检索与 AI Agent 接入。": "중국 Eastmoney의 MCP 서버로 금융 데이터 조회와 증권사 리포트 검색을 AI 에이전트에 연결할 수 있어요.",
  "跨資產 K 線預測與艙位決策終端 — K 線圖表整合 AI 4 模型／蒙地卡羅分位數預測與多市場獨立｜跨資產 K 線預測與艙位決策終端記帳艙位管理    Zero-dependency Python cross-asset K-bar forecasting & portfolio terminal with TradingView Lightweight Charts, 4-model AI / Monte Carlo intervals, multi-market ledger (TW/US/JP), macro dashboard & 4-language i18n.": "대만·미국·일본 시장의 캔들 차트 예측과 포트폴리오 관리를 하는 Python 터미널이에요. 몬테카를로 구간과 거시 대시보드를 담았어요.",
+ "🌍 An open data platform to explore, compare, and understand countries through interactive maps, rankings, historical trends, and everyday life indicators across 218 countries and territories.": "218개 국가와 지역을 지도, 순위, 역사적 추이로 비교해 볼 수 있는 오픈 데이터 플랫폼이에요.",
  "🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 78 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：78 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By CoPaper.AI from Stanford REAP, the team behind StatsPAI.": "사회과학 8개 분야의 재현 가능한 실증연구를 돕는 에이전트 스킬을 78개 합집, 1,100개 이상 모았어요. 저장소 119개의 스킬 23,000개 이상을 정리한 지도도 있어요.",
  "🤖 The strongest curated list of open-source AI-agent tools for literature review — 70+ tools across 11 categories (Claude Code skills, deep research, MCP servers, PDF parsing, systematic review). 面向智能体文献综述的最强工具大全。": "문헌 검토에 쓰는 오픈소스 AI 에이전트 도구 70개 이상을 11개 범주로 모았어요. Claude Code 스킬, MCP 서버, PDF 파싱 도구 등이 있어요."
 }

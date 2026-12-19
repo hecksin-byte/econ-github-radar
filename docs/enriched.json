@@ -51,6 +51,23 @@
    "title_ko": "중앙은행 공시 환율 데이터",
    "type": "data"
   },
+  "anagatam/conicfolio": {
+   "at": "2026-12-20",
+   "by": "llm",
+   "desc_ko": "예측, 검증, 의사결정을 묶은 API예요. 등각 예측과 볼록 최적화를 쓰며 18개 산업에 적용된다고 소개해요.",
+   "fields": [
+    "econometrics",
+    "finance"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 전용은 아니지만, 예측과 최적화 작업에 참고할 수 있어요.",
+   "relevance": "support",
+   "section": "model",
+   "src_hash": "a364685f54f9c576",
+   "title_ko": "예측·최적화 의사결정 API",
+   "type": "tool"
+  },
   "antontarasenko/awesome-economics": {
    "at": "2026-12-05",
    "by": "manual",
@@ -2711,20 +2728,20 @@
    "type": "course"
   },
   "https://solomonegash.com/econometrics/baltagi/baltagi_panel_data_stata_code.html": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-20",
+   "by": "llm",
+   "desc_ko": "Baltagi의 패널자료 계량경제학 교재 예제를 Negash가 Stata로 재현한 코드예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "75d56f4c84887b7d",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Baltagi 패널자료 교재 Stata 재현",
+   "type": "course"
   },
   "https://solomonegash.com/econometrics/greene8": {
    "at": "2026-12-10",
@@ -3451,6 +3468,23 @@
    "title_ko": "Lean 4로 형식화한 경제이론",
    "type": "tool"
   },
+  "luizbizzio/worldshift": {
+   "at": "2026-12-20",
+   "by": "llm",
+   "desc_ko": "218개 국가와 지역을 지도, 순위, 역사적 추이로 비교해 볼 수 있는 오픈 데이터 플랫폼이에요.",
+   "fields": [
+    "social",
+    "macro"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "연구용 원자료라기보다 탐색용이라, 국가 비교 개관에 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "data",
+   "src_hash": "eca3417adab7e7d7",
+   "title_ko": "국가별 지표 비교 지도 플랫폼",
+   "type": "data"
+  },
   "marcelobear8052/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide": {
    "at": "2026-12-08",
    "by": "llm",
@@ -3551,19 +3585,20 @@
    "type": "course"
   },
   "plokies-2/stata-research-guard": {
-   "at": "2026-12-18",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-20",
+   "by": "llm",
+   "desc_ko": "Codex, Claude Code 등에서 읽기 쉬운 Stata 실증분석 코드를 쓰게 돕는 플러그인이에요. 표본 규칙과 모형 설정을 드러내고 수정 후 결과를 점검해요.",
    "fields": [
+    "ai",
     "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "method",
+   "section": "ai",
    "src_hash": "04c55d265d450f05",
-   "title_ko": "",
+   "title_ko": "AI 코딩용 Stata 실증분석 가이드",
    "type": "tool"
   },
   "poirot1226/aihardwaredb-open-data": {

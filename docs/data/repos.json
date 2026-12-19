@@ -24,6 +24,36 @@
   ],
   "url": "https://github.com/AlexandreWadoux/modelskill"
  },
+ "Anagatam/conicfolio": {
+  "created_at": "2026-11-23",
+  "description": "Certified decision intelligence API: predict with Krama, prove with Sankhya, decide with Parama across 18 industries.",
+  "first_seen": "2026-12-20",
+  "hidden": false,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 7,
+  "topics": [
+   "conformal-prediction",
+   "convex-optimization",
+   "cvxpy",
+   "decision-intelligence",
+   "econometrics",
+   "forecasting",
+   "mathematical-optimization",
+   "openssf",
+   "operations-research",
+   "python",
+   "quantitative-finance",
+   "rust",
+   "statistical-inference",
+   "supply-chain",
+   "time-series"
+  ],
+  "url": "https://github.com/Anagatam/conicfolio"
+ },
  "Asyka037/Global-App-Store-Price-Index": {
   "created_at": "2026-09-30",
   "description": "Global App Store Price Index & Regional Subscription Pricing Dataset",
@@ -35,7 +65,7 @@
    "topic:economics topic:dataset",
    "topic:open-data topic:economics"
   ],
-  "stars": 33,
+  "stars": 34,
   "topics": [
    "app-store",
    "csv",
@@ -223,7 +253,7 @@
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 11,
+  "stars": 13,
   "topics": [
    "antigravity-plugin",
    "claude-code-plugin",
@@ -584,7 +614,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "R",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-19",
   "queries": [
    "topic:econometrics"
   ],
@@ -656,7 +686,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-18",
+  "pushed_at": "2026-12-19",
   "queries": [
    "topic:econometrics"
   ],
@@ -735,6 +765,37 @@
   ],
   "url": "https://github.com/lightmatmul/nba2k27-builder-dataset"
  },
+ "luizbizzio/worldshift": {
+  "created_at": "2026-12-12",
+  "description": "🌍 An open data platform to explore, compare, and understand countries through interactive maps, rankings, historical trends, and everyday life indicators across 218 countries and territories.",
+  "first_seen": "2026-12-20",
+  "hidden": false,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-19",
+  "queries": [
+   "topic:open-data topic:economics"
+  ],
+  "stars": 6,
+  "topics": [
+   "countries",
+   "country-comparison",
+   "country-data",
+   "data-analysis",
+   "data-exploration",
+   "data-visualization",
+   "demographics",
+   "economics",
+   "education",
+   "geography",
+   "global-data",
+   "interactive-map",
+   "open-data",
+   "statistics",
+   "world-data",
+   "world-map"
+  ],
+  "url": "https://github.com/luizbizzio/worldshift"
+ },
  "martex-dev/market-calendar": {
   "created_at": "2026-08-24",
   "description": "One day-by-day calendar merging US macro releases (FRED) and S&P 500 / Nasdaq-100 earnings (NASDAQ), ranked by impact.",
@@ -787,7 +848,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 162,
+  "stars": 165,
   "topics": [
    "bayesian-inference",
    "forecasting",
@@ -838,11 +899,11 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-19",
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 64,
+  "stars": 65,
   "topics": [
    "bloomberg-terminal",
    "finance",
@@ -940,7 +1001,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 712,
+  "stars": 721,
   "topics": [
    "applied-microeconomics",
    "awesome-list",
