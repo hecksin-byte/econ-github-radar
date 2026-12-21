@@ -30,7 +30,7 @@
   "first_seen": "2026-12-20",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-20",
   "queries": [
    "topic:econometrics"
   ],
@@ -65,7 +65,7 @@
    "topic:economics topic:dataset",
    "topic:open-data topic:economics"
   ],
-  "stars": 34,
+  "stars": 35,
   "topics": [
    "app-store",
    "csv",
@@ -217,7 +217,7 @@
   "first_seen": "2026-12-06",
   "hidden": false,
   "language": "TypeScript",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-20",
   "queries": [
    "topic:open-data topic:economics"
   ],
@@ -253,7 +253,7 @@
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 13,
+  "stars": 14,
   "topics": [
    "antigravity-plugin",
    "claude-code-plugin",
@@ -323,7 +323,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 20,
+  "stars": 22,
   "topics": [
    "ai-agents",
    "claude-code",
@@ -686,7 +686,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-20",
   "queries": [
    "topic:econometrics"
   ],
@@ -771,7 +771,7 @@
   "first_seen": "2026-12-20",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-20",
   "queries": [
    "topic:open-data topic:economics"
   ],
@@ -848,7 +848,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 165,
+  "stars": 167,
   "topics": [
    "bayesian-inference",
    "forecasting",
@@ -899,11 +899,11 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-20",
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 65,
+  "stars": 66,
   "topics": [
    "bloomberg-terminal",
    "finance",
