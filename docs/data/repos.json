@@ -200,7 +200,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 80,
+  "stars": 87,
   "topics": [
    "applepay",
    "coregold",
@@ -217,7 +217,7 @@
   "first_seen": "2026-12-06",
   "hidden": false,
   "language": "TypeScript",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-21",
   "queries": [
    "topic:open-data topic:economics"
   ],
@@ -253,7 +253,7 @@
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 14,
+  "stars": 15,
   "topics": [
    "antigravity-plugin",
    "claude-code-plugin",
@@ -275,7 +275,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 79,
+  "stars": 86,
   "topics": [
    "ai",
    "coregold",
@@ -323,7 +323,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 22,
+  "stars": 23,
   "topics": [
    "ai-agents",
    "claude-code",
@@ -614,7 +614,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "R",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-21",
   "queries": [
    "topic:econometrics"
   ],
@@ -665,7 +665,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-10-18",
+  "pushed_at": "2026-12-22",
   "queries": [
    "economists in:name,description"
   ],
@@ -686,7 +686,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-21",
   "queries": [
    "topic:econometrics"
   ],
@@ -754,7 +754,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 15,
+  "stars": 16,
   "topics": [
    "dataset",
    "game-data",
@@ -771,11 +771,11 @@
   "first_seen": "2026-12-20",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-21",
   "queries": [
    "topic:open-data topic:economics"
   ],
-  "stars": 6,
+  "stars": 13,
   "topics": [
    "countries",
    "country-comparison",
@@ -806,7 +806,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 5,
+  "stars": 6,
   "topics": [
    "earnings",
    "finance",
@@ -903,7 +903,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 66,
+  "stars": 65,
   "topics": [
    "bloomberg-terminal",
    "finance",
@@ -1001,7 +1001,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 721,
+  "stars": 722,
   "topics": [
    "applied-microeconomics",
    "awesome-list",
