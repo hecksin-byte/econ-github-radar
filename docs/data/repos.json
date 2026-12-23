@@ -26,11 +26,11 @@
  },
  "Anagatam/conicfolio": {
   "created_at": "2026-11-23",
-  "description": "Certified decision intelligence API: predict with Krama, prove with Sankhya, decide with Parama across 18 industries.",
+  "description": "Certified decision intelligence API: forecast with Krama and optimize with Parama across 18 industries.",
   "first_seen": "2026-12-20",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-22",
   "queries": [
    "topic:econometrics"
   ],
@@ -65,7 +65,7 @@
    "topic:economics topic:dataset",
    "topic:open-data topic:economics"
   ],
-  "stars": 35,
+  "stars": 36,
   "topics": [
    "app-store",
    "csv",
@@ -200,7 +200,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 87,
+  "stars": 92,
   "topics": [
    "applepay",
    "coregold",
@@ -217,7 +217,7 @@
   "first_seen": "2026-12-06",
   "hidden": false,
   "language": "TypeScript",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-23",
   "queries": [
    "topic:open-data topic:economics"
   ],
@@ -249,11 +249,11 @@
   "first_seen": "2026-12-18",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-17",
+  "pushed_at": "2026-12-22",
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 15,
+  "stars": 16,
   "topics": [
    "antigravity-plugin",
    "claude-code-plugin",
@@ -323,7 +323,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 23,
+  "stars": 25,
   "topics": [
    "ai-agents",
    "claude-code",
@@ -558,6 +558,29 @@
   ],
   "url": "https://github.com/epge-classes/econometrics-fgv-2026"
  },
+ "jeffzyliu/dofile": {
+  "created_at": "2026-11-05",
+  "description": "Run Stata-syntax .do files without a Stata license: in your browser, on the command line, or from an AI agent over MCP. The browser editor needs no install and no account: the engine runs inside the page, on your own computer. Vendors OpenDTA, an open source reimplementation of Stata 14.",
+  "first_seen": "2026-12-23",
+  "hidden": false,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 29,
+  "topics": [
+   "claude-plugin",
+   "dofile",
+   "econometrics",
+   "mcp",
+   "mcp-server",
+   "python",
+   "stata",
+   "statistics"
+  ],
+  "url": "https://github.com/jeffzyliu/dofile"
+ },
  "jerrydzj/situation-aware-llm-twins": {
   "created_at": "2026-10-19",
   "description": "When do LLM digital twins beat supervised models on survey answers that move with external conditions? Preregistered first study: Llama 3.1 8B on the Michigan Surveys of Consumers.",
@@ -686,7 +709,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-22",
   "queries": [
    "topic:econometrics"
   ],
@@ -771,11 +794,11 @@
   "first_seen": "2026-12-20",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-22",
   "queries": [
    "topic:open-data topic:economics"
   ],
-  "stars": 13,
+  "stars": 14,
   "topics": [
    "countries",
    "country-comparison",
@@ -848,7 +871,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 167,
+  "stars": 170,
   "topics": [
    "bayesian-inference",
    "forecasting",
