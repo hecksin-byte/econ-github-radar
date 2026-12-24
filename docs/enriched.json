@@ -2712,6 +2712,23 @@
    "title_ko": "HISP 영향평가 사례 데이터",
    "type": "data"
   },
+  "https://sbadealcheck.com/acquisition-data": {
+   "at": "2026-12-24",
+   "by": "llm",
+   "desc_ko": "미국 중소기업청(SBA) 대출을 활용한 기업 인수 금융 데이터예요. 지역 경제 분석 자료로 소개돼 있어요.",
+   "fields": [
+    "finance",
+    "micro"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "data",
+   "src_hash": "5a8a4b1d6351a041",
+   "title_ko": "SBA 기업 인수 대출 데이터",
+   "type": "data"
+  },
   "https://sites.google.com/view/fumio-hayashis-hp/hayashi-econometrics": {
    "at": "2026-12-09",
    "by": "llm",
@@ -2922,6 +2939,23 @@
    "src_hash": "a4b2211bf9db45dc",
    "title_ko": "베이즈 계량경제학 방법 교재 자료",
    "type": "course"
+  },
+  "https://workinvirtual.com/research/remote-job-eligibility-index-2026": {
+   "at": "2026-12-24",
+   "by": "llm",
+   "desc_ko": "WorkinVirtual이 만든 2026년 원격근무 가능 일자리 지수예요. 노동시장과 채용 연구에 참고할 수 있어요.",
+   "fields": [
+    "micro",
+    "social"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "data",
+   "src_hash": "adb43a5e4c38f0fb",
+   "title_ko": "원격근무 가능 일자리 지수",
+   "type": "data"
   },
   "https://worldflows.org/data": {
    "at": "2026-12-16",
@@ -3304,19 +3338,20 @@
    "type": "tool"
   },
   "jeffzyliu/dofile": {
-   "at": "2026-12-23",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-24",
+   "by": "llm",
+   "desc_ko": "Stata 라이선스 없이 브라우저나 명령줄, MCP로 연결한 AI 에이전트에서 do 파일을 실행해요. Stata 14를 오픈소스로 다시 구현한 OpenDTA를 포함해요.",
    "fields": [
-    "econometrics"
+    "econometrics",
+    "ai"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "method",
+   "section": "ai",
    "src_hash": "0361386e69c1ca0f",
-   "title_ko": "",
+   "title_ko": "Stata 없이 do 파일 실행 도구",
    "type": "tool"
   },
   "jerrydzj/situation-aware-llm-twins": {
@@ -3764,6 +3799,23 @@
    "src_hash": "5c8b27eb361a90d2",
    "title_ko": "표적 학습 tlverse 핸드북",
    "type": "course"
+  },
+  "todda98/worldfin": {
+   "at": "2026-12-24",
+   "by": "llm",
+   "desc_ko": "DuckDB와 Parquet로 돌아가는 자체 호스팅 금융 터미널이에요. DCF 적정가치, Altman Z 점수, 미 의회 거래 내역, AI 분석 등을 제공한다고 소개해요.",
+   "fields": [
+    "finance",
+    "ai"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "투자용 도구지만, 기업 재무지표를 빠르게 살펴볼 때 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "ai",
+   "src_hash": "4cd13b27e62dcdd5",
+   "title_ko": "자체 호스팅 퀀트 금융 터미널",
+   "type": "tool"
   },
   "toddrjones/datasets": {
    "at": "2026-12-05",

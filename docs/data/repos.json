@@ -86,7 +86,7 @@
   "first_seen": "2026-12-04",
   "hidden": true,
   "language": "Python",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-23",
   "queries": [
    "economists in:name,description"
   ],
@@ -104,7 +104,7 @@
   "queries": [
    "economists in:name,description"
   ],
-  "stars": 192,
+  "stars": 252,
   "topics": [
    "ecommerce-frontend",
    "eviews",
@@ -200,7 +200,7 @@
   "queries": [
    "economics data in:name,description"
   ],
-  "stars": 92,
+  "stars": 93,
   "topics": [
    "applepay",
    "coregold",
@@ -249,7 +249,7 @@
   "first_seen": "2026-12-18",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-22",
+  "pushed_at": "2026-12-23",
   "queries": [
    "topic:econometrics"
   ],
@@ -568,7 +568,7 @@
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 29,
+  "stars": 48,
   "topics": [
    "claude-plugin",
    "dofile",
@@ -709,7 +709,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-22",
+  "pushed_at": "2026-12-23",
   "queries": [
    "topic:econometrics"
   ],
@@ -794,11 +794,11 @@
   "first_seen": "2026-12-20",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-22",
+  "pushed_at": "2026-12-23",
   "queries": [
    "topic:open-data topic:economics"
   ],
-  "stars": 14,
+  "stars": 15,
   "topics": [
    "countries",
    "country-comparison",
@@ -922,11 +922,11 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-20",
+  "pushed_at": "2026-12-23",
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 65,
+  "stars": 66,
   "topics": [
    "bloomberg-terminal",
    "finance",
@@ -1009,6 +1009,41 @@
   ],
   "url": "https://github.com/tatashbar/Economic-Modeling-Studio"
  },
+ "todda98/worldfin": {
+  "created_at": "2026-09-08",
+  "description": "Self-hosted quantitative financial terminal powered by DuckDB + Parquet — DCF fair value, Altman Z/Piotroski F/Beneish M, SMC, US Congress trades, UCITS FIRE Monte Carlo & Grounded BYOK AI Council.",
+  "first_seen": "2026-12-24",
+  "hidden": false,
+  "language": "HTML",
+  "pushed_at": "2026-12-23",
+  "queries": [
+   "topic:macroeconomics"
+  ],
+  "stars": 7,
+  "topics": [
+   "ai-agents",
+   "algotrading",
+   "bloomberg-alternative",
+   "byok",
+   "dcf-valuation",
+   "duckdb",
+   "etf",
+   "fastapi",
+   "finance",
+   "fire-calculator",
+   "macroeconomics",
+   "open-source",
+   "parquet",
+   "privacy",
+   "python",
+   "quantitative-finance",
+   "self-hosted",
+   "smart-money-concepts",
+   "stock-market",
+   "trading"
+  ],
+  "url": "https://github.com/todda98/worldfin"
+ },
  "toddrjones/datasets": {
   "created_at": "2026-10-09",
   "description": "Free datasets for economics and social science research: 150+ curated sources on crime, census, education, health, time use, sports, demography, labor economics, economic history, weather, crashes, and more.",
@@ -1024,7 +1059,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 722,
+  "stars": 724,
   "topics": [
    "applied-microeconomics",
    "awesome-list",

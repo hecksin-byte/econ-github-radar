@@ -239,6 +239,11 @@
     "section": "Behavioral & Company Proxies",
     "text": "Reboot Hub Listed Drone Prices"
    },
+   "https://sbadealcheck.com/acquisition-data": {
+    "first_seen": "2026-12-24",
+    "section": "Regional Economic Modeling Data",
+    "text": "SBA Deal Check Acquisition Lending Data"
+   },
    "https://site.manheim.com/en/services/consulting/used-vehicle-value-index.html": {
     "first_seen": "2026-12-04",
     "section": "Prices & Inflation",
@@ -258,6 +263,11 @@
     "first_seen": "2026-12-04",
     "section": "Prices & Inflation",
     "text": "Truflation US Aggregate Inflation"
+   },
+   "https://workinvirtual.com/research/remote-job-eligibility-index-2026": {
+    "first_seen": "2026-12-24",
+    "section": "Labor & Hiring",
+    "text": "WorkinVirtual Remote Job Eligibility Index"
    },
    "https://www.aar.org/data-center": {
     "first_seen": "2026-12-04",
@@ -666,7 +676,7 @@
     "text": "Zillow Data"
    }
   },
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-23",
   "stars": 5,
   "url": "https://github.com/JovaniPink/awesome-economic-data"
  },
@@ -1754,7 +1764,7 @@
    }
   },
   "pushed_at": "2026-12-21",
-  "stars": 21,
+  "stars": 20,
   "url": "https://github.com/awelist/awesome-economics"
  },
  "awesomedata/awesome-public-datasets": {
@@ -2432,8 +2442,8 @@
     "text": "ZnajdzNajem Polish Rental Price Index - Open dataset of long-term residential rental market [...]"
    }
   },
-  "pushed_at": "2026-12-22",
-  "stars": 81142,
+  "pushed_at": "2026-12-23",
+  "stars": 81161,
   "url": "https://github.com/awesomedata/awesome-public-datasets"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
@@ -2880,7 +2890,7 @@
    }
   },
   "pushed_at": "2026-12-21",
-  "stars": 5678,
+  "stars": 5684,
   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"
  },
  "brycewang-stanford/Awesome-Journal-Skills": {
@@ -3071,7 +3081,7 @@
    }
   },
   "pushed_at": "2026-12-02",
-  "stars": 1600,
+  "stars": 1605,
   "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
@@ -7030,7 +7040,7 @@
    }
   },
   "pushed_at": "2026-11-07",
-  "stars": 763,
+  "stars": 767,
   "url": "https://github.com/hanlulong/awesome-ai-for-economists"
  },
  "toddrjones/datasets": {
@@ -8200,7 +8210,7 @@
    }
   },
   "pushed_at": "2026-12-16",
-  "stars": 722,
+  "stars": 724,
   "url": "https://github.com/toddrjones/datasets"
  }
 }
