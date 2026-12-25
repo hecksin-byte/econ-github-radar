@@ -2442,8 +2442,8 @@
     "text": "ZnajdzNajem Polish Rental Price Index - Open dataset of long-term residential rental market [...]"
    }
   },
-  "pushed_at": "2026-12-23",
-  "stars": 81161,
+  "pushed_at": "2026-12-24",
+  "stars": 81177,
   "url": "https://github.com/awesomedata/awesome-public-datasets"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
@@ -2454,6 +2454,21 @@
     "first_seen": "2026-12-04",
     "section": "",
     "text": ""
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh": {
+    "first_seen": "2026-12-25",
+    "section": "摘要",
+    "text": "《用 AI 智能体做因果推断》"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/33-directing-agents.html": {
+    "first_seen": "2026-12-25",
+    "section": "摘要",
+    "text": "给智能体写任务简报、检查它实际跑了什么"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/34-crews-evaluation.html#sec-zh-crew-agents": {
+    "first_seen": "2026-12-25",
+    "section": "摘要",
+    "text": "测试了三个模型"
    },
    "https://copaper.ai": {
     "first_seen": "2026-12-04",
@@ -2889,8 +2904,8 @@
     "text": ""
    }
   },
-  "pushed_at": "2026-12-21",
-  "stars": 5684,
+  "pushed_at": "2026-12-24",
+  "stars": 5690,
   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"
  },
  "brycewang-stanford/Awesome-Journal-Skills": {
@@ -3081,7 +3096,7 @@
    }
   },
   "pushed_at": "2026-12-02",
-  "stars": 1605,
+  "stars": 1608,
   "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
@@ -3177,6 +3192,11 @@
     "first_seen": "2026-12-08",
     "section": "金融计量经济学",
     "text": "*Financial Risk Modelling and Portfolio Optimisation with R*"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh": {
+    "first_seen": "2026-12-25",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "《用 AI 智能体做因果推断》"
    },
    "https://cameron.econ.ucdavis.edu/aed/aedRprograms.html": {
     "first_seen": "2026-12-08",
@@ -4236,7 +4256,7 @@
     "text": "*Applied Econometrics with R*"
    }
   },
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-24",
   "stars": 16,
   "url": "https://github.com/brycewang-stanford/awesome-econometric-books-with-code"
  },
@@ -7040,7 +7060,7 @@
    }
   },
   "pushed_at": "2026-11-07",
-  "stars": 767,
+  "stars": 769,
   "url": "https://github.com/hanlulong/awesome-ai-for-economists"
  },
  "toddrjones/datasets": {
@@ -8210,7 +8230,7 @@
    }
   },
   "pushed_at": "2026-12-16",
-  "stars": 724,
+  "stars": 726,
   "url": "https://github.com/toddrjones/datasets"
  }
 }

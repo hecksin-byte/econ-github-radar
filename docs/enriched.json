@@ -133,6 +133,22 @@
    "title_ko": "주제별 공개 데이터셋 모음",
    "type": "list"
   },
+  "bashar-al-agha/arwad": {
+   "at": "2026-12-25",
+   "by": "llm",
+   "desc_ko": "패널 자료, 시계열, GARCH, 메타분석, DEA 등을 네이티브 코드로 돌리는 오픈소스 통계 도구예요. 결론이 유지되는지 점검하는 기능을 소개해요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "ddcf9d8c51daef3a",
+   "title_ko": "컴파일되는 R 계열 통계 도구",
+   "type": "tool"
+  },
   "besmarter/bstapp": {
    "at": "2026-12-09",
    "by": "llm",
@@ -1893,6 +1909,55 @@
    "src_hash": "0b0d1bc6ff802861",
    "title_ko": "R 금융 리스크·포트폴리오 최적화",
    "type": "tool"
+  },
+  "https://brycewang-stanford.github.io/statspai-book/zh": {
+   "at": "2026-12-25",
+   "by": "llm",
+   "desc_ko": "AI 에이전트를 활용해 인과추론 분석을 하는 방법을 다룬 중국어 온라인 책이에요.",
+   "fields": [
+    "ai",
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "ai",
+   "src_hash": "3f72acf4ecd5ce4d",
+   "title_ko": "AI 에이전트로 하는 인과추론 교재",
+   "type": "course"
+  },
+  "https://brycewang-stanford.github.io/statspai-book/zh/33-directing-agents.html": {
+   "at": "2026-12-25",
+   "by": "llm",
+   "desc_ko": "에이전트에게 과제 브리핑을 쓰고 실제로 무엇을 실행했는지 확인하는 방법을 다룬 중국어 교재 장이에요.",
+   "fields": [
+    "ai"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 내용은 적지만, 실증분석 에이전트 관리에 참고할 수 있어요.",
+   "relevance": "support",
+   "section": "ai",
+   "src_hash": "b6f6b6f4ec7b7d5e",
+   "title_ko": "에이전트 작업 지시와 실행 점검",
+   "type": "course"
+  },
+  "https://brycewang-stanford.github.io/statspai-book/zh/34-crews-evaluation.html#sec-zh-crew-agents": {
+   "at": "2026-12-25",
+   "by": "llm",
+   "desc_ko": "여러 에이전트로 꾸린 팀에서 모델 3개를 시험해 본 결과를 다룬 중국어 교재 절이에요.",
+   "fields": [
+    "ai"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 전용은 아니지만, 분석용 모델을 고를 때 참고할 수 있어요.",
+   "relevance": "support",
+   "section": "ai",
+   "src_hash": "05a9d3fa3112c625",
+   "title_ko": "에이전트 팀의 모델 3개 비교 평가",
+   "type": "reading"
   },
   "https://cameron.econ.ucdavis.edu/aed/aedRprograms.html": {
    "at": "2026-12-08",

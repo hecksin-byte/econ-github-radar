@@ -34,7 +34,7 @@
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 7,
+  "stars": 8,
   "topics": [
    "conformal-prediction",
    "convex-optimization",
@@ -65,7 +65,7 @@
    "topic:economics topic:dataset",
    "topic:open-data topic:economics"
   ],
-  "stars": 36,
+  "stars": 37,
   "topics": [
    "app-store",
    "csv",
@@ -100,11 +100,11 @@
   "first_seen": "2026-12-16",
   "hidden": false,
   "language": "Rust",
-  "pushed_at": "2026-12-17",
+  "pushed_at": "2026-12-24",
   "queries": [
    "economists in:name,description"
   ],
-  "stars": 252,
+  "stars": 368,
   "topics": [
    "ecommerce-frontend",
    "eviews",
@@ -217,11 +217,11 @@
   "first_seen": "2026-12-06",
   "hidden": false,
   "language": "TypeScript",
-  "pushed_at": "2026-12-23",
+  "pushed_at": "2026-12-24",
   "queries": [
    "topic:open-data topic:economics"
   ],
-  "stars": 20,
+  "stars": 21,
   "topics": [
    "chatgpt",
    "claude",
@@ -249,7 +249,7 @@
   "first_seen": "2026-12-18",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-23",
+  "pushed_at": "2026-12-24",
   "queries": [
    "topic:econometrics"
   ],
@@ -397,6 +397,37 @@
   ],
   "url": "https://github.com/autorekt/autorekt"
  },
+ "bashar-al-agha/arwad": {
+  "created_at": "2026-10-24",
+  "description": "Arwad: R, compiled. Open-source statistics for researchers: panel data, time series, GARCH, meta-analysis, DEA and PLS-SEM as native code, with a check of whether the conclusion holds.",
+  "first_seen": "2026-12-25",
+  "hidden": false,
+  "language": "R",
+  "pushed_at": "2026-12-24",
+  "queries": [
+   "topic:econometrics"
+  ],
+  "stars": 8,
+  "topics": [
+   "bootstrap",
+   "compiler",
+   "data-envelopment-analysis",
+   "econometrics",
+   "garch",
+   "goose-lang",
+   "meta-analysis",
+   "panel-data",
+   "pls-sem",
+   "programming-language",
+   "r",
+   "r-package",
+   "research-software",
+   "statistical-computing",
+   "statistics",
+   "time-series"
+  ],
+  "url": "https://github.com/bashar-al-agha/arwad"
+ },
  "brokeexee/orb": {
   "created_at": "2026-12-04",
   "description": "The new monetary system in development $∅: GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump",
@@ -426,7 +457,7 @@
   "first_seen": "2026-12-05",
   "hidden": false,
   "language": "Jupyter Notebook",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-24",
   "queries": [
    "topic:econometrics"
   ],
@@ -564,11 +595,11 @@
   "first_seen": "2026-12-23",
   "hidden": false,
   "language": "TypeScript",
-  "pushed_at": "2026-12-17",
+  "pushed_at": "2026-12-24",
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 48,
+  "stars": 51,
   "topics": [
    "claude-plugin",
    "dofile",
@@ -709,7 +740,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-23",
+  "pushed_at": "2026-12-24",
   "queries": [
    "topic:econometrics"
   ],
@@ -871,7 +902,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 170,
+  "stars": 174,
   "topics": [
    "bayesian-inference",
    "forecasting",
@@ -1015,11 +1046,11 @@
   "first_seen": "2026-12-24",
   "hidden": false,
   "language": "HTML",
-  "pushed_at": "2026-12-23",
+  "pushed_at": "2026-12-24",
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 7,
+  "stars": 12,
   "topics": [
    "ai-agents",
    "algotrading",
@@ -1059,7 +1090,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 724,
+  "stars": 726,
   "topics": [
    "applied-microeconomics",
    "awesome-list",
