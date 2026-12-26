@@ -677,7 +677,7 @@
    }
   },
   "pushed_at": "2026-12-23",
-  "stars": 5,
+  "stars": 6,
   "url": "https://github.com/JovaniPink/awesome-economic-data"
  },
  "ajtgjmdjp/awesome-japan-finance-data": {
@@ -966,7 +966,7 @@
    }
   },
   "pushed_at": "2026-11-29",
-  "stars": 23,
+  "stars": 24,
   "url": "https://github.com/ajtgjmdjp/awesome-japan-finance-data"
  },
  "antontarasenko/awesome-economics": {
@@ -2442,8 +2442,8 @@
     "text": "ZnajdzNajem Polish Rental Price Index - Open dataset of long-term residential rental market [...]"
    }
   },
-  "pushed_at": "2026-12-24",
-  "stars": 81177,
+  "pushed_at": "2026-12-25",
+  "stars": 81192,
   "url": "https://github.com/awesomedata/awesome-public-datasets"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
@@ -2904,8 +2904,8 @@
     "text": ""
    }
   },
-  "pushed_at": "2026-12-24",
-  "stars": 5690,
+  "pushed_at": "2026-12-25",
+  "stars": 5695,
   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"
  },
  "brycewang-stanford/Awesome-Journal-Skills": {
@@ -3096,7 +3096,7 @@
    }
   },
   "pushed_at": "2026-12-02",
-  "stars": 1608,
+  "stars": 1611,
   "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
@@ -3197,6 +3197,96 @@
     "first_seen": "2026-12-25",
     "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
     "text": "《用 AI 智能体做因果推断》"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/04-potential-outcomes.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 4 章"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/05-randomized-experiments.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 5 章"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/07-cluster-block-power.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 7 章"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/11-causal-graphs.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 11 章"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/12-bias.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 12 章"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/15-propensity-score.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 15 章"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/16-doubly-robust.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 16 章"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/17-double-ml.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 17 章"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/18-heterogeneous-effects.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 18 章"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/20-instrumental-variables.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 20 章"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/21-regression-discontinuity.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 21 章"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/22-panel-data.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 22 章"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/23-difference-in-differences.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 23 章"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/24-staggered-did.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 24 章"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/25-synthetic-control.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 25 章"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/26-g-methods.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 26 章"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/27-survival.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 27 章"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh/28-mediation.html": {
+    "first_seen": "2026-12-26",
+    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
+    "text": "第 28 章"
    },
    "https://cameron.econ.ucdavis.edu/aed/aedRprograms.html": {
     "first_seen": "2026-12-08",
@@ -4256,7 +4346,7 @@
     "text": "*Applied Econometrics with R*"
    }
   },
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-26",
   "stars": 16,
   "url": "https://github.com/brycewang-stanford/awesome-econometric-books-with-code"
  },
@@ -5390,7 +5480,7 @@
    }
   },
   "pushed_at": "2026-12-21",
-  "stars": 1328,
+  "stars": 1327,
   "url": "https://github.com/handsome-rich/Awesome-Auto-Research-Tools"
  },
  "hanlulong/awesome-ai-for-economists": {
@@ -5422,6 +5512,11 @@
     "section": "Autonomous Research Agents",
     "text": "Project APE"
    },
+   "https://arxiv.org/abs/2404.00806": {
+    "first_seen": "2026-12-26",
+    "section": "Economics of AI",
+    "text": "Algorithmic Collusion by Large Language Models"
+   },
    "https://assistant.posit.co": {
     "first_seen": "2026-12-04",
     "section": "Coding Tools for Economists",
@@ -5429,11 +5524,12 @@
    },
    "https://asta.allen.ai": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Paper Search and Literature Reports",
     "text": "Asta"
    },
    "https://atlasti.com": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "Survey and Qualitative Research",
     "text": "ATLAS.ti"
    },
@@ -5442,14 +5538,24 @@
     "section": "Community",
     "text": "Autonomous Econ"
    },
+   "https://bank-of-england.github.io/opera-eco": {
+    "first_seen": "2026-12-26",
+    "section": "Forecasting and Nowcasting",
+    "text": "OPERA"
+   },
    "https://bcallaway11.github.io/did": {
     "first_seen": "2026-12-04",
     "section": "Difference-in-Differences and Synthetic Control",
     "text": "did"
    },
+   "https://bfidatastudio.org/project/local-economies-global-perspective-illuminating-subnational-gdp-worldwide": {
+    "first_seen": "2026-12-26",
+    "section": "Spatial, Satellite and Alternative Data",
+    "text": "Local GDP Estimates Around the World"
+   },
    "https://budgetlab.yale.edu/research/tracking-impact-ai-labor-market": {
     "first_seen": "2026-12-04",
-    "section": "AI Adoption and Exposure Trackers",
+    "section": "Adoption and Impact Trackers",
     "text": "Yale Budget Lab AI Tracker"
    },
    "https://causalinf.substack.com": {
@@ -5464,27 +5570,27 @@
    },
    "https://chatgpt.com": {
     "first_seen": "2026-12-04",
-    "section": "Appendix: General-Purpose AI",
+    "section": "Assistants and Coding Agents",
     "text": "ChatGPT"
    },
    "https://claude.ai": {
     "first_seen": "2026-12-04",
-    "section": "Appendix: General-Purpose AI",
+    "section": "Assistants and Coding Agents",
     "text": "Claude"
    },
    "https://claudeblattman.com": {
     "first_seen": "2026-12-04",
-    "section": "Courses, Guides and Tutorials",
+    "section": "Guides to Using AI in Research",
     "text": "Claude Blattman"
    },
    "https://code.claude.com/docs": {
     "first_seen": "2026-12-04",
-    "section": "Appendix: General-Purpose AI",
+    "section": "Assistants and Coding Agents",
     "text": "Claude Code"
    },
    "https://consensus.app": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Paper Search and Literature Reports",
     "text": "Consensus"
    },
    "https://crawlee.dev": {
@@ -5494,8 +5600,14 @@
    },
    "https://cursor.com": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "Appendix: General-Purpose AI",
     "text": "Cursor"
+   },
+   "https://data.imf.org/en/datasets/IMF:WP_GFA/IMF:GFA": {
+    "first_seen": "2026-12-26",
+    "section": "Economic Data Sources",
+    "text": "Global Fiscal Actions Dataset"
    },
    "https://data.un.org": {
     "first_seen": "2026-12-04",
@@ -5519,12 +5631,12 @@
    },
    "https://digitaleconomy.stanford.edu/about/education/the-economics-of-transformative-ai": {
     "first_seen": "2026-12-04",
-    "section": "Courses, Guides and Tutorials",
+    "section": "Courses on Machine Learning and the Economics of AI",
     "text": "Economics of Transformative AI"
    },
    "https://digitaleconomy.stanford.edu/project/indicators": {
     "first_seen": "2026-12-04",
-    "section": "AI Adoption and Exposure Trackers",
+    "section": "Adoption and Impact Trackers",
     "text": "AI Economic Indicators"
    },
    "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence": {
@@ -5532,20 +5644,50 @@
     "section": "Economics of AI",
     "text": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence"
    },
+   "https://dime-worldbank.github.io/ai-research-training": {
+    "first_seen": "2026-12-26",
+    "section": "Guides to Using AI in Research",
+    "text": "DECDI AI for Research"
+   },
+   "https://docs.datacommons.org/mcp": {
+    "first_seen": "2026-12-26",
+    "section": "MCP Servers for Economic Data",
+    "text": "Data Commons MCP Server"
+   },
    "https://docs.doubleml.org": {
     "first_seen": "2026-12-04",
     "section": "Core Libraries",
     "text": "DoubleML"
    },
+   "https://docs.mistral.ai/studio/document-processing": {
+    "first_seen": "2026-12-26",
+    "section": "Document Processing and OCR",
+    "text": "Mistral OCR"
+   },
    "https://docs.posit.co/ide/user/ide/guide/tools/copilot.html": {
     "first_seen": "2026-12-04",
-    "section": "Appendix: General-Purpose AI",
+    "section": "Assistants and Coding Agents",
     "text": "RStudio"
+   },
+   "https://doi.org/10.1016/j.eeh.2026.101790": {
+    "first_seen": "2026-12-26",
+    "section": "Using AI in Economic Research",
+    "text": "A Practitioner's Guide to Using Large Language Models and Generative AI in Economic History"
    },
    "https://doi.org/10.1016/j.jeconom.2024.105945": {
     "first_seen": "2026-12-04",
     "section": "Using AI in Economic Research",
     "text": "Machine Learning Who to Nudge: Causal vs Predictive Targeting in a Field Experiment on Student Financial Aid Renewal"
+   },
+   "https://doi.org/10.1038/s41586-026-10742-x": {
+    "first_seen": "2026-12-26",
+    "section": "Using AI in Economic Research",
+    "text": "Large Language Models Can Predict the Results of Social Science Experiments"
+   },
+   "https://doi.org/10.1073/pnas.2606460123": {
+    "first_seen": "2026-12-26",
+    "section": "Survey and Qualitative Research",
+    "text": "PNAS study"
    },
    "https://doi.org/10.1086/718327": {
     "first_seen": "2026-12-04",
@@ -5562,6 +5704,11 @@
     "section": "Economics of AI",
     "text": "GPTs Are GPTs: Labor Market Impact Potential of LLMs"
    },
+   "https://doi.org/10.1145/3769433": {
+    "first_seen": "2026-12-26",
+    "section": "Economics of AI",
+    "text": "A Research Agenda for the Economics of Transformative AI"
+   },
    "https://doi.org/10.1146/annurev-economics-080217-053433": {
     "first_seen": "2026-12-04",
     "section": "Using AI in Economic Research",
@@ -5577,24 +5724,40 @@
     "section": "Economics of AI",
     "text": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality"
    },
+   "https://doi.org/10.7551/mitpress/15248.001.0001": {
+    "first_seen": "2026-12-26",
+    "section": "Books",
+    "text": "The Microeconomics of Artificial Intelligence"
+   },
    "https://econdl.github.io": {
     "first_seen": "2026-12-04",
-    "section": "Courses, Guides and Tutorials",
+    "section": "Courses on Machine Learning and the Economics of AI",
     "text": "EconDL"
+   },
+   "https://economics.mit.edu/people/faculty/isaiah-andrews/notes": {
+    "first_seen": "2026-12-26",
+    "section": "Guides to Using AI in Research",
+    "text": "A Note for PhD Students About AI"
+   },
+   "https://economy.ai.google/atlas": {
+    "first_seen": "2026-12-26",
+    "section": "Adoption and Impact Trackers",
+    "text": "Google AI & Economy ATLAS"
    },
    "https://edisonscientific.com": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "Autonomous Research Agents",
     "text": "Kosmos"
    },
    "https://elicit.com": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Systematic Reviews and Meta-Analysis",
     "text": "Elicit"
    },
    "https://ellmer.tidyverse.org": {
     "first_seen": "2026-12-04",
-    "section": "AI Agent Frameworks",
+    "section": "Coding Tools for Economists",
     "text": "ellmer"
    },
    "https://empiricrafting.substack.com": {
@@ -5602,10 +5765,20 @@
     "section": "Community",
     "text": "Justified Posteriors"
    },
+   "https://epoch.ai/data": {
+    "first_seen": "2026-12-26",
+    "section": "Adoption and Impact Trackers",
+    "text": "Epoch AI Data"
+   },
    "https://euromod-web.jrc.ec.europa.eu": {
     "first_seen": "2026-12-04",
     "section": "Policy and Evidence Synthesis",
     "text": "EUROMOD"
+   },
+   "https://evds3.tcmb.gov.tr/igmevdsms-dis/documents/showDocument?docId=28": {
+    "first_seen": "2026-12-26",
+    "section": "MCP Servers for Economic Data",
+    "text": "EVDS-MCP"
    },
    "https://franklythecounterfactual.substack.com": {
     "first_seen": "2026-12-04",
@@ -5614,6 +5787,12 @@
    },
    "https://fred.stlouisfed.org/docs/api/fred": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
+    "section": "Economic Data Sources",
+    "text": "FRED API v2"
+   },
+   "https://fred.stlouisfed.org/docs/api/fred/v2/index.html": {
+    "first_seen": "2026-12-26",
     "section": "Economic Data Sources",
     "text": "FRED API v2"
    },
@@ -5624,27 +5803,29 @@
    },
    "https://fxmacrodata.com": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "Economic Data Sources",
     "text": "FXMacroData"
    },
    "https://gabors-data-analysis.com/ai-course": {
     "first_seen": "2026-12-04",
-    "section": "Courses, Guides and Tutorials",
+    "section": "Guides to Using AI in Research",
     "text": "Data Analysis with AI"
    },
    "https://gemini.google.com": {
     "first_seen": "2026-12-04",
-    "section": "Appendix: General-Purpose AI",
+    "section": "Assistants and Coding Agents",
     "text": "Gemini"
    },
    "https://genaiforecon.substack.com": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "Community",
     "text": "genaiforecon"
    },
    "https://github.com/54yyyu/zotero-mcp": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Reading and Zotero Tools",
     "text": "Zotero MCP"
    },
    "https://github.com/AI4Finance-Foundation/FinGPT": {
@@ -5659,7 +5840,7 @@
    },
    "https://github.com/AIOE-Data/AIOE": {
     "first_seen": "2026-12-04",
-    "section": "AI Adoption and Exposure Trackers",
+    "section": "Occupation and Industry Exposure Measures",
     "text": "AIOE"
    },
    "https://github.com/Axelrod-Python/Axelrod": {
@@ -5667,10 +5848,20 @@
     "section": "Game Theory and Mechanism Design",
     "text": "Axelrod"
    },
+   "https://github.com/Credible-Answers/did_multiplegt_dyn": {
+    "first_seen": "2026-12-26",
+    "section": "Difference-in-Differences and Synthetic Control",
+    "text": "did_multiplegt_dyn"
+   },
    "https://github.com/DataDog/toto": {
     "first_seen": "2026-12-04",
-    "section": "Forecasting and Nowcasting",
+    "section": "Time-Series Foundation Models",
     "text": "Toto"
+   },
+   "https://github.com/DjoFE2021/Point-In-Time-LLM": {
+    "first_seen": "2026-12-26",
+    "section": "NLP and Text as Data",
+    "text": "Point-In-Time-LLM"
    },
    "https://github.com/EconSolider/dynare-copilot": {
     "first_seen": "2026-12-04",
@@ -5679,7 +5870,7 @@
    },
    "https://github.com/Future-House/paper-qa": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Reading and Zotero Tools",
     "text": "PaperQA2"
    },
    "https://github.com/Hylouis233/bibverify": {
@@ -5692,6 +5883,11 @@
     "section": "Agent Skills for Economists",
     "text": "Academic Research Skills"
    },
+   "https://github.com/Ingar30/reviewer": {
+    "first_seen": "2026-12-26",
+    "section": "Academic Writing and LaTeX",
+    "text": "Reviewer"
+   },
    "https://github.com/K-Dense-AI/scientific-agent-skills": {
     "first_seen": "2026-12-04",
     "section": "Agent Skills for Economists",
@@ -5702,6 +5898,11 @@
     "section": "LLM and Foundation-Model Causal Tools",
     "text": "Causal-Copilot"
    },
+   "https://github.com/Mcp-Brasil/mcp-brasil": {
+    "first_seen": "2026-12-26",
+    "section": "MCP Servers for Economic Data",
+    "text": "mcp-brasil"
+   },
    "https://github.com/Moritz-Pfeifer/CentralBankRoBERTa": {
     "first_seen": "2026-12-04",
     "section": "NLP and Text as Data",
@@ -5709,7 +5910,7 @@
    },
    "https://github.com/NX-AI/tirex-2": {
     "first_seen": "2026-12-04",
-    "section": "Forecasting and Nowcasting",
+    "section": "Time-Series Foundation Models",
     "text": "TiRex-2"
    },
    "https://github.com/Nixtla/neuralforecast": {
@@ -5719,7 +5920,7 @@
    },
    "https://github.com/Nixtla/nixtla": {
     "first_seen": "2026-12-04",
-    "section": "Forecasting and Nowcasting",
+    "section": "Time-Series Foundation Models",
     "text": "TimeGPT"
    },
    "https://github.com/Nixtla/statsforecast": {
@@ -5744,8 +5945,13 @@
    },
    "https://github.com/PriorLabs/tabpfn-time-series": {
     "first_seen": "2026-12-04",
-    "section": "Forecasting and Nowcasting",
+    "section": "Time-Series Foundation Models",
     "text": "tabpfn-time-series"
+   },
+   "https://github.com/QuantEcon/QuantEcon.py": {
+    "first_seen": "2026-12-26",
+    "section": "DSGE and Structural Models",
+    "text": "QuantEcon.py"
    },
    "https://github.com/SUFE-AIFLM-Lab/Fin-R1": {
     "first_seen": "2026-12-04",
@@ -5764,7 +5970,7 @@
    },
    "https://github.com/SalesforceAIResearch/uni2ts": {
     "first_seen": "2026-12-04",
-    "section": "Forecasting and Nowcasting",
+    "section": "Time-Series Foundation Models",
     "text": "Moirai (uni2ts)"
    },
    "https://github.com/Sanofi-Public/CImpact": {
@@ -5792,6 +5998,11 @@
     "section": "Finance-Specific AI",
     "text": "TradingAgents"
    },
+   "https://github.com/aTrainTranscription/aTrain": {
+    "first_seen": "2026-12-26",
+    "section": "Survey and Qualitative Research",
+    "text": "aTrain"
+   },
    "https://github.com/aahrens1/ddml": {
     "first_seen": "2026-12-04",
     "section": "Core Libraries",
@@ -5804,7 +6015,7 @@
    },
    "https://github.com/agno-agi/agno": {
     "first_seen": "2026-12-04",
-    "section": "AI Agent Frameworks",
+    "section": "Agent Frameworks",
     "text": "Agno"
    },
    "https://github.com/allenai/olmocr": {
@@ -5814,16 +6025,17 @@
    },
    "https://github.com/amazon-science/chronos-forecasting": {
     "first_seen": "2026-12-04",
-    "section": "Forecasting and Nowcasting",
+    "section": "Time-Series Foundation Models",
     "text": "Chronos"
    },
    "https://github.com/anomalyco/opencode": {
     "first_seen": "2026-12-04",
-    "section": "Appendix: General-Purpose AI",
+    "section": "Assistants and Coding Agents",
     "text": "OpenCode"
    },
    "https://github.com/anshumax/world_bank_mcp_server": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "MCP Servers for Economic Data",
     "text": "World Bank MCP Server"
    },
@@ -5839,7 +6051,7 @@
    },
    "https://github.com/asreview/asreview": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Systematic Reviews and Meta-Analysis",
     "text": "ASReview"
    },
    "https://github.com/assafelovic/gpt-researcher": {
@@ -5862,6 +6074,11 @@
     "section": "Difference-in-Differences and Synthetic Control",
     "text": "differences"
    },
+   "https://github.com/bis-med-it/marco-BIS": {
+    "first_seen": "2026-12-26",
+    "section": "Agent Skills for Economists",
+    "text": "MaRCo@BIS"
+   },
    "https://github.com/breezedeus/Pix2Text": {
     "first_seen": "2026-12-04",
     "section": "Document Processing and OCR",
@@ -5871,6 +6088,11 @@
     "first_seen": "2026-12-04",
     "section": "Agent Skills for Economists",
     "text": "Awesome Journal Skills"
+   },
+   "https://github.com/brycewang-stanford/StatsPAI": {
+    "first_seen": "2026-12-26",
+    "section": "Core Libraries",
+    "text": "StatsPAI"
    },
    "https://github.com/bytedance/CausalMatch": {
     "first_seen": "2026-12-04",
@@ -5884,6 +6106,7 @@
    },
    "https://github.com/c-cf/imf-data-mcp": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "MCP Servers for Economic Data",
     "text": "IMF Data MCP Server"
    },
@@ -5909,12 +6132,12 @@
    },
    "https://github.com/cline/cline": {
     "first_seen": "2026-12-04",
-    "section": "Appendix: General-Purpose AI",
+    "section": "Assistants and Coding Agents",
     "text": "Cline"
    },
    "https://github.com/crewAIInc/crewAI": {
     "first_seen": "2026-12-04",
-    "section": "AI Agent Frameworks",
+    "section": "Agent Frameworks",
     "text": "CrewAI"
    },
    "https://github.com/cyanheads/eurostat-mcp-server": {
@@ -5922,10 +6145,20 @@
     "section": "MCP Servers for Economic Data",
     "text": "Eurostat MCP Server"
    },
+   "https://github.com/cyanheads/imf-mcp-server": {
+    "first_seen": "2026-12-26",
+    "section": "MCP Servers for Economic Data",
+    "text": "IMF MCP Server"
+   },
    "https://github.com/cyanheads/un-comtrade-mcp-server": {
     "first_seen": "2026-12-04",
     "section": "MCP Servers for Economic Data",
     "text": "UN Comtrade MCP Server"
+   },
+   "https://github.com/cyanheads/worldbank-mcp-server": {
+    "first_seen": "2026-12-26",
+    "section": "MCP Servers for Economic Data",
+    "text": "World Bank MCP Server"
    },
    "https://github.com/daniel3303/Equibles": {
     "first_seen": "2026-12-04",
@@ -5934,8 +6167,14 @@
    },
    "https://github.com/datacommonsorg/agent-toolkit": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "MCP Servers for Economic Data",
     "text": "Data Commons MCP Server"
+   },
+   "https://github.com/datagouv/datagouv-mcp": {
+    "first_seen": "2026-12-26",
+    "section": "MCP Servers for Economic Data",
+    "text": "data.gouv.fr MCP Server"
    },
    "https://github.com/datalab-to/chandra": {
     "first_seen": "2026-12-04",
@@ -5959,6 +6198,7 @@
    },
    "https://github.com/deepseek-ai/DeepSeek-OCR": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "Document Processing and OCR",
     "text": "DeepSeek-OCR"
    },
@@ -5987,6 +6227,11 @@
     "section": "Agent Skills for Economists",
     "text": "Stata Skill"
    },
+   "https://github.com/es-ine/mcp": {
+    "first_seen": "2026-12-26",
+    "section": "MCP Servers for Economic Data",
+    "text": "INE MCP"
+   },
    "https://github.com/expectedparrot/edsl": {
     "first_seen": "2026-12-04",
     "section": "Survey and Qualitative Research",
@@ -5994,7 +6239,7 @@
    },
    "https://github.com/features/copilot": {
     "first_seen": "2026-12-04",
-    "section": "Appendix: General-Purpose AI",
+    "section": "Assistants and Coding Agents",
     "text": "GitHub Copilot"
    },
    "https://github.com/friedrichgeiecke/interviews": {
@@ -6019,12 +6264,12 @@
    },
    "https://github.com/google-research/timesfm": {
     "first_seen": "2026-12-04",
-    "section": "Forecasting and Nowcasting",
+    "section": "Time-Series Foundation Models",
     "text": "TimesFM"
    },
    "https://github.com/google/adk-python": {
     "first_seen": "2026-12-04",
-    "section": "AI Agent Frameworks",
+    "section": "Agent Frameworks",
     "text": "Google ADK"
    },
    "https://github.com/grf-labs/grf": {
@@ -6090,12 +6335,12 @@
    },
    "https://github.com/hiring-lab/ai-tracker": {
     "first_seen": "2026-12-04",
-    "section": "AI Adoption and Exposure Trackers",
+    "section": "Adoption and Impact Trackers",
     "text": "Indeed Hiring Lab AI Tracker"
    },
    "https://github.com/huggingface/smolagents": {
     "first_seen": "2026-12-04",
-    "section": "AI Agent Frameworks",
+    "section": "Agent Frameworks",
     "text": "smolagents"
    },
    "https://github.com/igerber/diff-diff": {
@@ -6107,6 +6352,11 @@
     "first_seen": "2026-12-04",
     "section": "MCP Servers for Economic Data",
     "text": "OECD MCP Server"
+   },
+   "https://github.com/jeffgortmaker/pyblp": {
+    "first_seen": "2026-12-26",
+    "section": "DSGE and Structural Models",
+    "text": "PyBLP"
    },
    "https://github.com/jessegrabowski/gEconpy": {
     "first_seen": "2026-12-04",
@@ -6130,7 +6380,7 @@
    },
    "https://github.com/langchain-ai/langgraph": {
     "first_seen": "2026-12-04",
-    "section": "AI Agent Frameworks",
+    "section": "Agent Frameworks",
     "text": "LangGraph"
    },
    "https://github.com/marimo-team/marimo": {
@@ -6165,13 +6415,18 @@
    },
    "https://github.com/microsoft/agent-framework": {
     "first_seen": "2026-12-04",
-    "section": "AI Agent Frameworks",
+    "section": "Agent Frameworks",
     "text": "Microsoft Agent Framework"
+   },
+   "https://github.com/microsoft/ai-diffusion-report": {
+    "first_seen": "2026-12-26",
+    "section": "Adoption and Impact Trackers",
+    "text": "data on GitHub"
    },
    "https://github.com/microsoft/data-formulator": {
     "first_seen": "2026-12-04",
     "section": "AI Data Analysis Platforms",
-    "text": "Microsoft Data Formulator"
+    "text": "Data Formulator"
    },
    "https://github.com/microsoft/multi-agent-marketplace": {
     "first_seen": "2026-12-04",
@@ -6180,13 +6435,18 @@
    },
    "https://github.com/microsoft/working-with-ai": {
     "first_seen": "2026-12-04",
-    "section": "AI Adoption and Exposure Trackers",
+    "section": "Occupation and Industry Exposure Measures",
     "text": "Working with AI"
    },
    "https://github.com/mostly-ai/mostlyai": {
     "first_seen": "2026-12-04",
     "section": "Synthetic Data",
     "text": "MOSTLY AI"
+   },
+   "https://github.com/narunraman/STEER": {
+    "first_seen": "2026-12-26",
+    "section": "Benchmarks and Evaluation",
+    "text": "STEER"
    },
    "https://github.com/nso-india/esankhyiki-mcp": {
     "first_seen": "2026-12-04",
@@ -6200,12 +6460,12 @@
    },
    "https://github.com/openai/GPTs-are-GPTs": {
     "first_seen": "2026-12-04",
-    "section": "AI Adoption and Exposure Trackers",
+    "section": "Occupation and Industry Exposure Measures",
     "text": "GPTs are GPTs"
    },
    "https://github.com/openai/openai-agents-python": {
     "first_seen": "2026-12-04",
-    "section": "AI Agent Frameworks",
+    "section": "Agent Frameworks",
     "text": "OpenAI Agents SDK"
    },
    "https://github.com/openbq-org/OpenBB": {
@@ -6223,15 +6483,25 @@
     "section": "DSGE and Structural Models",
     "text": "optimagic"
    },
+   "https://github.com/owid/skills": {
+    "first_seen": "2026-12-26",
+    "section": "Agent Skills for Economists",
+    "text": "Our World in Data Skill"
+   },
    "https://github.com/papersgpt/papersgpt-for-zotero": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
-    "text": "Zotero PapersGPT"
+    "section": "Reading and Zotero Tools",
+    "text": "PapersGPT"
    },
    "https://github.com/pedrohcgs/claude-code-my-workflow": {
     "first_seen": "2026-12-04",
     "section": "Agent Skills for Economists",
     "text": "Claude Code Academic Workflow"
+   },
+   "https://github.com/pgmyrek/2025_GenAI_scores_ISCO08": {
+    "first_seen": "2026-12-26",
+    "section": "Occupation and Industry Exposure Measures",
+    "text": "ILO–NASK Global AI Exposure Index"
    },
    "https://github.com/posit-dev/mcptools": {
     "first_seen": "2026-12-04",
@@ -6265,13 +6535,18 @@
    },
    "https://github.com/pydantic/pydantic-ai": {
     "first_seen": "2026-12-04",
-    "section": "AI Agent Frameworks",
+    "section": "Agent Frameworks",
     "text": "Pydantic AI"
    },
    "https://github.com/pymc-labs/CausalPy": {
     "first_seen": "2026-12-04",
     "section": "Core Libraries",
     "text": "CausalPy"
+   },
+   "https://github.com/rdpackages/rdrobust": {
+    "first_seen": "2026-12-26",
+    "section": "Core Libraries",
+    "text": "rdrobust"
    },
    "https://github.com/scka-de/ecb-mcp": {
     "first_seen": "2026-12-04",
@@ -6310,7 +6585,7 @@
    },
    "https://github.com/stanfordnlp/dspy": {
     "first_seen": "2026-12-04",
-    "section": "AI Agent Frameworks",
+    "section": "Agent Frameworks",
     "text": "DSPy"
    },
    "https://github.com/stefanoamorelli/fred-mcp-server": {
@@ -6320,6 +6595,7 @@
    },
    "https://github.com/stefanoamorelli/nasdaq-data-link-mcp": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "MCP Servers for Economic Data",
     "text": "Nasdaq Data Link MCP"
    },
@@ -6340,7 +6616,7 @@
    },
    "https://github.com/thuml/Sundial": {
     "first_seen": "2026-12-04",
-    "section": "Forecasting and Nowcasting",
+    "section": "Time-Series Foundation Models",
     "text": "Sundial"
    },
    "https://github.com/timothymchristensen/ValidMLInference": {
@@ -6400,11 +6676,13 @@
    },
    "https://github.com/virattt/ai-hedge-fund": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "Finance-Specific AI",
     "text": "ai-hedge-fund"
    },
    "https://github.com/virattt/dexter": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "Finance-Specific AI",
     "text": "Dexter"
    },
@@ -6438,20 +6716,40 @@
     "section": "LLM and Foundation-Model Causal Tools",
     "text": "CausalFM"
    },
+   "https://github.com/yccm/CausalFM-toolkit": {
+    "first_seen": "2026-12-26",
+    "section": "LLM and Foundation-Model Causal Tools",
+    "text": "CausalFM-toolkit"
+   },
    "https://gitlab.com/scripta/escriptorium": {
     "first_seen": "2026-12-04",
     "section": "Document Processing and OCR",
     "text": "eScriptorium"
+   },
+   "https://globaltradealert.org/mcp": {
+    "first_seen": "2026-12-26",
+    "section": "MCP Servers for Economic Data",
+    "text": "Global Trade Alert MCP"
    },
    "https://google.github.io/CausalImpact": {
     "first_seen": "2026-12-04",
     "section": "Difference-in-Differences and Synthetic Control",
     "text": "CausalImpact"
    },
+   "https://grok.com/product/build": {
+    "first_seen": "2026-12-26",
+    "section": "Assistants and Coding Agents",
+    "text": "Grok Build"
+   },
    "https://hai.stanford.edu/ai-index": {
     "first_seen": "2026-12-04",
-    "section": "AI Adoption and Exposure Trackers",
+    "section": "Adoption and Impact Trackers",
     "text": "AI Index"
+   },
+   "https://hobergphillips.tuck.dartmouth.edu": {
+    "first_seen": "2026-12-26",
+    "section": "NLP and Text as Data",
+    "text": "Hoberg-Phillips Data Library"
    },
    "https://huggingface.co/ProsusAI/finbert": {
     "first_seen": "2026-12-04",
@@ -6475,7 +6773,7 @@
    },
    "https://huggingface.co/deepseek-ai": {
     "first_seen": "2026-12-04",
-    "section": "Appendix: General-Purpose AI",
+    "section": "Assistants and Coding Agents",
     "text": "DeepSeek"
    },
    "https://huggingface.co/manelalab": {
@@ -6495,7 +6793,7 @@
    },
    "https://incitefulmed.com/academic": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Citation Maps",
     "text": "Inciteful"
    },
    "https://invokely.ai/docs": {
@@ -6503,8 +6801,14 @@
     "section": "MCP Servers for Economic Data",
     "text": "Invokely"
    },
+   "https://joshuagans.substack.com/p/my-ongoing-experiment-in-accelerating": {
+    "first_seen": "2026-12-26",
+    "section": "Guides to Using AI in Research",
+    "text": "My ongoing experiment in accelerating research with AI"
+   },
    "https://joshuagans.substack.com/p/reflections-on-vibe-researching": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "Courses, Guides and Tutorials",
     "text": "Reflections on Vibe Researching"
    },
@@ -6523,6 +6827,16 @@
     "section": "Labor Market Data",
     "text": "Lightcast"
    },
+   "https://livemacroeval.github.io": {
+    "first_seen": "2026-12-26",
+    "section": "Benchmarks and Evaluation",
+    "text": "LiveMacroEval"
+   },
+   "https://lrberge.github.io/fixest": {
+    "first_seen": "2026-12-26",
+    "section": "Core Libraries",
+    "text": "fixest"
+   },
    "https://madewithclay.org": {
     "first_seen": "2026-12-04",
     "section": "Spatial, Satellite and Alternative Data",
@@ -6535,17 +6849,17 @@
    },
    "https://markusacademy.substack.com/p/ai-for-economic-theorists-and-mathematicians": {
     "first_seen": "2026-12-04",
-    "section": "Courses, Guides and Tutorials",
+    "section": "Guides to Using AI in Research",
     "text": "AI for Economic Theorists and Mathematicians"
    },
    "https://markusacademy.substack.com/p/claude-code-for-applied-economists": {
     "first_seen": "2026-12-04",
-    "section": "Courses, Guides and Tutorials",
+    "section": "Guides to Using AI in Research",
     "text": "Claude Code for Applied Economists"
    },
    "https://markusacademy.substack.com/p/modern-ai-for-economics-research": {
     "first_seen": "2026-12-04",
-    "section": "Courses, Guides and Tutorials",
+    "section": "Guides to Using AI in Research",
     "text": "Modern AI for Economics Research"
    },
    "https://mathpix.com": {
@@ -6555,16 +6869,17 @@
    },
    "https://maxkasy.github.io/home/ML_Econ_Oxford": {
     "first_seen": "2026-12-04",
-    "section": "Courses, Guides and Tutorials",
+    "section": "Courses on Machine Learning and the Economics of AI",
     "text": "ML and Economics at Oxford"
    },
    "https://mindmapai.app": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Reading and Zotero Tools",
     "text": "MindMap AI"
    },
    "https://mistral.ai/news/ocr-4": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "Document Processing and OCR",
     "text": "Mistral OCR"
    },
@@ -6572,6 +6887,11 @@
     "first_seen": "2026-12-04",
     "section": "MCP Servers for Economic Data",
     "text": "Model Context Protocol"
+   },
+   "https://moj-analytical-services.github.io/splink": {
+    "first_seen": "2026-12-26",
+    "section": "NLP and Text as Data",
+    "text": "Splink"
    },
    "https://naokiegami.com/dsl": {
     "first_seen": "2026-12-04",
@@ -6583,9 +6903,14 @@
     "section": "Game Theory and Mechanism Design",
     "text": "Nashpy"
    },
+   "https://nep.repec.org/nep-ain": {
+    "first_seen": "2026-12-26",
+    "section": "Community",
+    "text": "NEP: Artificial Intelligence"
+   },
    "https://notebook.google.com": {
     "first_seen": "2026-12-04",
-    "section": "Appendix: General-Purpose AI",
+    "section": "Assistants and Coding Agents",
     "text": "Gemini Notebook"
    },
    "https://nppackages.github.io/scpi": {
@@ -6600,7 +6925,7 @@
    },
    "https://ollama.com": {
     "first_seen": "2026-12-04",
-    "section": "Appendix: General-Purpose AI",
+    "section": "Assistants and Coding Agents",
     "text": "Ollama"
    },
    "https://onlinelibrary.wiley.com/doi/10.1002/jae.70001": {
@@ -6615,22 +6940,23 @@
    },
    "https://openai.com/codex": {
     "first_seen": "2026-12-04",
-    "section": "Appendix: General-Purpose AI",
+    "section": "Assistants and Coding Agents",
     "text": "OpenAI Codex"
    },
    "https://openai.com/prism": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "Academic Writing and LaTeX",
     "text": "OpenAI Prism"
    },
    "https://openai.com/signals": {
     "first_seen": "2026-12-04",
-    "section": "AI Adoption and Exposure Trackers",
+    "section": "Adoption and Impact Trackers",
     "text": "OpenAI Signals"
    },
    "https://openalex.org": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Paper Search and Literature Reports",
     "text": "OpenAlex"
    },
    "https://openecon.ai": {
@@ -6655,23 +6981,34 @@
    },
    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4391863": {
     "first_seen": "2026-12-04",
-    "section": "Courses, Guides and Tutorials",
-    "text": "How to Learn and Teach Economics with LLMs"
+    "section": "Guides to Using AI in Research",
+    "text": "How to Learn and Teach Economics with Large Language Models, Including GPT"
    },
    "https://paulgp.com/2024/06/24/llm_talk.html": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "Courses, Guides and Tutorials",
     "text": "Using AI in Research and Teaching"
+   },
+   "https://paulgp.com/econlit-pipeline": {
+    "first_seen": "2026-12-26",
+    "section": "Paper Search and Literature Reports",
+    "text": "Economics Literature Search"
    },
    "https://paulgp.substack.com": {
     "first_seen": "2026-12-04",
     "section": "Community",
-    "text": "paulgp"
+    "text": "A Causal Affair"
    },
    "https://paulgp.substack.com/p/research-in-the-time-of-ai": {
     "first_seen": "2026-12-04",
-    "section": "Courses, Guides and Tutorials",
+    "section": "Guides to Using AI in Research",
     "text": "Research in the Time of AI"
+   },
+   "https://paulgp.substack.com/p/using-ai-in-research": {
+    "first_seen": "2026-12-26",
+    "section": "Guides to Using AI in Research",
+    "text": "Using AI in Research"
    },
    "https://podcasts.apple.com/us/podcast/azeem-azhars-exponential-view/id1172218725": {
     "first_seen": "2026-12-04",
@@ -6680,12 +7017,12 @@
    },
    "https://policy.fi/ai-econ": {
     "first_seen": "2026-12-04",
-    "section": "Courses, Guides and Tutorials",
+    "section": "Guides to Using AI in Research",
     "text": "AI for Economists"
    },
    "https://posit-dev.github.io/chatlas": {
     "first_seen": "2026-12-04",
-    "section": "AI Agent Frameworks",
+    "section": "Coding Tools for Economists",
     "text": "chatlas"
    },
    "https://positron.posit.co": {
@@ -6695,6 +7032,7 @@
    },
    "https://press.stripe.com/scaling": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "Books",
     "text": "The Scaling Era"
    },
@@ -6710,7 +7048,7 @@
    },
    "https://ramp.com/data/ai-index": {
     "first_seen": "2026-12-04",
-    "section": "AI Adoption and Exposure Trackers",
+    "section": "Adoption and Impact Trackers",
     "text": "Ramp AI Index"
    },
    "https://registry.modelcontextprotocol.io": {
@@ -6718,19 +7056,24 @@
     "section": "MCP Servers for Economic Data",
     "text": "MCP Registry"
    },
+   "https://riapa.ai": {
+    "first_seen": "2026-12-26",
+    "section": "Policy and Evidence Synthesis",
+    "text": "RIAPA.ai"
+   },
    "https://scholar.google.com/scholar_labs/search": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Paper Search and Literature Reports",
     "text": "Google Scholar Labs"
    },
    "https://scispace.com": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Paper Search and Literature Reports",
     "text": "SciSpace"
    },
    "https://scite.ai": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Paper Search and Literature Reports",
     "text": "Scite"
    },
    "https://sendhil.org": {
@@ -6750,13 +7093,29 @@
    },
    "https://steer-benchmark.cs.ubc.ca": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "Benchmarks and Evaluation",
     "text": "STEER"
    },
+   "https://stripe.press/book/scaling": {
+    "first_seen": "2026-12-26",
+    "section": "Books",
+    "text": "The Scaling Era"
+   },
    "https://suppr.wilddata.cn": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Paper Search and Literature Reports",
     "text": "Suppr"
+   },
+   "https://thomasgraeber.com/assets/papers/GraeberRoth_LimitsBehavioralSimulation.pdf": {
+    "first_seen": "2026-12-26",
+    "section": "Using AI in Economic Research",
+    "text": "The Limits of Behavioral Simulation with AI"
+   },
+   "https://thomaswiemann.com/ddml": {
+    "first_seen": "2026-12-26",
+    "section": "Core Libraries",
+    "text": "R package"
    },
    "https://typst.app": {
     "first_seen": "2026-12-04",
@@ -6782,6 +7141,11 @@
     "first_seen": "2026-12-04",
     "section": "Using AI in Economic Research",
     "text": "Deep Learning for Economists"
+   },
+   "https://www.aeaweb.org/articles?id=10.1257/jel.20261794": {
+    "first_seen": "2026-12-26",
+    "section": "Using AI in Economic Research",
+    "text": "Deep Learning for Solving Economic Models"
    },
    "https://www.aeaweb.org/articles?id=10.1257/jep.20261505": {
     "first_seen": "2026-12-04",
@@ -6810,23 +7174,33 @@
    },
    "https://www.aei.org/domestic-policy/technology-and-innovation/ai-tools-for-economists-and-policy-analysts": {
     "first_seen": "2026-12-04",
-    "section": "Courses, Guides and Tutorials",
+    "section": "Guides to Using AI in Research",
     "text": "AI Tools for Economists and Policy Analysts"
    },
    "https://www.alphaxiv.org": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Reading and Zotero Tools",
     "text": "alphaXiv"
    },
    "https://www.anthropic.com/economic-index": {
     "first_seen": "2026-12-04",
-    "section": "AI Adoption and Exposure Trackers",
+    "section": "Adoption and Impact Trackers",
     "text": "Anthropic Economic Index"
+   },
+   "https://www.bankofengland.co.uk/events/2027/may/econdat-spring-2027-economics-with-nontraditional-data-and-analytical-tools": {
+    "first_seen": "2026-12-26",
+    "section": "Conferences",
+    "text": "ECONDAT Spring Meeting"
    },
    "https://www.bis.org/project/spectrum": {
     "first_seen": "2026-12-04",
     "section": "Forecasting and Nowcasting",
     "text": "Project Spectrum"
+   },
+   "https://www.bis.org/speeches/central-bank/download": {
+    "first_seen": "2026-12-26",
+    "section": "NLP and Text as Data",
+    "text": "BIS Central Bankers' Speeches"
    },
    "https://www.brynjolfsson.com": {
     "first_seen": "2026-12-04",
@@ -6835,23 +7209,28 @@
    },
    "https://www.census.gov/programs-surveys/btos.html": {
     "first_seen": "2026-12-04",
-    "section": "AI Adoption and Exposure Trackers",
+    "section": "Adoption and Impact Trackers",
     "text": "Census BTOS"
    },
    "https://www.connectedpapers.com": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Citation Maps",
     "text": "Connected Papers"
    },
    "https://www.coursera.org/learn/economics-of-ai": {
     "first_seen": "2026-12-04",
-    "section": "Courses, Guides and Tutorials",
+    "section": "Courses on Machine Learning and the Economics of AI",
     "text": "The Economics of AI"
    },
    "https://www.dwarkesh.com/podcast": {
     "first_seen": "2026-12-04",
     "section": "Community",
     "text": "Dwarkesh Podcast"
+   },
+   "https://www.dynare.org": {
+    "first_seen": "2026-12-26",
+    "section": "DSGE and Structural Models",
+    "text": "Dynare"
    },
    "https://www.econometricsociety.org/regional-activities/schedule/2026/06/16/2026-ESIFEconomics-and-AIML-Meeting": {
     "first_seen": "2026-12-04",
@@ -6868,6 +7247,11 @@
     "section": "Web Scraping",
     "text": "Firecrawl"
    },
+   "https://www.firm-data-ai.com": {
+    "first_seen": "2026-12-26",
+    "section": "Adoption and Impact Trackers",
+    "text": "Firm Data on AI"
+   },
    "https://www.forecastbench.org": {
     "first_seen": "2026-12-04",
     "section": "Benchmarks and Evaluation",
@@ -6876,16 +7260,16 @@
    "https://www.gambit-project.org": {
     "first_seen": "2026-12-04",
     "section": "Game Theory and Mechanism Design",
-    "text": "pygambit"
+    "text": "Gambit"
    },
    "https://www.genaiadoptiontracker.com": {
     "first_seen": "2026-12-04",
-    "section": "AI Adoption and Exposure Trackers",
+    "section": "Adoption and Impact Trackers",
     "text": "GenAI Adoption Tracker"
    },
    "https://www.genaiforecon.org": {
     "first_seen": "2026-12-04",
-    "section": "Courses, Guides and Tutorials",
+    "section": "Guides to Using AI in Research",
     "text": "genaiforecon.org"
    },
    "https://www.globalmacrodata.com": {
@@ -6895,7 +7279,7 @@
    },
    "https://www.gsb.stanford.edu/faculty-research/labs-initiatives/sil/research/methods/ai-machine-learning/short-course": {
     "first_seen": "2026-12-04",
-    "section": "Courses, Guides and Tutorials",
+    "section": "Courses on Machine Learning and the Economics of AI",
     "text": "Machine Learning and Causal Inference"
    },
    "https://www.korinek.com": {
@@ -6905,7 +7289,7 @@
    },
    "https://www.litmaps.com": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Citation Maps",
     "text": "Litmaps"
    },
    "https://www.lse.ac.uk/people/antonio-mele": {
@@ -6913,14 +7297,19 @@
     "section": "Community",
     "text": "Antonio Mele"
    },
+   "https://www.matteoiacoviello.com/ai_gpr.html": {
+    "first_seen": "2026-12-26",
+    "section": "Economic Data Sources",
+    "text": "AI-GPR Index"
+   },
    "https://www.meta-mar.com": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Systematic Reviews and Meta-Analysis",
     "text": "Meta-Mar"
    },
    "https://www.microsoft.com/en-us/corporate-responsibility/topics/ai-economy-institute/reports/global-ai-diffusion-report": {
     "first_seen": "2026-12-04",
-    "section": "AI Adoption and Exposure Trackers",
+    "section": "Adoption and Impact Trackers",
     "text": "Microsoft Global AI Diffusion Report"
    },
    "https://www.mosaiks.org": {
@@ -6930,6 +7319,7 @@
    },
    "https://www.nature.com/articles/d41586-026-00221-8": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "Survey and Qualitative Research",
     "text": "Nature"
    },
@@ -6958,6 +7348,11 @@
     "section": "Using AI in Economic Research",
     "text": "Large Language Models as Simulated Economic Agents: What Can We Learn from Homo Silicus?"
    },
+   "https://www.nber.org/papers/w33777": {
+    "first_seen": "2026-12-26",
+    "section": "Economics of AI",
+    "text": "Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI"
+   },
    "https://www.nber.org/papers/w34202": {
     "first_seen": "2026-12-04",
     "section": "Using AI in Economic Research",
@@ -6970,6 +7365,7 @@
    },
    "https://www.nber.org/papers/w34256": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "Economics of AI",
     "text": "A Research Agenda for the Economics of Transformative AI"
    },
@@ -6980,18 +7376,44 @@
    },
    "https://www.nber.org/papers/w35374": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-26",
     "section": "Using AI in Economic Research",
     "text": "A Practitioner's Guide to Using Large Language Models and Generative AI in Economic History"
    },
+   "https://www.nber.org/papers/w35588": {
+    "first_seen": "2026-12-26",
+    "section": "Using AI in Economic Research",
+    "text": "AI Agents and Prompt Engineering in Econometric Coding"
+   },
+   "https://www.nber.org/papers/w35744": {
+    "first_seen": "2026-12-26",
+    "section": "Using AI in Economic Research",
+    "text": "The Measurement Revolution? Credible Measurement and Inference in the Age of AI"
+   },
+   "https://www.nber.org/papers/w35782": {
+    "first_seen": "2026-12-26",
+    "section": "Using AI in Economic Research",
+    "text": "An LLM Workflow That Reproduces, Improves, and Extends Published Economics Research"
+   },
    "https://www.nber.org/research/videos/2026-methods-lecture-melissa-dell-and-ashesh-rambachan-estimation-and-inference-ai-generated-data": {
     "first_seen": "2026-12-04",
-    "section": "Courses, Guides and Tutorials",
+    "section": "Courses on Machine Learning and the Economics of AI",
     "text": "NBER Methods Lecture: AI-Generated Data"
+   },
+   "https://www.oecd.org/en/topics/policy-issues/productivity-and-long-term-growth/the-global-survey-on-ai-understanding-ai-adoption-and-use.html": {
+    "first_seen": "2026-12-26",
+    "section": "Adoption and Impact Trackers",
+    "text": "Global Economic Survey on AI"
    },
    "https://www.oneusefulthing.org": {
     "first_seen": "2026-12-04",
     "section": "Community",
     "text": "One Useful Thing"
+   },
+   "https://www.openassetpricing.com": {
+    "first_seen": "2026-12-26",
+    "section": "Economic Data Sources",
+    "text": "Open Source Asset Pricing"
    },
    "https://www.overleaf.com/about/ai-features": {
     "first_seen": "2026-12-04",
@@ -7000,8 +7422,13 @@
    },
    "https://www.perplexity.ai": {
     "first_seen": "2026-12-04",
-    "section": "Appendix: General-Purpose AI",
+    "section": "Assistants and Coding Agents",
     "text": "Perplexity"
+   },
+   "https://www.pnas.org/doi/10.1073/pnas.2422633122": {
+    "first_seen": "2026-12-26",
+    "section": "Economics of AI",
+    "text": "Generative AI Without Guardrails Can Harm Learning: Evidence from High School Mathematics"
    },
    "https://www.pnas.org/doi/10.1073/pnas.2524747123": {
     "first_seen": "2026-12-04",
@@ -7015,17 +7442,17 @@
    },
    "https://www.rayyan.ai": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Systematic Reviews and Meta-Analysis",
     "text": "Rayyan"
    },
    "https://www.refine.ink": {
     "first_seen": "2026-12-04",
     "section": "Academic Writing and LaTeX",
-    "text": "Refine.ink"
+    "text": "Refine"
    },
    "https://www.researchrabbit.ai": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Citation Maps",
     "text": "ResearchRabbit"
    },
    "https://www.reveliolabs.com": {
@@ -7040,8 +7467,13 @@
    },
    "https://www.semanticscholar.org": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Paper Search and Literature Reports",
     "text": "Semantic Scholar"
+   },
+   "https://www.singstat.gov.sg/data-tools-services/singstat-mcp": {
+    "first_seen": "2026-12-26",
+    "section": "MCP Servers for Economic Data",
+    "text": "SingStat MCP"
    },
    "https://www.transkribus.org": {
     "first_seen": "2026-12-04",
@@ -7055,12 +7487,17 @@
    },
    "https://www.undermind.ai": {
     "first_seen": "2026-12-04",
-    "section": "Literature Review and Research Discovery",
+    "section": "Paper Search and Literature Reports",
     "text": "Undermind"
+   },
+   "https://www.worldbank.org/en/publication/wdr2026": {
+    "first_seen": "2026-12-26",
+    "section": "Books",
+    "text": "World Development Report 2026: The Promise of Artificial Intelligence"
    }
   },
-  "pushed_at": "2026-11-07",
-  "stars": 769,
+  "pushed_at": "2026-12-25",
+  "stars": 770,
   "url": "https://github.com/hanlulong/awesome-ai-for-economists"
  },
  "toddrjones/datasets": {
@@ -8230,7 +8667,7 @@
    }
   },
   "pushed_at": "2026-12-16",
-  "stars": 726,
+  "stars": 728,
   "url": "https://github.com/toddrjones/datasets"
  }
 }
