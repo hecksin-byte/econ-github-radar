@@ -30,11 +30,11 @@
   "first_seen": "2026-12-20",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-25",
+  "pushed_at": "2026-12-26",
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 8,
+  "stars": 10,
   "topics": [
    "conformal-prediction",
    "convex-optimization",
@@ -104,7 +104,7 @@
   "queries": [
    "economists in:name,description"
   ],
-  "stars": 405,
+  "stars": 529,
   "topics": [
    "ecommerce-frontend",
    "eviews",
@@ -178,7 +178,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "Lean",
-  "pushed_at": "2026-12-07",
+  "pushed_at": "2026-12-26",
   "queries": [
    "topic:macroeconomics"
   ],
@@ -217,7 +217,7 @@
   "first_seen": "2026-12-06",
   "hidden": false,
   "language": "TypeScript",
-  "pushed_at": "2026-12-25",
+  "pushed_at": "2026-12-26",
   "queries": [
    "topic:open-data topic:economics"
   ],
@@ -253,7 +253,7 @@
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 16,
+  "stars": 17,
   "topics": [
    "antigravity-plugin",
    "claude-code-plugin",
@@ -453,24 +453,36 @@
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
   "created_at": "2026-11-27",
-  "description": "Econometrics textbooks with code, redone in Python with StatsPAI and checked against Stata 18 number by number",
+  "description": "100 econometrics textbooks: data and code in Stata, R and Python. Free. First on the shelf: our own, from the Stanford REAP team. | 100 本主流计量教材，数据＋代码免费分享，第一本来自斯坦福大学 REAP 团队",
   "first_seen": "2026-12-05",
   "hidden": false,
   "language": "Jupyter Notebook",
   "pushed_at": "2026-12-26",
   "queries": [
-   "topic:econometrics"
+   "topic:econometrics",
+   "topic:economics topic:awesome-list",
+   "topic:difference-in-differences"
   ],
   "stars": 16,
   "topics": [
+   "awesome-list",
    "causal-inference",
+   "difference-in-differences",
    "econometrics",
+   "economics",
+   "instrumental-variables",
+   "jupyter-notebook",
+   "panel-data",
    "python",
+   "r",
    "replication",
    "reproducible-research",
+   "rstats",
    "stata",
    "statspai",
-   "textbook"
+   "textbook",
+   "time-series",
+   "wooldridge"
   ],
   "url": "https://github.com/brycewang-stanford/awesome-econometric-books-with-code"
  },
@@ -595,7 +607,7 @@
   "first_seen": "2026-12-23",
   "hidden": false,
   "language": "TypeScript",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-27",
   "queries": [
    "topic:econometrics"
   ],
@@ -740,7 +752,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-25",
+  "pushed_at": "2026-12-26",
   "queries": [
    "topic:econometrics"
   ],
@@ -825,11 +837,11 @@
   "first_seen": "2026-12-20",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-25",
+  "pushed_at": "2026-12-26",
   "queries": [
    "topic:open-data topic:economics"
   ],
-  "stars": 16,
+  "stars": 18,
   "topics": [
    "countries",
    "country-comparison",
@@ -957,7 +969,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 66,
+  "stars": 67,
   "topics": [
    "bloomberg-terminal",
    "finance",
@@ -1046,11 +1058,11 @@
   "first_seen": "2026-12-24",
   "hidden": false,
   "language": "HTML",
-  "pushed_at": "2026-12-25",
+  "pushed_at": "2026-12-26",
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 19,
+  "stars": 23,
   "topics": [
    "ai-agents",
    "algotrading",
@@ -1090,7 +1102,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 728,
+  "stars": 731,
   "topics": [
    "applied-microeconomics",
    "awesome-list",

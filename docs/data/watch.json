@@ -2442,8 +2442,8 @@
     "text": "ZnajdzNajem Polish Rental Price Index - Open dataset of long-term residential rental market [...]"
    }
   },
-  "pushed_at": "2026-12-25",
-  "stars": 81192,
+  "pushed_at": "2026-12-26",
+  "stars": 81207,
   "url": "https://github.com/awesomedata/awesome-public-datasets"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
@@ -2905,7 +2905,7 @@
    }
   },
   "pushed_at": "2026-12-25",
-  "stars": 5695,
+  "stars": 5699,
   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"
  },
  "brycewang-stanford/Awesome-Journal-Skills": {
@@ -3096,12 +3096,12 @@
    }
   },
   "pushed_at": "2026-12-02",
-  "stars": 1611,
+  "stars": 1613,
   "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
   "baseline_date": "2026-12-04",
-  "description": "Econometrics textbooks with code, redone in Python with StatsPAI and checked against Stata 18 number by number",
+  "description": "100 econometrics textbooks: data and code in Stata, R and Python. Free. First on the shelf: our own, from the Stanford REAP team. | 100 本主流计量教材，数据＋代码免费分享，第一本来自斯坦福大学 REAP 团队",
   "links": {
    "http://www.econometrics-stata.com": {
     "first_seen": "2026-12-04",
@@ -3193,10 +3193,25 @@
     "section": "金融计量经济学",
     "text": "*Financial Risk Modelling and Portfolio Optimisation with R*"
    },
+   "https://brycewang-stanford.github.io/awesome-econometric-books-with-code/?lang=zh": {
+    "first_seen": "2026-12-27",
+    "section": "",
+    "text": ""
+   },
+   "https://brycewang-stanford.github.io/statspai-book": {
+    "first_seen": "2026-12-27",
+    "section": "我们自己的教材（斯坦福大学 REAP 团队）",
+    "text": "*Causal Inference with AI Agents*"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/downloads/causal-inference-with-ai-agents-zh.pdf": {
+    "first_seen": "2026-12-27",
+    "section": "计量经济学教材及其代码：StatsPAI 复现与 Stata 核对",
+    "text": "PDF"
+   },
    "https://brycewang-stanford.github.io/statspai-book/zh": {
     "first_seen": "2026-12-25",
-    "section": "Wooldridge 例 15.1。Stata: ivregress 2sls lwage (educ = fatheduc), small",
-    "text": "《用 AI 智能体做因果推断》"
+    "section": "计量经济学教材及其代码：StatsPAI 复现与 Stata 核对",
+    "text": "在线阅读"
    },
    "https://brycewang-stanford.github.io/statspai-book/zh/04-potential-outcomes.html": {
     "first_seen": "2026-12-26",
@@ -3637,8 +3652,8 @@
    },
    "https://github.com/brycewang-stanford/statspai-book": {
     "first_seen": "2026-12-04",
-    "section": "StatsPAI ecosystem",
-    "text": "statspai-book"
+    "section": "我们自己的教材（斯坦福大学 REAP 团队）",
+    "text": "Python、Stata、R"
    },
    "https://github.com/causalMedAnalysis/repFiles": {
     "first_seen": "2026-12-08",
@@ -4696,7 +4711,7 @@
    }
   },
   "pushed_at": "2026-12-21",
-  "stars": 70,
+  "stars": 71,
   "url": "https://github.com/brycewang-stanford/lit-review-agent-tools"
  },
  "dkgaraujo/OpenSourcedMacroModels": {
@@ -5480,7 +5495,7 @@
    }
   },
   "pushed_at": "2026-12-21",
-  "stars": 1327,
+  "stars": 1329,
   "url": "https://github.com/handsome-rich/Awesome-Auto-Research-Tools"
  },
  "hanlulong/awesome-ai-for-economists": {
@@ -7497,7 +7512,7 @@
    }
   },
   "pushed_at": "2026-12-25",
-  "stars": 770,
+  "stars": 771,
   "url": "https://github.com/hanlulong/awesome-ai-for-economists"
  },
  "toddrjones/datasets": {
@@ -8667,7 +8682,7 @@
    }
   },
   "pushed_at": "2026-12-16",
-  "stars": 728,
+  "stars": 731,
   "url": "https://github.com/toddrjones/datasets"
  }
 }

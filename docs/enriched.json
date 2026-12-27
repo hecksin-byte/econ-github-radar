@@ -101,19 +101,20 @@
    "type": "data"
   },
   "atraintranscription/atrain": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "질적 연구용 인터뷰 음성을 텍스트로 옮기는 도구예요.",
    "fields": [
+    "ai",
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 전용은 아니지만, 인터뷰 자료 전사에 쓸 수 있어요.",
    "relevance": "support",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "fb5b18b8153eb817",
-   "title_ko": "",
+   "title_ko": "인터뷰 음성 전사 도구",
    "type": "tool"
   },
   "awelist/awesome-economics": {
@@ -182,19 +183,20 @@
    "type": "course"
   },
   "bis-med-it/marco-bis": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "BIS가 공개한 경제학자용 에이전트 스킬 모음이에요.",
    "fields": [
-    "social"
+    "ai",
+    "macro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "a10170a57a0a71cf",
-   "title_ko": "",
+   "title_ko": "BIS 경제학자용 AI 에이전트 스킬",
    "type": "tool"
   },
   "brokeexee/orb": {
@@ -231,19 +233,19 @@
    "type": "list"
   },
   "brycewang-stanford/awesome-econometric-books-with-code": {
-   "at": "2026-12-09",
-   "by": "llm",
-   "desc_ko": "계량경제학 교재를 StatsPAI로 Python에서 다시 구현하고, Stata 18 결과와 숫자 단위로 대조했다고 소개해요.",
+   "at": "2026-12-27",
+   "by": "rule",
+   "desc_ko": "",
    "fields": [
     "econometrics"
    ],
    "labels_by": "manual",
-   "model": "claude-opus-5-5",
+   "model": null,
    "reason_ko": "",
    "relevance": "core",
    "section": "learn",
-   "src_hash": "17ee502a4fe3f630",
-   "title_ko": "코드가 있는 계량경제학 교재 모음",
+   "src_hash": "f11e54010cbbebc2",
+   "title_ko": "",
    "type": "list"
   },
   "brycewang-stanford/awesome-journal-skills": {
@@ -314,19 +316,19 @@
    "type": "paper"
   },
   "brycewang-stanford/statspai": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "인과추론과 계량분석을 위한 핵심 라이브러리로 소개돼요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "method",
    "src_hash": "58df786202f0b924",
-   "title_ko": "",
+   "title_ko": "StatsPAI 계량분석 라이브러리",
    "type": "tool"
   },
   "calmeida2008/eviews": {
@@ -1712,35 +1714,37 @@
    "type": "tool"
   },
   "cyanheads/imf-mcp-server": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "LLM이 IMF 경제 데이터를 불러올 수 있게 해 주는 MCP 서버예요.",
    "fields": [
-    "social"
+    "ai",
+    "macro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "cf1138294c662e2a",
-   "title_ko": "",
+   "title_ko": "IMF 데이터 MCP 서버",
    "type": "tool"
   },
   "cyanheads/worldbank-mcp-server": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "LLM이 World Bank 데이터를 불러올 수 있게 해 주는 MCP 서버예요.",
    "fields": [
-    "social"
+    "ai",
+    "macro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "8227f54811683743",
-   "title_ko": "",
+   "title_ko": "World Bank 데이터 MCP 서버",
    "type": "tool"
   },
   "danielbr2/u.fie": {
@@ -1760,19 +1764,20 @@
    "type": "course"
   },
   "datagouv/datagouv-mcp": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "LLM이 data.gouv.fr의 프랑스 공공데이터를 조회하도록 돕는 MCP 서버예요.",
    "fields": [
+    "ai",
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "51c7aa948f45327c",
-   "title_ko": "",
+   "title_ko": "프랑스 공공데이터 MCP 서버",
    "type": "tool"
   },
   "davidbustamantel/econr": {
@@ -1873,19 +1878,20 @@
    "type": "course"
   },
   "es-ine/mcp": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "LLM이 스페인 통계청 INE 데이터를 조회하도록 돕는 MCP 서버예요.",
    "fields": [
-    "social"
+    "ai",
+    "macro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "7c62cee84f66d7e5",
-   "title_ko": "",
+   "title_ko": "스페인 통계청 INE MCP 서버",
    "type": "tool"
   },
   "handsome-rich/awesome-auto-research-tools": {
@@ -2102,6 +2108,54 @@
    "section": "method",
    "src_hash": "0b0d1bc6ff802861",
    "title_ko": "R 금융 리스크·포트폴리오 최적화",
+   "type": "tool"
+  },
+  "https://brycewang-stanford.github.io/awesome-econometric-books-with-code/?lang=zh": {
+   "at": "2026-12-27",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "1557be1a3333d441",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://brycewang-stanford.github.io/statspai-book": {
+   "at": "2026-12-27",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "17a5ee6a2d783704",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://brycewang-stanford.github.io/statspai-book/downloads/causal-inference-with-ai-agents-zh.pdf": {
+   "at": "2026-12-27",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "1d393b0081b632c5",
+   "title_ko": "",
    "type": "tool"
   },
   "https://brycewang-stanford.github.io/statspai-book/zh": {
@@ -3164,35 +3218,36 @@
    "type": "data"
   },
   "https://globaltradealert.org/mcp": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "LLM이 Global Trade Alert의 무역정책 데이터를 조회하도록 돕는 MCP 서버예요.",
    "fields": [
-    "social"
+    "ai",
+    "macro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "921807f77d1e9920",
-   "title_ko": "",
+   "title_ko": "Global Trade Alert 무역정책 MCP",
    "type": "tool"
   },
   "https://grok.com/product/build": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "xAI의 Grok 기반 코딩 에이전트예요.",
    "fields": [
-    "social"
+    "ai"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 전용은 아니지만, 연구 코드 작성에 쓸 수 있어요.",
    "relevance": "support",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "fd3bf01ac1dbce93",
-   "title_ko": "",
+   "title_ko": "Grok 코딩 에이전트",
    "type": "tool"
   },
   "https://hobergphillips.tuck.dartmouth.edu": {
@@ -3376,35 +3431,36 @@
    "type": "course"
   },
   "https://livemacroeval.github.io": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "AI 모델의 거시경제 예측 능력을 평가하는 벤치마크예요.",
    "fields": [
-    "social"
+    "ai",
+    "macro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "c7ae6cbbdb3f68c9",
-   "title_ko": "",
+   "title_ko": "LiveMacroEval 거시 예측 벤치마크",
    "type": "tool"
   },
   "https://lrberge.github.io/fixest": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "여러 고정효과를 포함한 회귀를 빠르게 추정하는 R 패키지예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "method",
    "src_hash": "8e3d6d7174879034",
-   "title_ko": "",
+   "title_ko": "고정효과 추정 R 패키지",
    "type": "tool"
   },
   "https://marginaleffects.com": {
@@ -3489,36 +3545,36 @@
    "type": "course"
   },
   "https://moj-analytical-services.github.io/splink": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "이름이나 주소가 다른 자료를 묶는 기록 연결(record linkage) 도구예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 전용은 아니지만, 행정자료 결합에 쓸 수 있어요.",
    "relevance": "support",
-   "section": "workflow",
+   "section": "method",
    "src_hash": "c02ef9d73274a9ee",
-   "title_ko": "",
+   "title_ko": "대규모 기록 연결 도구",
    "type": "tool"
   },
   "https://nep.repec.org/nep-ain": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "RePEc NEP의 인공지능 분야 신규 워킹페이퍼 알림 목록이에요.",
    "fields": [
-    "social"
+    "ai"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "7dfbe033c77fd3e9",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "NEP 인공지능 경제학 논문 소식",
+   "type": "list"
   },
   "https://onlinelibrary.wiley.com/book/10.1002/0470863692": {
    "at": "2026-12-09",
@@ -3570,36 +3626,36 @@
    "type": "course"
   },
   "https://paulgp.com/econlit-pipeline": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "Paul Goldsmith-Pinkham이 만든 경제학 문헌 검색 파이프라인이에요.",
    "fields": [
-    "social"
+    "ai"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "e11ea406ea109d03",
-   "title_ko": "",
+   "title_ko": "AI 경제학 문헌 검색 도구",
    "type": "tool"
   },
   "https://paulgp.substack.com/p/using-ai-in-research": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "경제학 연구에 AI를 활용하는 방법을 정리한 글이에요.",
    "fields": [
-    "social"
+    "ai"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "b2ffaf5c4b3193d2",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "연구에 AI를 쓰는 방법 안내글",
+   "type": "reading"
   },
   "https://peopleanalytics-regression-book.org": {
    "at": "2026-12-09",
@@ -3651,19 +3707,20 @@
    "type": "data"
   },
   "https://riapa.ai": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "AI로 정책 근거를 종합하는 서비스예요.",
    "fields": [
+    "ai",
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "정보가 적어 확신하기 어렵지만, 정책 근거 정리에 쓸 수 있어요.",
    "relevance": "support",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "c7ce1a6a3bfb65d9",
-   "title_ko": "",
+   "title_ko": "RIAPA 정책 근거 종합 AI",
    "type": "tool"
   },
   "https://sbadealcheck.com/acquisition-data": {
@@ -3781,20 +3838,20 @@
    "type": "course"
   },
   "https://stripe.press/book/scaling": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "Stripe Press에서 낸 AI 확장 시대에 관한 책이에요.",
    "fields": [
-    "social"
+    "ai"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "교양서라서 연구에 직접 쓰기는 어렵지만, 배경 이해에 도움돼요.",
+   "relevance": "low",
+   "section": "ai",
    "src_hash": "65cc5572fd5a24cc",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "The Scaling Era AI 대담집",
+   "type": "reading"
   },
   "https://theeffectbook.net/ch-PartialIdentification.html": {
    "at": "2026-12-10",
@@ -3813,35 +3870,36 @@
    "type": "course"
   },
   "https://thomasgraeber.com/assets/papers/GraeberRoth_LimitsBehavioralSimulation.pdf": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "AI로 사람의 행동을 시뮬레이션하는 방식의 한계를 다룬 Graeber와 Roth의 논문이에요.",
    "fields": [
-    "social"
+    "ai",
+    "micro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "27e7479b8f3309b4",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "AI 행동 시뮬레이션의 한계 논문",
+   "type": "paper"
   },
   "https://thomaswiemann.com/ddml": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "이중/편향제거 머신러닝으로 인과효과를 추정하는 R 패키지예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "method",
    "src_hash": "1342dbb72d2b5b6f",
-   "title_ko": "",
+   "title_ko": "ddml 이중 머신러닝 R 패키지",
    "type": "tool"
   },
   "https://time-series.net/data_sets": {
@@ -3977,67 +4035,69 @@
    "type": "data"
   },
   "https://www.aeaweb.org/articles?id=10.1257/jel.20261794": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "딥러닝으로 경제모형을 푸는 방법을 다룬 JEL 논문이에요.",
    "fields": [
-    "social"
+    "ai",
+    "macro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "1d7146ca0739b0e8",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "딥러닝 경제모형 풀이 서베이",
+   "type": "paper"
   },
   "https://www.bankofengland.co.uk/events/2027/may/econdat-spring-2027-economics-with-nontraditional-data-and-analytical-tools": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "Bank of England에서 열리는 비전통적 데이터와 분석 도구 경제학 학회예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "career",
    "src_hash": "e66ff5f0169c0d05",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "ECONDAT 2027 봄 학회",
+   "type": "reading"
   },
   "https://www.bis.org/speeches/central-bank/download": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "BIS가 모은 중앙은행 인사 연설문을 내려받을 수 있어요. 텍스트 분석에 쓸 수 있어요.",
    "fields": [
-    "social"
+    "macro",
+    "finance"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "data",
    "src_hash": "4444da952d11c01b",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "BIS 중앙은행 총재 연설문 데이터",
+   "type": "data"
   },
   "https://www.dynare.org": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "DSGE 같은 동태 경제모형을 풀고 추정하는 소프트웨어예요.",
    "fields": [
-    "social"
+    "macro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "model",
    "src_hash": "bac7097351ad6681",
-   "title_ko": "",
+   "title_ko": "DSGE 모형 풀이 소프트웨어",
    "type": "tool"
   },
   "https://www.earthdata.nasa.gov/data/projects/black-marble": {
@@ -4109,20 +4169,21 @@
    "type": "course"
   },
   "https://www.firm-data-ai.com": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "기업의 AI 도입과 영향에 관한 데이터를 모은 사이트예요.",
    "fields": [
-    "social"
+    "ai",
+    "micro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "d3cd2dc643ce2396",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "기업 AI 도입 데이터",
+   "type": "data"
   },
   "https://www.matteoiacoviello.com/ai_gpr.html": {
    "at": "2026-12-26",
@@ -4596,19 +4657,20 @@
    "type": "tool"
   },
   "jeffgortmaker/pyblp": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "BLP 방식의 차별화 제품 수요를 추정하는 Python 패키지예요.",
    "fields": [
-    "social"
+    "micro",
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "method",
    "src_hash": "80c2e82c266a9e35",
-   "title_ko": "",
+   "title_ko": "BLP 수요추정 Python 패키지",
    "type": "tool"
   },
   "jeffzyliu/dofile": {
@@ -4894,20 +4956,21 @@
    "type": "tool"
   },
   "microsoft/ai-diffusion-report": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "Microsoft의 AI 확산 보고서에 쓰인 데이터를 GitHub에 공개했어요.",
    "fields": [
+    "ai",
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "b2792ef47c130e78",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Microsoft AI 확산 보고서 데이터",
+   "type": "data"
   },
   "mikkelpm/macro_econometrics": {
    "at": "2026-12-05",
@@ -4927,35 +4990,37 @@
    "type": "course"
   },
   "narunraman/steer": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "AI의 경제적 추론 능력을 평가하는 벤치마크로 소개돼요.",
    "fields": [
-    "social"
+    "ai",
+    "micro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "45865ed4d1897acf",
-   "title_ko": "",
+   "title_ko": "STEER 경제 추론 벤치마크",
    "type": "tool"
   },
   "owid/skills": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "AI 에이전트가 Our World in Data 자료를 다루도록 돕는 스킬이에요.",
    "fields": [
+    "ai",
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "cc007f3fe659528b",
-   "title_ko": "",
+   "title_ko": "Our World in Data 에이전트 스킬",
    "type": "tool"
   },
   "packtpublishing/causal-inference-and-discovery-in-python": {
@@ -4975,20 +5040,21 @@
    "type": "course"
   },
   "pgmyrek/2025_genai_scores_isco08": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "ISCO-08 직업 분류별 생성형 AI 노출 점수를 담은 글로벌 지수 데이터예요.",
    "fields": [
+    "ai",
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "8b677e627f5eec29",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "ILO–NASK 직업별 AI 노출 지수",
+   "type": "data"
   },
   "plokies-2/stata-research-guard": {
    "at": "2026-12-20",
@@ -5041,19 +5107,19 @@
    "type": "tool"
   },
   "rdpackages/rdrobust": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "회귀불연속 설계의 강건한 추정과 추론을 돕는 패키지예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "method",
    "src_hash": "350e6ab10fea890d",
-   "title_ko": "",
+   "title_ko": "회귀불연속 추정 패키지",
    "type": "tool"
   },
   "ricky5932tw/market-terminal": {
@@ -5319,19 +5385,20 @@
    "type": "course"
   },
   "yccm/causalfm-toolkit": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-27",
+   "by": "llm",
+   "desc_ko": "파운데이션 모델을 활용한 인과추론 도구 모음이에요.",
    "fields": [
-    "social"
+    "ai",
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "46ea9646f3610d0e",
-   "title_ko": "",
+   "title_ko": "파운데이션 모델 인과추론 도구",
    "type": "tool"
   }
  },

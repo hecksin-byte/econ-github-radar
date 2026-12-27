@@ -46,7 +46,6 @@
  "Development economics datasets. Updated regularly.": "개발경제학 데이터셋을 소개하는 블로그예요. 정기적으로 갱신한다고 해요.",
  "Discussing economic papers.": "경제학 논문을 두고 토론하는 곳이에요.",
  "EconR is a developing R package for econometric estimation with a consistent interface and model-specific missing-data handling.": "일관된 인터페이스로 계량경제 모형을 추정하는 R 패키지예요. 결측자료를 모형마다 따로 처리하고, 아직 개발 중이에요.",
- "Econometrics textbooks with code, redone in Python with StatsPAI and checked against Stata 18 number by number": "계량경제학 교재를 StatsPAI로 Python에서 다시 구현하고, Stata 18 결과와 숫자 단위로 대조했다고 소개해요.",
  "Economic modeling studio: 157 specialist agents and 114 skills for gap, DSGE, CGE, trade, climate and other econometric models. Also lets you work with each model as a plug-and-play lego set.": "gap, DSGE, CGE, 무역, 기후 등 경제모형을 다루는 전문 에이전트 157개와 스킬 114개를 모았다고 소개해요. 모형을 레고처럼 조립해 쓸 수 있다고 해요.",
  "Economic theory and the algorithms that solve economic models, formalised in Lean 4 against Mathlib": "경제이론과 경제모형을 푸는 알고리즘을 Mathlib 기반으로 Lean 4에서 형식화했어요.",
  "Economics Textbook (Openstax).": "OpenStax 경제학 교재의 저장소예요.",
