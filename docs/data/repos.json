@@ -30,7 +30,7 @@
   "first_seen": "2026-12-20",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-27",
   "queries": [
    "topic:econometrics"
   ],
@@ -104,7 +104,7 @@
   "queries": [
    "economists in:name,description"
   ],
-  "stars": 529,
+  "stars": 625,
   "topics": [
    "ecommerce-frontend",
    "eviews",
@@ -253,7 +253,7 @@
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 17,
+  "stars": 20,
   "topics": [
    "antigravity-plugin",
    "claude-code-plugin",
@@ -457,7 +457,7 @@
   "first_seen": "2026-12-05",
   "hidden": false,
   "language": "Jupyter Notebook",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-27",
   "queries": [
    "topic:econometrics",
    "topic:economics topic:awesome-list",
@@ -611,7 +611,7 @@
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 52,
+  "stars": 54,
   "topics": [
    "claude-plugin",
    "dofile",
@@ -752,7 +752,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-27",
   "queries": [
    "topic:econometrics"
   ],
@@ -841,7 +841,7 @@
   "queries": [
    "topic:open-data topic:economics"
   ],
-  "stars": 18,
+  "stars": 19,
   "topics": [
    "countries",
    "country-comparison",
@@ -914,7 +914,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 176,
+  "stars": 178,
   "topics": [
    "bayesian-inference",
    "forecasting",
@@ -969,7 +969,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 67,
+  "stars": 68,
   "topics": [
    "bloomberg-terminal",
    "finance",
@@ -1034,7 +1034,7 @@
    "topic:dsge",
    "topic:macroeconomics"
   ],
-  "stars": 16,
+  "stars": 17,
   "topics": [
    "ai-agents",
    "cge",
@@ -1102,7 +1102,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 731,
+  "stars": 733,
   "topics": [
    "applied-microeconomics",
    "awesome-list",

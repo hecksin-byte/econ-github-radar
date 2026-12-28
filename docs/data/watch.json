@@ -1764,7 +1764,7 @@
    }
   },
   "pushed_at": "2026-12-21",
-  "stars": 20,
+  "stars": 21,
   "url": "https://github.com/awelist/awesome-economics"
  },
  "awesomedata/awesome-public-datasets": {
@@ -2442,8 +2442,8 @@
     "text": "ZnajdzNajem Polish Rental Price Index - Open dataset of long-term residential rental market [...]"
    }
   },
-  "pushed_at": "2026-12-26",
-  "stars": 81207,
+  "pushed_at": "2026-12-27",
+  "stars": 81230,
   "url": "https://github.com/awesomedata/awesome-public-datasets"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
@@ -2454,6 +2454,11 @@
     "first_seen": "2026-12-04",
     "section": "",
     "text": ""
+   },
+   "https://brycewang-stanford.github.io/StatsPAI/zh/tasks": {
+    "first_seen": "2026-12-28",
+    "section": "2. 计算引擎：StatsPAI",
+    "text": "中文任务页"
    },
    "https://brycewang-stanford.github.io/statspai-book/zh": {
     "first_seen": "2026-12-25",
@@ -2904,8 +2909,8 @@
     "text": ""
    }
   },
-  "pushed_at": "2026-12-25",
-  "stars": 5699,
+  "pushed_at": "2026-12-27",
+  "stars": 5707,
   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"
  },
  "brycewang-stanford/Awesome-Journal-Skills": {
@@ -3066,6 +3071,7 @@
    },
    "https://guides.lib.purdue.edu/ft50": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-28",
     "section": "🚧 待办 —— 下一梯队扩展",
     "text": "FT50"
    },
@@ -3078,6 +3084,11 @@
     "first_seen": "2026-12-04",
     "section": "🚧 待办 —— 下一梯队扩展",
     "text": "UTD24"
+   },
+   "https://libguides.mcmaster.ca/ft-top50": {
+    "first_seen": "2026-12-28",
+    "section": "🚧 待办 —— 下一梯队扩展",
+    "text": "FT50"
    },
    "https://reap.fsi.stanford.edu": {
     "first_seen": "2026-12-04",
@@ -3095,8 +3106,8 @@
     "text": "FMS 高质量期刊 2025 版"
    }
   },
-  "pushed_at": "2026-12-02",
-  "stars": 1613,
+  "pushed_at": "2026-12-27",
+  "stars": 1616,
   "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
@@ -3685,6 +3696,11 @@
     "section": "经济学编程及相关教材",
     "text": "代码"
    },
+   "https://github.com/iangow/eap_py": {
+    "first_seen": "2026-12-28",
+    "section": "金融计量经济学",
+    "text": "代码"
+   },
    "https://github.com/intro-stat-learning/ISLP": {
     "first_seen": "2026-12-04",
     "section": "经济学编程及相关教材",
@@ -3799,6 +3815,11 @@
     "first_seen": "2026-12-08",
     "section": "时间序列与预测",
     "text": "*Time Series Analysis with Applications in R*"
+   },
+   "https://iangow.github.io/eap_py": {
+    "first_seen": "2026-12-28",
+    "section": "金融计量经济学",
+    "text": "配套读本"
    },
    "https://isps.yale.edu/field-experiments-design-analysis-and-interpretation": {
     "first_seen": "2026-12-08",
@@ -4345,6 +4366,11 @@
     "section": "入门与综合计量经济学",
     "text": "*A Guide to Modern Econometrics*"
    },
+   "https://www.wiley.com/en-us/empirical-asset-pricing-the-cross-section-of-stock-returns-p-9781118095041": {
+    "first_seen": "2026-12-28",
+    "section": "金融计量经济学",
+    "text": "*Empirical Asset Pricing: The Cross Section of Stock Returns*"
+   },
    "https://www.worldbank.org/en/programs/sief-trust-fund/publication/impact-evaluation-in-practice": {
     "first_seen": "2026-12-08",
     "section": "因果推断与政策评估",
@@ -4361,7 +4387,7 @@
     "text": "*Applied Econometrics with R*"
    }
   },
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-27",
   "stars": 16,
   "url": "https://github.com/brycewang-stanford/awesome-econometric-books-with-code"
  },
@@ -4711,7 +4737,7 @@
    }
   },
   "pushed_at": "2026-12-21",
-  "stars": 71,
+  "stars": 72,
   "url": "https://github.com/brycewang-stanford/lit-review-agent-tools"
  },
  "dkgaraujo/OpenSourcedMacroModels": {
@@ -5495,7 +5521,7 @@
    }
   },
   "pushed_at": "2026-12-21",
-  "stars": 1329,
+  "stars": 1330,
   "url": "https://github.com/handsome-rich/Awesome-Auto-Research-Tools"
  },
  "hanlulong/awesome-ai-for-economists": {
@@ -7512,7 +7538,7 @@
    }
   },
   "pushed_at": "2026-12-25",
-  "stars": 771,
+  "stars": 774,
   "url": "https://github.com/hanlulong/awesome-ai-for-economists"
  },
  "toddrjones/datasets": {
@@ -8682,7 +8708,7 @@
    }
   },
   "pushed_at": "2026-12-16",
-  "stars": 731,
+  "stars": 733,
   "url": "https://github.com/toddrjones/datasets"
  }
 }

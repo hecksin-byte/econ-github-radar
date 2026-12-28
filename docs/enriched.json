@@ -2110,21 +2110,38 @@
    "title_ko": "R 금융 리스크·포트폴리오 최적화",
    "type": "tool"
   },
-  "https://brycewang-stanford.github.io/awesome-econometric-books-with-code/?lang=zh": {
-   "at": "2026-12-27",
-   "by": "rule",
-   "desc_ko": "",
+  "https://brycewang-stanford.github.io/StatsPAI/zh/tasks": {
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "AI 실증연구 도구 StatsPAI의 작업별 안내를 중국어로 정리한 페이지예요.",
    "fields": [
-    "social"
+    "ai",
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "중국어 안내 페이지라, StatsPAI 사용법을 볼 때 참고할 수 있어요.",
+   "relevance": "support",
+   "section": "ai",
+   "src_hash": "b92b1a5b13a0554e",
+   "title_ko": "StatsPAI 중국어 작업 안내",
+   "type": "tool"
+  },
+  "https://brycewang-stanford.github.io/awesome-econometric-books-with-code/?lang=zh": {
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "계량경제학 교재와 코드 모음을 중국어로 볼 수 있는 웹페이지예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "1557be1a3333d441",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "계량 교재 코드 모음 중국어판",
+   "type": "list"
   },
   "https://brycewang-stanford.github.io/statspai-book": {
    "at": "2026-12-27",
@@ -2143,20 +2160,21 @@
    "type": "tool"
   },
   "https://brycewang-stanford.github.io/statspai-book/downloads/causal-inference-with-ai-agents-zh.pdf": {
-   "at": "2026-12-27",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "Causal Inference with AI Agents 교재의 중국어판 PDF예요.",
    "fields": [
-    "social"
+    "ai",
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "1d393b0081b632c5",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "AI 인과추론 교재 중국어 PDF",
+   "type": "course"
   },
   "https://brycewang-stanford.github.io/statspai-book/zh": {
    "at": "2026-12-25",
@@ -2208,20 +2226,20 @@
    "type": "course"
   },
   "https://brycewang-stanford.github.io/statspai-book/zh/07-cluster-block-power.html": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "StatsPAI 교재 7장으로, 군집과 블록 설계, 검정력 분석을 중국어로 다뤄요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "e9a853ce5c3e2200",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "군집·블록 설계와 검정력 장",
+   "type": "course"
   },
   "https://brycewang-stanford.github.io/statspai-book/zh/11-causal-graphs.html": {
    "at": "2026-12-26",
@@ -2954,20 +2972,20 @@
    "type": "paper"
   },
   "https://doi.org/10.1201/9781003226055": {
-   "at": "2026-12-08",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "Nick Huntington-Klein의 연구설계와 인과추론 입문 교재 The Effect예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "learn",
    "src_hash": "4bb65f462a96d8a3",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "The Effect 연구설계·인과성 교재",
+   "type": "course"
   },
   "https://doi.org/10.1596/978-0-8213-8028-4": {
    "at": "2026-12-08",
@@ -3251,20 +3269,21 @@
    "type": "tool"
   },
   "https://hobergphillips.tuck.dartmouth.edu": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "기업 공시 텍스트로 만든 산업분류와 경쟁 관계 데이터를 제공하는 라이브러리예요.",
    "fields": [
-    "social"
+    "finance",
+    "micro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "data",
    "src_hash": "1b0124cd5c5831dc",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Hoberg-Phillips 산업분류 데이터",
+   "type": "data"
   },
   "https://homepage.stat.uiowa.edu/~kchan/TSA.htm": {
    "at": "2026-12-09",
@@ -3280,6 +3299,23 @@
    "section": "learn",
    "src_hash": "79aa443bd9794672",
    "title_ko": "R 시계열 분석 교재",
+   "type": "course"
+  },
+  "https://iangow.github.io/eap_py": {
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "실증 회계·금융 연구 방법을 Python으로 익히는 온라인 교재예요.",
+   "fields": [
+    "finance",
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "bc05f646c156615c",
+   "title_ko": "실증 회계연구 Python 교재",
    "type": "course"
   },
   "https://isps.yale.edu/field-experiments-design-analysis-and-interpretation": {
@@ -3300,20 +3336,20 @@
    "type": "course"
   },
   "https://joshuagans.substack.com/p/my-ongoing-experiment-in-accelerating": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "경제학자 Joshua Gans가 AI로 연구를 가속하는 실험을 기록한 글이에요.",
    "fields": [
-    "social"
+    "ai"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "25f10fa2cd06425a",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "AI로 연구 속도를 높인 실험기",
+   "type": "reading"
   },
   "https://lfbeisermcgrath.github.io/rimpactevaluation": {
    "at": "2026-12-09",
@@ -3330,6 +3366,22 @@
    "src_hash": "b7f7e4c3e53de1d0",
    "title_ko": "영향평가 교재 R 버전",
    "type": "course"
+  },
+  "https://libguides.mcmaster.ca/ft-top50": {
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "Financial Times가 선정한 경영·경제 분야 학술지 50곳 목록을 McMaster 도서관이 정리한 페이지예요.",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경영학 중심 목록이지만, 투고처를 고를 때 참고할 수 있어요.",
+   "relevance": "support",
+   "section": "career",
+   "src_hash": "250ae4ac0734f57d",
+   "title_ko": "FT50 학술지 목록 안내",
+   "type": "list"
   },
   "https://link.springer.com/book/10.1007/978-0-387-75967-8": {
    "at": "2026-12-09",
@@ -4186,20 +4238,21 @@
    "type": "data"
   },
   "https://www.matteoiacoviello.com/ai_gpr.html": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "Matteo Iacoviello가 AI로 측정한 지정학적 위험(GPR) 지수 데이터예요.",
    "fields": [
-    "social"
+    "ai",
+    "macro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "4db4be54ecc4a98e",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "AI 기반 지정학적 위험 지수",
+   "type": "data"
   },
   "https://www.mheducation.com/highered/product/business-data-science-combining-machine-learning-economics-optimize-automate-accelerate-business-decisions-taddy/M9781260452778.html": {
    "at": "2026-12-11",
@@ -4219,84 +4272,89 @@
    "type": "course"
   },
   "https://www.nber.org/papers/w33777": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "생성형 AI 도입 이후 노동시장의 초기 변화를 분석한 NBER 워킹페이퍼예요.",
    "fields": [
-    "social"
+    "ai",
+    "micro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "9e286d5934994883",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "생성형 AI와 초기 노동시장 변화",
+   "type": "paper"
   },
   "https://www.nber.org/papers/w35588": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "AI 에이전트와 프롬프트 엔지니어링을 계량경제 코딩에 쓰는 방법을 다룬 NBER 워킹페이퍼예요.",
    "fields": [
-    "social"
+    "ai",
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "02747458cc02b8a1",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "AI 에이전트와 계량 코딩 연구",
+   "type": "paper"
   },
   "https://www.nber.org/papers/w35744": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "AI 시대에 신뢰할 수 있는 측정과 통계적 추론을 논의한 NBER 워킹페이퍼예요.",
    "fields": [
-    "social"
+    "ai",
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "664e8281080fe5a0",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "AI 시대의 측정과 추론 논문",
+   "type": "paper"
   },
   "https://www.nber.org/papers/w35782": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "출판된 경제학 연구를 재현하고 개선, 확장하는 LLM 워크플로를 소개한 NBER 워킹페이퍼예요.",
    "fields": [
-    "social"
+    "ai",
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "5073554a76b1563f",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "경제학 논문 재현용 LLM 워크플로",
+   "type": "paper"
   },
   "https://www.oecd.org/en/topics/policy-issues/productivity-and-long-term-growth/the-global-survey-on-ai-understanding-ai-adoption-and-use.html": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "기업과 개인의 AI 도입과 활용을 파악하려는 OECD의 글로벌 서베이예요.",
    "fields": [
-    "social"
+    "ai",
+    "macro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "3d40d7b2cf81a380",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "OECD AI 도입 글로벌 서베이",
+   "type": "data"
   },
   "https://www.openassetpricing.com": {
    "at": "2026-12-26",
@@ -4347,19 +4405,20 @@
    "type": "course"
   },
   "https://www.singstat.gov.sg/data-tools-services/singstat-mcp": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "싱가포르 통계청 데이터를 AI 에이전트가 MCP로 불러올 수 있게 한 서비스예요.",
    "fields": [
-    "social"
+    "ai",
+    "macro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "73b08ad8cecea20d",
-   "title_ko": "",
+   "title_ko": "싱가포르 통계청 MCP 서버",
    "type": "tool"
   },
   "https://www.stata-press.com/data/bas.html": {
@@ -4573,6 +4632,22 @@
    "title_ko": "Verbeek 현대 계량경제학 가이드",
    "type": "course"
   },
+  "https://www.wiley.com/en-us/empirical-asset-pricing-the-cross-section-of-stock-returns-p-9781118095041": {
+   "at": "2026-12-28",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "f4f9a064ea6a5086",
+   "title_ko": "",
+   "type": "tool"
+  },
   "https://www.worldbank.org/en/programs/sief-trust-fund/publication/impact-evaluation-in-practice": {
    "at": "2026-12-10",
    "by": "llm",
@@ -4591,20 +4666,21 @@
    "type": "course"
   },
   "https://www.worldbank.org/en/publication/wdr2026": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "세계은행이 인공지능이 개발에 주는 가능성을 다룬 2026년 세계개발보고서예요.",
    "fields": [
-    "social"
+    "ai",
+    "macro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "bb2e5492fa09af73",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "세계개발보고서 2026: AI의 가능성",
+   "type": "reading"
   },
   "https://www.york.ac.uk/economics/hedg/software": {
    "at": "2026-12-11",
@@ -4621,6 +4697,23 @@
    "section": "learn",
    "src_hash": "72ad9e1fccfbca25",
    "title_ko": "보건계량경제학 교재 Stata 코드",
+   "type": "course"
+  },
+  "iangow/eap_py": {
+   "at": "2026-12-28",
+   "by": "llm",
+   "desc_ko": "실증 회계·금융 연구 교재의 Python 코드를 담은 저장소예요.",
+   "fields": [
+    "finance",
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "learn",
+   "src_hash": "e6f04ffbaa424001",
+   "title_ko": "실증 회계연구 Python 코드",
    "type": "course"
   },
   "ingar30/reviewer": {
