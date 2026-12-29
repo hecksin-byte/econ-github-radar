@@ -676,7 +676,7 @@
     "text": "Zillow Data"
    }
   },
-  "pushed_at": "2026-12-23",
+  "pushed_at": "2026-12-28",
   "stars": 6,
   "url": "https://github.com/JovaniPink/awesome-economic-data"
  },
@@ -1480,7 +1480,7 @@
    }
   },
   "pushed_at": "2023-08-26",
-  "stars": 1802,
+  "stars": 1803,
   "url": "https://github.com/antontarasenko/awesome-economics"
  },
  "awelist/awesome-economics": {
@@ -1489,18 +1489,24 @@
   "links": {
    "http://creativecommons.org/licenses/by-sa/4.0": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "License",
     "text": ""
    },
    "https://buymeacoffee.com/brandonhimpfen": {
     "first_seen": "2026-12-04",
-    "section": "Awesome Economics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)",
+    "section": "Awesome Economics",
     "text": ""
    },
    "https://cran.r-project.org/web/views/Econometrics.html": {
     "first_seen": "2026-12-04",
     "section": "Econometrics & Modeling",
     "text": "R econometrics packages"
+   },
+   "https://creativecommons.org/publicdomain/zero/1.0": {
+    "first_seen": "2026-12-29",
+    "section": "License",
+    "text": ""
    },
    "https://data.oecd.org": {
     "first_seen": "2026-12-04",
@@ -1519,7 +1525,7 @@
    },
    "https://doi.org/10.5281/zenodo.19673332": {
     "first_seen": "2026-12-04",
-    "section": "Awesome Economics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)",
+    "section": "Awesome Economics",
     "text": ""
    },
    "https://ec.europa.eu/eurostat": {
@@ -1567,6 +1573,11 @@
     "section": "Related Awesome Lists",
     "text": "Awesome Data Science"
    },
+   "https://github.com/brandonhimpfen/awesome-lists": {
+    "first_seen": "2026-12-29",
+    "section": "Awesome Economics",
+    "text": ""
+   },
    "https://github.com/brandonhimpfen/awesome-public-policy": {
     "first_seen": "2026-12-04",
     "section": "Related Awesome Lists",
@@ -1579,7 +1590,7 @@
    },
    "https://github.com/brandonhimpfen/support": {
     "first_seen": "2026-12-04",
-    "section": "Awesome Economics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)",
+    "section": "Awesome Economics",
     "text": ""
    },
    "https://github.com/jessegrabowski/py-econ": {
@@ -1589,7 +1600,7 @@
    },
    "https://github.com/sponsors/brandonhimpfen": {
     "first_seen": "2026-12-04",
-    "section": "Awesome Economics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)",
+    "section": "Awesome Economics",
     "text": ""
    },
    "https://gretl.sourceforge.net": {
@@ -1604,7 +1615,7 @@
    },
    "https://ko-fi.com/brandonhimpfen": {
     "first_seen": "2026-12-04",
-    "section": "Awesome Economics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)",
+    "section": "Awesome Economics",
     "text": ""
    },
    "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html": {
@@ -1704,7 +1715,7 @@
    },
    "https://www.facebook.com/awesomelists": {
     "first_seen": "2026-12-04",
-    "section": "Awesome Economics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)",
+    "section": "Awesome Economics",
     "text": ""
    },
    "https://www.federalreserve.gov/econres.htm": {
@@ -1724,7 +1735,7 @@
    },
    "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ": {
     "first_seen": "2026-12-04",
-    "section": "Awesome Economics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)",
+    "section": "Awesome Economics",
     "text": ""
    },
    "https://www.povertyactionlab.org": {
@@ -1759,11 +1770,11 @@
    },
    "https://x.com/ListsAwesome": {
     "first_seen": "2026-12-04",
-    "section": "Awesome Economics [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)",
+    "section": "Awesome Economics",
     "text": ""
    }
   },
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-29",
   "stars": 21,
   "url": "https://github.com/awelist/awesome-economics"
  },
@@ -2442,13 +2453,13 @@
     "text": "ZnajdzNajem Polish Rental Price Index - Open dataset of long-term residential rental market [...]"
    }
   },
-  "pushed_at": "2026-12-27",
-  "stars": 81230,
+  "pushed_at": "2026-12-28",
+  "stars": 81245,
   "url": "https://github.com/awesomedata/awesome-public-datasets"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
   "baseline_date": "2026-12-04",
-  "description": "🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 78 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：78 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By CoPaper.AI from Stanford REAP, the team behind StatsPAI.",
+  "description": "🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 79 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：79 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By Stanford REAP × StatsPAI.",
   "links": {
    "https://awesome.re": {
     "first_seen": "2026-12-04",
@@ -2484,6 +2495,11 @@
     "first_seen": "2026-12-04",
     "section": "",
     "text": ""
+   },
+   "https://docs.astral.sh/uv": {
+    "first_seen": "2026-12-29",
+    "section": "3.2 手动安装",
+    "text": "uv"
    },
    "https://github.com/CuellarC05/vera-economic-intelligence": {
     "first_seen": "2026-12-04",
@@ -2909,76 +2925,157 @@
     "text": ""
    }
   },
-  "pushed_at": "2026-12-27",
-  "stars": 5707,
+  "pushed_at": "2026-12-29",
+  "stars": 5716,
   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"
  },
  "brycewang-stanford/Awesome-Journal-Skills": {
   "baseline_date": "2026-12-04",
-  "description": "Journal-specific Claude Code/Codex skill packs for AER, QJE, Nature, Cell, 管理世界, 经济研究 & 200+ more: what each journal expects on topic fit, identification, tables and referee responses. ｜ 覆盖主流期刊的 Claude Code/Codex 期刊技能包：各刊在选题、识别策略、表格规范与审稿回复上的要求。",
+  "description": "Submission skills for 740 journals and conferences (AER, QJE, Nature, Cell, NeurIPS, 管理世界, 经济研究), for Claude Code and other AI agents: topic fit, identification, writing, submission, referee responses. ｜ 740 本期刊与会议的投稿 Skill：选题、识别、写作、投稿到回复审稿，输入刊名即可找到安装命令。",
   "links": {
    "https://awesome.re": {
     "first_seen": "2026-12-04",
     "section": "Awesome Journal Skills (AJS)",
     "text": ""
    },
+   "https://brycewang-stanford.github.io/Awesome-Journal-Skills": {
+    "first_seen": "2026-12-29",
+    "section": "三步上手",
+    "text": "搜索你的期刊 →"
+   },
+   "https://brycewang-stanford.github.io/Awesome-Journal-Skills/rules/fees": {
+    "first_seen": "2026-12-29",
+    "section": "三步上手",
+    "text": "投稿费与版面费"
+   },
+   "https://brycewang-stanford.github.io/Awesome-Journal-Skills/rules/length": {
+    "first_seen": "2026-12-29",
+    "section": "三步上手",
+    "text": "篇幅、摘要与关键词"
+   },
+   "https://brycewang-stanford.github.io/Awesome-Journal-Skills/rules/review": {
+    "first_seen": "2026-12-29",
+    "section": "三步上手",
+    "text": "审稿方式、AI 使用与预印本"
+   },
+   "https://brycewang-stanford.github.io/StatsPAI/zh/tasks/ai-agents-mcp": {
+    "first_seen": "2026-12-29",
+    "section": "稿子里的数字：用 StatsPAI 跑出来",
+    "text": "智能体与 MCP 说明"
+   },
+   "https://brycewang-stanford.github.io/StatsPAI/zh/tasks/double-machine-learning": {
+    "first_seen": "2026-12-29",
+    "section": "稿子里的数字：用 StatsPAI 跑出来",
+    "text": "双重机器学习"
+   },
+   "https://brycewang-stanford.github.io/StatsPAI/zh/tasks/iv-2sls": {
+    "first_seen": "2026-12-29",
+    "section": "稿子里的数字：用 StatsPAI 跑出来",
+    "text": "工具变量"
+   },
+   "https://brycewang-stanford.github.io/StatsPAI/zh/tasks/regression-discontinuity": {
+    "first_seen": "2026-12-29",
+    "section": "稿子里的数字：用 StatsPAI 跑出来",
+    "text": "断点回归"
+   },
+   "https://brycewang-stanford.github.io/StatsPAI/zh/tasks/regression-tables": {
+    "first_seen": "2026-12-29",
+    "section": "稿子里的数字：用 StatsPAI 跑出来",
+    "text": "回归表导出"
+   },
+   "https://brycewang-stanford.github.io/StatsPAI/zh/tasks/staggered-did-python-packages": {
+    "first_seen": "2026-12-29",
+    "section": "稿子里的数字：用 StatsPAI 跑出来",
+    "text": "交错 DID"
+   },
+   "https://brycewang-stanford.github.io/StatsPAI/zh/tasks/stata-to-python": {
+    "first_seen": "2026-12-29",
+    "section": "稿子里的数字：用 StatsPAI 跑出来",
+    "text": "从 Stata 迁移"
+   },
+   "https://brycewang-stanford.github.io/StatsPAI/zh/tasks/synthetic-control": {
+    "first_seen": "2026-12-29",
+    "section": "稿子里的数字：用 StatsPAI 跑出来",
+    "text": "合成控制"
+   },
+   "https://brycewang-stanford.github.io/statspai-book/zh": {
+    "first_seen": "2026-12-29",
+    "section": "稿子里的数字：用 StatsPAI 跑出来",
+    "text": "《用 AI 智能体做因果推断》"
+   },
    "https://charteredabs.org/academic-journal-guide/academic-journal-guide-2024": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🚧 待办 —— 下一梯队扩展",
     "text": "ABS AJG 2024"
    },
    "https://copaper.ai": {
     "first_seen": "2026-12-04",
+    "section": "参与和更新",
+    "text": "CoPaper.AI"
+   },
+   "https://doi.org/10.21105/joss.10604": {
+    "first_seen": "2026-12-29",
     "section": "Awesome Journal Skills (AJS)",
     "text": ""
    },
    "https://github.com/Boom5426/Nature-Paper-Skills": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "自然科学 · 英文顶刊 —— 第三方收录",
     "text": "Nature-Paper-Skills"
    },
    "https://github.com/Galaxy-Dawn/claude-scholar": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🧭 快速浏览与布局指南",
     "text": "claude-scholar"
    },
    "https://github.com/Imbad0202/academic-research-skills": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🔗 相关项目",
     "text": "academic-research-skills"
    },
    "https://github.com/K-Dense-AI/claude-scientific-skills": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🔗 相关项目",
     "text": "claude-scientific-skills"
    },
    "https://github.com/K-Dense-AI/claude-scientific-writer": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🔗 相关项目",
     "text": "claude-scientific-writer"
    },
    "https://github.com/LeonChaoX/qinyan-academic-skills": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🔗 相关项目",
     "text": "qinyan-academic-skills"
    },
    "https://github.com/Master-cai/Research-Paper-Writing-Skills": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🔗 相关项目",
     "text": "Research-Paper-Writing-Skills"
    },
    "https://github.com/YANZHANLIN/literature-review-skill": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🔗 相关项目",
     "text": "literature-review-skill"
    },
    "https://github.com/Yuan1z0825/nature-skills": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🧭 快速浏览与布局指南",
     "text": "nature-skills"
    },
    "https://github.com/andrehuang/academic-writing-agents": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🔗 相关项目",
     "text": "academic-writing-agents"
    },
@@ -2989,23 +3086,39 @@
    },
    "https://github.com/brycewang-stanford/AER-skills": {
     "first_seen": "2026-12-04",
-    "section": "社会科学 · 英文顶刊 —— 深度独立包",
-    "text": "AER-skills"
+    "section": "效果如何",
+    "text": "/plugin marketplace add"
    },
    "https://github.com/brycewang-stanford/AER-skills.git": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "方式 B —— 手动拷贝",
     "text": "git clone"
    },
    "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills": {
     "first_seen": "2026-12-04",
-    "section": "🔗 相关项目",
+    "section": "StatsPAI ecosystem",
     "text": "Auto-Empirical-Research-Skills"
+   },
+   "https://github.com/brycewang-stanford/Free-Research-Crew": {
+    "first_seen": "2026-12-29",
+    "section": "StatsPAI ecosystem",
+    "text": "Free-Research-Crew"
+   },
+   "https://github.com/brycewang-stanford/Paper-WorkFlow": {
+    "first_seen": "2026-12-29",
+    "section": "StatsPAI ecosystem",
+    "text": "Paper-WorkFlow"
    },
    "https://github.com/brycewang-stanford/StatsPAI": {
     "first_seen": "2026-12-04",
     "section": "Awesome Journal Skills (AJS)",
     "text": ""
+   },
+   "https://github.com/brycewang-stanford/awesome-econometric-books-with-code": {
+    "first_seen": "2026-12-29",
+    "section": "StatsPAI ecosystem",
+    "text": "awesome-econometric-books-with-code"
    },
    "https://github.com/brycewang-stanford/awesome-journal-skills": {
     "first_seen": "2026-12-04",
@@ -3019,53 +3132,78 @@
     "section": "🗂 仓库结构",
     "text": "git clone"
    },
+   "https://github.com/brycewang-stanford/p-hacking-lab": {
+    "first_seen": "2026-12-29",
+    "section": "StatsPAI ecosystem",
+    "text": "p-hacking-lab"
+   },
+   "https://github.com/brycewang-stanford/stata-code": {
+    "first_seen": "2026-12-29",
+    "section": "StatsPAI ecosystem",
+    "text": "stata-code"
+   },
+   "https://github.com/brycewang-stanford/statspai-book": {
+    "first_seen": "2026-12-29",
+    "section": "StatsPAI ecosystem",
+    "text": "statspai-book"
+   },
    "https://github.com/hanlulong/econ-paper-review-skill": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "通用研究工具 —— 第三方收录",
     "text": "econ-paper-review-skill"
    },
    "https://github.com/hanlulong/econ-slides-skill": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "通用研究工具 —— 第三方收录",
     "text": "econ-slides-skill"
    },
    "https://github.com/hanlulong/econ-writing-skill": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "通用研究工具 —— 第三方收录",
     "text": "econ-writing-skill"
    },
    "https://github.com/jaechang-hits/SciAgent-Skills": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🔗 相关项目",
     "text": "SciAgent-Skills"
    },
    "https://github.com/k-dense-ai/scientific-agent-skills": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🔗 相关项目",
     "text": "scientific-agent-skills"
    },
    "https://github.com/kgraph57/paper-writer-skill": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🔗 相关项目",
     "text": "paper-writer-skill"
    },
    "https://github.com/lingzhi227/agent-research-skills": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🔗 相关项目",
     "text": "agent-research-skills"
    },
    "https://github.com/lishix520/academic-paper-skills": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🔗 相关项目",
     "text": "academic-paper-skills"
    },
    "https://github.com/neuromechanist/research-skills": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🔗 相关项目",
     "text": "research-skills"
    },
    "https://github.com/zLanqing/codex-claude-academic-skills": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🧭 快速浏览与布局指南",
     "text": "codex-claude-academic-skills"
    },
@@ -3077,37 +3215,47 @@
    },
    "https://ideas.repec.org/top/top.journals.all.html": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🚧 待办 —— 下一梯队扩展",
     "text": "RePEc / IDEAS 经济学聚合排名"
    },
    "https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/list-of-journals": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🚧 待办 —— 下一梯队扩展",
     "text": "UTD24"
    },
    "https://libguides.mcmaster.ca/ft-top50": {
     "first_seen": "2026-12-28",
+    "removed": "2026-12-29",
     "section": "🚧 待办 —— 下一梯队扩展",
     "text": "FT50"
    },
-   "https://reap.fsi.stanford.edu": {
-    "first_seen": "2026-12-04",
+   "https://pypi.org/project/StatsPAI": {
+    "first_seen": "2026-12-29",
     "section": "Awesome Journal Skills (AJS)",
     "text": ""
    },
+   "https://reap.fsi.stanford.edu": {
+    "first_seen": "2026-12-04",
+    "section": "参与和更新",
+    "text": "Stanford REAP"
+   },
    "https://rwskc.zust.edu.cn/__local/C/2D/AB/B2AE8C5DC9C1A75618611EE3F00_2F8A1CF6_3DC4D.pdf": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🚧 待办 —— 下一梯队扩展",
     "text": "CSSCI 2023–2024 来源期刊目录"
    },
    "https://www.fms-journal.net/news/2720": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "🚧 待办 —— 下一梯队扩展",
     "text": "FMS 高质量期刊 2025 版"
    }
   },
-  "pushed_at": "2026-12-27",
-  "stars": 1616,
+  "pushed_at": "2026-12-29",
+  "stars": 1654,
   "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
@@ -3214,10 +3362,15 @@
     "section": "我们自己的教材（斯坦福大学 REAP 团队）",
     "text": "*Causal Inference with AI Agents*"
    },
+   "https://brycewang-stanford.github.io/statspai-book/downloads/causal-inference-with-ai-agents-zh.epub": {
+    "first_seen": "2026-12-29",
+    "section": "计量经济学教材及其代码：StatsPAI 复现与 Stata 核对",
+    "text": "免费 EPUB"
+   },
    "https://brycewang-stanford.github.io/statspai-book/downloads/causal-inference-with-ai-agents-zh.pdf": {
     "first_seen": "2026-12-27",
     "section": "计量经济学教材及其代码：StatsPAI 复现与 Stata 核对",
-    "text": "PDF"
+    "text": "免费 PDF"
    },
    "https://brycewang-stanford.github.io/statspai-book/zh": {
     "first_seen": "2026-12-25",
@@ -4387,8 +4540,8 @@
     "text": "*Applied Econometrics with R*"
    }
   },
-  "pushed_at": "2026-12-27",
-  "stars": 16,
+  "pushed_at": "2026-12-28",
+  "stars": 18,
   "url": "https://github.com/brycewang-stanford/awesome-econometric-books-with-code"
  },
  "brycewang-stanford/lit-review-agent-tools": {
@@ -4736,7 +4889,7 @@
     "text": "awesome-ai-auto-research"
    }
   },
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-28",
   "stars": 72,
   "url": "https://github.com/brycewang-stanford/lit-review-agent-tools"
  },
@@ -5067,7 +5220,7 @@
    }
   },
   "pushed_at": "2025-07-16",
-  "stars": 206,
+  "stars": 207,
   "url": "https://github.com/dkgaraujo/OpenSourcedMacroModels"
  },
  "handsome-rich/Awesome-Auto-Research-Tools": {
@@ -5154,6 +5307,11 @@
     "section": "⚙️ Research Implementation & Experimentation",
     "text": "Stanford. Nature 2026. Turns research papers and their codebases into MCP servers and reusable skills, exposing scientific methods, data, and workflows as callable tools. [[paper]]() · Tools: Agent Sk"
    },
+   "https://arxiv.org/abs/2509.19349": {
+    "first_seen": "2026-12-29",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "Sakana AI. ICLR 2026. Evolves programs for scientific discovery, with an ensemble of LLMs as mutation operators, a solution archive shared across islands, and parallel evaluation locally or on Slurm. "
+   },
    "https://arxiv.org/abs/2509.26603": {
     "first_seen": "2026-12-04",
     "section": "🧪 Autonomous Research Systems",
@@ -5163,6 +5321,11 @@
     "first_seen": "2026-12-04",
     "section": "📚 Deep Research & Literature Synthesis",
     "text": "Alibaba. Open-weight Tongyi-DeepResearch-30B-A3B model for long-horizon information seeking, with ReAct and IterResearch-based heavy inference modes. [[paper]]() · Tools: Custom (ReAct, IterResearch, "
+   },
+   "https://arxiv.org/abs/2511.11793": {
+    "first_seen": "2026-12-29",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "MiroMind AI. Open-weight deep research agent models (MiroThinker-1.7, 30B and 235B) with a 256K context window and up to 300 tool calls per task, released with the agent framework and benchmark evalua"
    },
    "https://arxiv.org/abs/2512.07921": {
     "first_seen": "2026-12-04",
@@ -5198,6 +5361,11 @@
     "first_seen": "2026-12-04",
     "section": "⚙️ Research Implementation & Experimentation",
     "text": "COLM 2026. Infrastructure for autoresearch-style experiment loops. Parallel coding agents share findings and reusable skills, while graders evaluate attempts; supports multi-island exploration and mig"
+   },
+   "https://arxiv.org/abs/2604.05018": {
+    "first_seen": "2026-12-29",
+    "section": "✍️ Academic Writing & Communication",
+    "text": "Google. COLM 2026. Multi-agent pipeline that turns an idea and experiment logs into a LaTeX manuscript, with agents for outlining, literature review, section writing, refinement, and plotting. [[paper"
    },
    "https://arxiv.org/abs/2605.03042": {
     "first_seen": "2026-12-04",
@@ -5238,6 +5406,11 @@
     "first_seen": "2026-12-04",
     "section": "",
     "text": ""
+   },
+   "https://github.com/54yyyu/zotero-mcp": {
+    "first_seen": "2026-12-29",
+    "section": "🔧 Research Skills & Plugin Collections",
+    "text": "zotero-mcp"
    },
    "https://github.com/AgentAlphaAGI/Idea2Paper": {
     "first_seen": "2026-12-04",
@@ -5339,6 +5512,11 @@
     "section": "⚙️ Research Implementation & Experimentation",
     "text": "MLE-agent"
    },
+   "https://github.com/MiroMindAI/MiroThinker": {
+    "first_seen": "2026-12-29",
+    "section": "📚 Deep Research & Literature Synthesis",
+    "text": "MiroThinker"
+   },
    "https://github.com/OpenHands/OpenHands": {
     "first_seen": "2026-12-04",
     "section": "⚙️ Research Implementation & Experimentation",
@@ -5394,6 +5572,11 @@
     "section": "🧪 Autonomous Research Systems",
     "text": "AI-Scientist-v3"
    },
+   "https://github.com/SakanaAI/ShinkaEvolve": {
+    "first_seen": "2026-12-29",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "ShinkaEvolve"
+   },
    "https://github.com/SamuelSchmidgall/AgentLaboratory": {
     "first_seen": "2026-12-04",
     "section": "🧪 Autonomous Research Systems",
@@ -5429,10 +5612,25 @@
     "section": "🧪 Autonomous Research Systems",
     "text": "AutoResearchClaw"
    },
+   "https://github.com/algorithmicsuperintelligence/openevolve": {
+    "first_seen": "2026-12-29",
+    "section": "⚙️ Research Implementation & Experimentation",
+    "text": "OpenEvolve"
+   },
    "https://github.com/assafelovic/gpt-researcher": {
     "first_seen": "2026-12-04",
     "section": "📚 Deep Research & Literature Synthesis",
     "text": "GPT Researcher"
+   },
+   "https://github.com/binary-husky/gpt_academic": {
+    "first_seen": "2026-12-29",
+    "section": "✍️ Academic Writing & Communication",
+    "text": "GPT Academic"
+   },
+   "https://github.com/blazickjp/arxiv-mcp-server": {
+    "first_seen": "2026-12-29",
+    "section": "🔧 Research Skills & Plugin Collections",
+    "text": "arxiv-mcp-server"
    },
    "https://github.com/bytedance/deer-flow": {
     "first_seen": "2026-12-04",
@@ -5448,6 +5646,11 @@
     "first_seen": "2026-12-04",
     "section": "⚙️ Research Implementation & Experimentation",
     "text": "Paper2Code"
+   },
+   "https://github.com/google-research/paper-orchestra": {
+    "first_seen": "2026-12-29",
+    "section": "✍️ Academic Writing & Communication",
+    "text": "PaperOrchestra"
    },
    "https://github.com/jmiao24/Paper2Agent": {
     "first_seen": "2026-12-04",
@@ -5476,8 +5679,14 @@
    },
    "https://github.com/nishiwen1214/ChatReviewer": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-29",
     "section": "✍️ Academic Writing & Communication",
     "text": "ChatReviewer"
+   },
+   "https://github.com/owner/repo": {
+    "first_seen": "2026-12-29",
+    "section": "🤝 Contributing",
+    "text": "Add the entry to both `README.md` and `README_CN.md`, in the same category, and link to the project as ``. A check on your PR verifies this and the star count."
    },
    "https://github.com/snap-stanford/Biomni": {
     "first_seen": "2026-12-04",
@@ -5488,6 +5697,11 @@
     "first_seen": "2026-12-04",
     "section": "📚 Deep Research & Literature Synthesis",
     "text": "STORM"
+   },
+   "https://github.com/synthetic-sciences/OpenScience": {
+    "first_seen": "2026-12-29",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "OpenScience"
    },
    "https://github.com/tmgthb/Autonomous-Agents": {
     "first_seen": "2026-12-04",
@@ -5520,7 +5734,7 @@
     "text": "View the interactive Star History chart"
    }
   },
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-29",
   "stars": 1330,
   "url": "https://github.com/handsome-rich/Awesome-Auto-Research-Tools"
  },
@@ -7538,7 +7752,7 @@
    }
   },
   "pushed_at": "2026-12-25",
-  "stars": 774,
+  "stars": 776,
   "url": "https://github.com/hanlulong/awesome-ai-for-economists"
  },
  "toddrjones/datasets": {
@@ -8708,7 +8922,7 @@
    }
   },
   "pushed_at": "2026-12-16",
-  "stars": 733,
+  "stars": 735,
   "url": "https://github.com/toddrjones/datasets"
  }
 }

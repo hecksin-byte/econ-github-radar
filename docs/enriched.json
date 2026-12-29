@@ -1,5 +1,21 @@
 {
  "items": {
+  "54yyyu/zotero-mcp": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "AI 어시스턴트가 Zotero 문헌 라이브러리에 접근하도록 연결하는 MCP 서버예요.",
+   "fields": [
+    "ai"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 전용은 아니지만, 문헌 관리를 AI와 연결할 때 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "ai",
+   "src_hash": "da482fb8053f7ca5",
+   "title_ko": "Zotero 연동 MCP 서버",
+   "type": "tool"
+  },
   "ai-eastmoney/eastmoneymcp": {
    "at": "2026-12-18",
    "by": "llm",
@@ -33,6 +49,22 @@
    "src_hash": "c0a14bb4dd20e072",
    "title_ko": "일본 금융·경제 데이터 모음",
    "type": "list"
+  },
+  "algorithmicsuperintelligence/openevolve": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "LLM으로 코드를 반복 개선하며 해법을 탐색하는 오픈소스 진화 도구예요.",
+   "fields": [
+    "ai"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "알고리즘 최적화용이라 경제학 연구 활용도는 낮아요.",
+   "relevance": "low",
+   "section": "ai",
+   "src_hash": "df285b4d0536f7ee",
+   "title_ko": "오픈소스 LLM 코드 진화 도구",
+   "type": "tool"
   },
   "allrates-today/central-bank-exchange-rates": {
    "at": "2026-12-16",
@@ -182,6 +214,22 @@
    "title_ko": "베이지안 계량 교재 R 프로그램",
    "type": "course"
   },
+  "binary-husky/gpt_academic": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "LLM으로 논문 번역, 교정, 요약 같은 학술 작업을 돕는 도구예요.",
+   "fields": [
+    "ai"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 전용은 아니지만, 논문 교정과 번역에 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "ai",
+   "src_hash": "99136a93d93ba128",
+   "title_ko": "LLM 학술 글쓰기 보조 도구",
+   "type": "tool"
+  },
   "bis-med-it/marco-bis": {
    "at": "2026-12-27",
    "by": "llm",
@@ -197,6 +245,38 @@
    "section": "ai",
    "src_hash": "a10170a57a0a71cf",
    "title_ko": "BIS 경제학자용 AI 에이전트 스킬",
+   "type": "tool"
+  },
+  "blazickjp/arxiv-mcp-server": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "AI 어시스턴트가 arXiv 논문을 검색하고 읽도록 연결하는 MCP 서버예요.",
+   "fields": [
+    "ai"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 전용은 아니지만, 문헌 검색 자동화에 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "ai",
+   "src_hash": "6702c1a5f0449443",
+   "title_ko": "arXiv 논문 검색 MCP 서버",
+   "type": "tool"
+  },
+  "brandonhimpfen/awesome-lists": {
+   "at": "2026-12-29",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "2d57e8802aeb326c",
+   "title_ko": "",
    "type": "tool"
   },
   "brokeexee/orb": {
@@ -216,9 +296,9 @@
    "type": "tool"
   },
   "brycewang-stanford/auto-empirical-research-skills": {
-   "at": "2026-12-16",
+   "at": "2026-12-29",
    "by": "llm",
-   "desc_ko": "사회과학 8개 분야의 재현 가능한 실증연구를 돕는 에이전트 스킬을 78개 합집, 1,100개 이상 모았어요. 저장소 119개의 스킬 23,000개 이상을 정리한 지도도 있어요.",
+   "desc_ko": "사회과학 8개 분야의 재현 가능한 실증연구를 돕는 에이전트 스킬 1,100개 이상을 79개 모음으로 정리했어요.",
    "fields": [
     "ai",
     "social"
@@ -228,7 +308,7 @@
    "reason_ko": "",
    "relevance": "core",
    "section": "ai",
-   "src_hash": "8cec05103495f6a8",
+   "src_hash": "a67e7357ce691e32",
    "title_ko": "실증연구용 AI 에이전트 스킬 모음",
    "type": "list"
   },
@@ -249,21 +329,37 @@
    "type": "list"
   },
   "brycewang-stanford/awesome-journal-skills": {
-   "at": "2026-12-05",
-   "by": "manual",
-   "desc_ko": "AER, QJE, Nature 등 학술지 200곳 이상에 맞춘 Claude Code와 Codex용 스킬이에요. 식별, 표, 심사 답변 등에서 각 학술지가 기대하는 바를 담았어요.",
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "AER, QJE 등 학술지와 학회 740곳의 투고 스킬을 Claude Code 같은 AI 에이전트용으로 모았어요. 주제 적합성부터 심사 답변까지 다뤄요.",
    "fields": [
     "ai",
     "social"
    ],
    "labels_by": "manual",
-   "model": null,
-   "reason_ko": "연구 내용보다 투고 형식에 가깝지만, 투고 전 점검에 쓸 수 있어요.",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 전용은 아니지만, 투고 준비와 심사 대응에 쓸 수 있어요.",
    "relevance": "support",
    "section": "ai",
-   "src_hash": "004ef6ffbca24c35",
-   "title_ko": "학술지별 투고 준비 스킬 모음",
+   "src_hash": "3159621c8ac1f819",
+   "title_ko": "학술지 740곳 투고용 AI 스킬 모음",
    "type": "list"
+  },
+  "brycewang-stanford/free-research-crew": {
+   "at": "2026-12-29",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "c4c1b5c50e07554a",
+   "title_ko": "",
+   "type": "tool"
   },
   "brycewang-stanford/lit-review-agent-tools": {
    "at": "2026-12-05",
@@ -315,6 +411,38 @@
    "title_ko": "코딩 에이전트의 p-해킹 실험",
    "type": "paper"
   },
+  "brycewang-stanford/paper-workflow": {
+   "at": "2026-12-29",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "afe3371b7d065646",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "brycewang-stanford/stata-code": {
+   "at": "2026-12-29",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "workflow",
+   "src_hash": "8762bfac615f0f4c",
+   "title_ko": "",
+   "type": "tool"
+  },
   "brycewang-stanford/statspai": {
    "at": "2026-12-27",
    "by": "llm",
@@ -329,6 +457,22 @@
    "section": "method",
    "src_hash": "58df786202f0b924",
    "title_ko": "StatsPAI 계량분석 라이브러리",
+   "type": "tool"
+  },
+  "brycewang-stanford/statspai-book": {
+   "at": "2026-12-29",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "8cc7e2709163d9cc",
+   "title_ko": "",
    "type": "tool"
   },
   "calmeida2008/eviews": {
@@ -1894,6 +2038,22 @@
    "title_ko": "스페인 통계청 INE MCP 서버",
    "type": "tool"
   },
+  "google-research/paper-orchestra": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "아이디어와 실험 기록으로 LaTeX 원고를 만드는 Google Research의 에이전트 파이프라인이에요.",
+   "fields": [
+    "ai"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 전용은 아니지만, 초고 작성 자동화에 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "ai",
+   "src_hash": "8099009128692a5d",
+   "title_ko": "멀티 에이전트 논문 작성 도구",
+   "type": "tool"
+  },
   "handsome-rich/awesome-auto-research-tools": {
    "at": "2026-12-05",
    "by": "manual",
@@ -1976,6 +2136,54 @@
    "src_hash": "1ef2087ae62d1276",
    "title_ko": "LLM의 알고리즘 담합 연구",
    "type": "paper"
+  },
+  "https://arxiv.org/abs/2509.19349": {
+   "at": "2026-12-29",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "b5cafcf1431366c6",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://arxiv.org/abs/2511.11793": {
+   "at": "2026-12-29",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "33b19b3da31026b6",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://arxiv.org/abs/2604.05018": {
+   "at": "2026-12-29",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "3a374d3f760caa24",
+   "title_ko": "",
+   "type": "tool"
   },
   "https://asdar-book.org": {
    "at": "2026-12-09",
@@ -2110,6 +2318,70 @@
    "title_ko": "R 금융 리스크·포트폴리오 최적화",
    "type": "tool"
   },
+  "https://brycewang-stanford.github.io/Awesome-Journal-Skills": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "학술지 이름을 입력해 해당 투고 스킬과 설치 명령을 찾을 수 있는 검색 페이지예요.",
+   "fields": [
+    "ai"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "분야 전용은 아니지만, 투고할 학술지 규정을 찾을 때 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "ai",
+   "src_hash": "b46ddb155560c620",
+   "title_ko": "학술지 투고 스킬 검색 페이지",
+   "type": "tool"
+  },
+  "https://brycewang-stanford.github.io/Awesome-Journal-Skills/rules/fees": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "학술지별 투고료와 게재료 정보를 정리한 페이지예요.",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "연구 내용과는 무관하지만, 투고 비용을 비교할 때 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "b086a573782ec650",
+   "title_ko": "학술지별 투고료와 게재료 정리",
+   "type": "reading"
+  },
+  "https://brycewang-stanford.github.io/Awesome-Journal-Skills/rules/length": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "학술지별 원고 분량, 초록, 키워드 규정을 정리한 페이지예요.",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "연구 내용과는 무관하지만, 원고 형식을 맞출 때 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "cf405f3bf4b7ba85",
+   "title_ko": "학술지별 분량·초록·키워드 규정",
+   "type": "reading"
+  },
+  "https://brycewang-stanford.github.io/Awesome-Journal-Skills/rules/review": {
+   "at": "2026-12-29",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "694e49b73c88766c",
+   "title_ko": "",
+   "type": "tool"
+  },
   "https://brycewang-stanford.github.io/StatsPAI/zh/tasks": {
    "at": "2026-12-28",
    "by": "llm",
@@ -2126,6 +2398,135 @@
    "src_hash": "b92b1a5b13a0554e",
    "title_ko": "StatsPAI 중국어 작업 안내",
    "type": "tool"
+  },
+  "https://brycewang-stanford.github.io/StatsPAI/zh/tasks/ai-agents-mcp": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "StatsPAI를 AI 에이전트와 MCP로 연결해 쓰는 방법을 설명한 문서예요.",
+   "fields": [
+    "ai",
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "도구 사용 안내라서, 에이전트로 분석을 돌릴 때 참고할 수 있어요.",
+   "relevance": "support",
+   "section": "ai",
+   "src_hash": "f4de35a0f1fed6eb",
+   "title_ko": "StatsPAI 에이전트·MCP 연동 안내",
+   "type": "reading"
+  },
+  "https://brycewang-stanford.github.io/StatsPAI/zh/tasks/double-machine-learning": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "StatsPAI로 이중 기계학습(DML) 추정을 하는 방법을 설명한 문서예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "747644e60da9ae6d",
+   "title_ko": "StatsPAI 이중 기계학습 사용법",
+   "type": "reading"
+  },
+  "https://brycewang-stanford.github.io/StatsPAI/zh/tasks/iv-2sls": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "StatsPAI로 도구변수와 2SLS 추정을 하는 방법을 설명한 문서예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "9316a9be7bc2ae08",
+   "title_ko": "StatsPAI 도구변수·2SLS 사용법",
+   "type": "reading"
+  },
+  "https://brycewang-stanford.github.io/StatsPAI/zh/tasks/regression-discontinuity": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "StatsPAI로 회귀불연속(RD) 분석을 하는 방법을 설명한 문서예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "f0c6df9f7ca07bb5",
+   "title_ko": "StatsPAI 회귀불연속 분석 사용법",
+   "type": "reading"
+  },
+  "https://brycewang-stanford.github.io/StatsPAI/zh/tasks/regression-tables": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "StatsPAI로 추정한 회귀 결과를 논문용 표로 내보내는 방법을 설명해요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "8fc5836e5160d302",
+   "title_ko": "StatsPAI 회귀표 내보내기 안내",
+   "type": "reading"
+  },
+  "https://brycewang-stanford.github.io/StatsPAI/zh/tasks/staggered-did-python-packages": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "처치 시점이 다른 DID 분석을 StatsPAI와 Python 패키지로 하는 방법을 설명해요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "1d4e8280b23c86c9",
+   "title_ko": "시차 도입 DID Python 패키지 안내",
+   "type": "reading"
+  },
+  "https://brycewang-stanford.github.io/StatsPAI/zh/tasks/stata-to-python": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "Stata 분석 코드를 StatsPAI 기반 Python으로 옮기는 방법을 설명한 문서예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "76d3015648cdad26",
+   "title_ko": "Stata에서 Python으로 옮기기 안내",
+   "type": "reading"
+  },
+  "https://brycewang-stanford.github.io/StatsPAI/zh/tasks/synthetic-control": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "StatsPAI로 합성통제법 분석을 하는 방법을 설명한 문서예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "9cfa548e0d1b3d88",
+   "title_ko": "StatsPAI 합성통제법 사용법",
+   "type": "reading"
   },
   "https://brycewang-stanford.github.io/awesome-econometric-books-with-code/?lang=zh": {
    "at": "2026-12-28",
@@ -2159,22 +2560,37 @@
    "title_ko": "",
    "type": "tool"
   },
-  "https://brycewang-stanford.github.io/statspai-book/downloads/causal-inference-with-ai-agents-zh.pdf": {
-   "at": "2026-12-28",
-   "by": "llm",
-   "desc_ko": "Causal Inference with AI Agents 교재의 중국어판 PDF예요.",
+  "https://brycewang-stanford.github.io/statspai-book/downloads/causal-inference-with-ai-agents-zh.epub": {
+   "at": "2026-12-29",
+   "by": "rule",
+   "desc_ko": "",
    "fields": [
-    "ai",
-    "econometrics"
+    "social"
    ],
-   "labels_by": "llm",
-   "model": "claude-opus-5-5",
+   "labels_by": "rule",
+   "model": null,
    "reason_ko": "",
-   "relevance": "core",
-   "section": "ai",
-   "src_hash": "1d393b0081b632c5",
-   "title_ko": "AI 인과추론 교재 중국어 PDF",
-   "type": "course"
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "93ce05d78c88aaab",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "https://brycewang-stanford.github.io/statspai-book/downloads/causal-inference-with-ai-agents-zh.pdf": {
+   "at": "2026-12-29",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "1ae85cb6ba172b12",
+   "title_ko": "",
+   "type": "tool"
   },
   "https://brycewang-stanford.github.io/statspai-book/zh": {
    "at": "2026-12-25",
@@ -2806,6 +3222,22 @@
    "title_ko": "단위근·공적분 검정 R 패키지",
    "type": "tool"
   },
+  "https://creativecommons.org/publicdomain/zero/1.0": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "저작권을 포기하고 자료를 퍼블릭 도메인으로 공개하는 CC0 1.0 라이선스 안내예요.",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "목록의 라이선스 표기일 뿐이라 연구 활용도는 낮아요.",
+   "relevance": "low",
+   "section": "community",
+   "src_hash": "5b612c6905484295",
+   "title_ko": "CC0 퍼블릭 도메인 라이선스",
+   "type": "reading"
+  },
   "https://data.imf.org/en/datasets/IMF:WP_GFA/IMF:GFA": {
    "at": "2026-12-26",
    "by": "llm",
@@ -2854,6 +3286,22 @@
    "src_hash": "ee7b8ea8a44414c4",
    "title_ko": "세계은행 DIME 연구용 AI 교육",
    "type": "course"
+  },
+  "https://docs.astral.sh/uv": {
+   "at": "2026-12-29",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "e6184ce10e266134",
+   "title_ko": "",
+   "type": "tool"
   },
   "https://docs.datacommons.org/mcp": {
    "at": "2026-12-26",
@@ -3002,6 +3450,22 @@
    "src_hash": "c5ea988034242996",
    "title_ko": "세계은행 영향평가 핸드북",
    "type": "course"
+  },
+  "https://doi.org/10.21105/joss.10604": {
+   "at": "2026-12-29",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "bc1bb375c2626117",
+   "title_ko": "",
+   "type": "tool"
   },
   "https://doi.org/10.60600/YU/VUH8KD": {
    "at": "2026-12-09",
@@ -3741,6 +4205,22 @@
    "src_hash": "b8571249f0b9c52b",
    "title_ko": "베이지안 계량 교재 예제 자료",
    "type": "course"
+  },
+  "https://pypi.org/project/StatsPAI": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "PyPI에서 설치할 수 있는 StatsPAI 패키지 페이지예요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "e407a4be3740c536",
+   "title_ko": "StatsPAI Python 계량 패키지",
+   "type": "tool"
   },
   "https://raw.githubusercontent.com/lfbeisermcgrath/rimpactevaluation/master/data/evaluation.dta": {
    "at": "2026-12-09",
@@ -4633,20 +5113,21 @@
    "type": "course"
   },
   "https://www.wiley.com/en-us/empirical-asset-pricing-the-cross-section-of-stock-returns-p-9781118095041": {
-   "at": "2026-12-28",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "주식 수익률 횡단면을 다루는 교재 Empirical Asset Pricing의 출판사 페이지예요.",
    "fields": [
-    "social"
+    "finance",
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "learn",
    "src_hash": "f4f9a064ea6a5086",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "실증 자산가격결정 교재",
+   "type": "course"
   },
   "https://www.worldbank.org/en/programs/sief-trust-fund/publication/impact-evaluation-in-practice": {
    "at": "2026-12-10",
@@ -5082,6 +5563,22 @@
    "title_ko": "거시경제학 계량방법 강의",
    "type": "course"
   },
+  "miromindai/mirothinker": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "MiroMind AI의 공개 가중치 딥리서치 에이전트 모델과 프레임워크 저장소예요.",
+   "fields": [
+    "ai"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "범용 도구지만, 문헌 조사와 자료 탐색 자동화에 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "ai",
+   "src_hash": "e2c6188e73bc10d2",
+   "title_ko": "MiroThinker 딥리서치 에이전트",
+   "type": "tool"
+  },
   "narunraman/steer": {
    "at": "2026-12-27",
    "by": "llm",
@@ -5114,6 +5611,22 @@
    "section": "ai",
    "src_hash": "cc007f3fe659528b",
    "title_ko": "Our World in Data 에이전트 스킬",
+   "type": "tool"
+  },
+  "owner/repo": {
+   "at": "2026-12-29",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "6dba018911a3357d",
+   "title_ko": "",
    "type": "tool"
   },
   "packtpublishing/causal-inference-and-discovery-in-python": {
@@ -5231,6 +5744,22 @@
    "title_ko": "다중 자산 캔들 예측 터미널",
    "type": "tool"
   },
+  "sakanaai/shinkaevolve": {
+   "at": "2026-12-29",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "7d4080859b1d9de0",
+   "title_ko": "",
+   "type": "tool"
+  },
   "samlazs/libre-terminal": {
    "at": "2026-12-05",
    "by": "manual",
@@ -5264,6 +5793,23 @@
    "title_ko": "인과추론·연구 설계 강의 자료",
    "type": "course"
   },
+  "songgaozzz/econ-calendar": {
+   "at": "2026-12-29",
+   "by": "llm",
+   "desc_ko": "미국, 브라질, 아르헨티나, 중국의 거시 일보와 지표 차트, 환율 지도를 매일 업데이트하는 경제 캘린더예요.",
+   "fields": [
+    "macro",
+    "agenv"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "연구용 자료보다는 시황 요약이지만, 대두 등 지표 추적에 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "data",
+   "src_hash": "9ecbfeb902862ed0",
+   "title_ko": "글로벌 거시·농업 경제 캘린더",
+   "type": "data"
+  },
   "sophiececil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide": {
    "at": "2026-12-09",
    "by": "llm",
@@ -5294,6 +5840,22 @@
    "section": "method",
    "src_hash": "a24df1d938db879a",
    "title_ko": "패널 데이터 검증 도구",
+   "type": "tool"
+  },
+  "synthetic-sciences/openscience": {
+   "at": "2026-12-29",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "0d00a51f007568d1",
+   "title_ko": "",
    "type": "tool"
   },
   "taddylab/bds": {

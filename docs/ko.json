@@ -67,7 +67,6 @@
  "Institute for New Economic Thinking, Oxford Martin School; Oxford Mathematical Institute, Oxford, UK.": "Oxford Martin School의 Institute for New Economic Thinking과 Oxford Mathematical Institute에 소속된 경제학자의 GitHub 계정이에요.",
  "Interactive macroeconomic time-series analytics engine and CAGR benchmarking platform powered by Streamlit, Plotly, and World Bank data.": "Streamlit, Plotly와 World Bank 데이터로 거시경제 시계열을 분석하고 CAGR을 비교하는 대화형 대시보드예요.",
  "International macro time series. Has data import plugins.": "여러 나라의 거시경제 시계열을 제공해요. 데이터를 불러오는 플러그인이 있어요.",
- "Journal-specific Claude Code/Codex skill packs for AER, QJE, Nature, Cell, 管理世界, 经济研究 & 200+ more: what each journal expects on topic fit, identification, tables and referee responses. ｜ 覆盖主流期刊的 Claude Code/Codex 期刊技能包：各刊在选题、识别策略、表格规范与审稿回复上的要求。": "AER, QJE, Nature 등 학술지 200곳 이상에 맞춘 Claude Code와 Codex용 스킬이에요. 식별, 표, 심사 답변 등에서 각 학술지가 기대하는 바를 담았어요.",
  "Large file storage.": "큰 파일을 저장하는 기능이에요.",
  "Learn causal inference by changing the world. Guided lessons and a sandbox with confounders, mediators, colliders, and six estimators, live in the browser": "브라우저에서 조건을 바꿔 보며 인과추론을 배워요. 교란변수, 매개변수, 충돌변수와 추정량 6개를 다루는 수업과 실습 공간이 있어요.",
  "Links to popular economics blogs, with brief descriptions.": "인기 경제학 블로그 링크를 짧은 소개와 함께 모았어요.",
@@ -96,6 +95,7 @@
  "Servidor MCP con los datos oficiales de España, siempre con su fuente y su periodo. Remoto, gratis y sin clave: https://comovaespana.es/mcp": "스페인 공식 통계를 출처와 기간과 함께 LLM에 제공하는 MCP 서버예요. 원격으로 키 없이 무료로 쓸 수 있다고 소개해요.",
  "Simple static websites.": "간단한 정적 웹사이트를 만들 수 있어요.",
  "Source code for the first half of Econometrics I, taught at FGV in 2026 by Raul Riva.": "Raul Riva가 2026년 FGV에서 가르친 Econometrics I 전반부의 소스 코드예요.",
+ "Submission skills for 740 journals and conferences (AER, QJE, Nature, Cell, NeurIPS, 管理世界, 经济研究), for Claude Code and other AI agents: topic fit, identification, writing, submission, referee responses. ｜ 740 本期刊与会议的投稿 Skill：选题、识别、写作、投稿到回复审稿，输入刊名即可找到安装命令。": "AER, QJE 등 학술지와 학회 740곳의 투고 스킬을 Claude Code 같은 AI 에이전트용으로 모았어요. 주제 적합성부터 심사 답변까지 다뤄요.",
  "Symbolic computations. Free alternative": "기호 계산을 하는 소프트웨어예요.",
  "Team around Pablo Winant providing packages to solve economic models.": "Pablo Winant 중심의 팀이 경제모형을 푸는 패키지를 만들어요.",
  "The job board by the American Economic Association.": "미국경제학회가 운영하는 채용 게시판이에요.",
@@ -120,8 +120,9 @@
  "calibre recipe for The Economist that fetches through your own Chromium over the DevTools Protocol": "사용자의 Chromium에 DevTools Protocol로 연결해 The Economist 기사를 가져오는 calibre 레시피(recipe)",
  "hansen-books-lean: 3,673 records, 1,069 Lean 4 proofs and a knowledge graph for Bruce E. Hansen's Probability and Statistics for Economists and Econometrics": "Bruce E. Hansen의 계량경제학·확률통계 교재를 기록 3,673개, Lean 4 증명 1,069개, 지식 그래프로 정리했어요.",
  "东方财富妙想 MCP：金融数据查询、研报资讯检索与 AI Agent 接入。": "중국 Eastmoney의 MCP 서버로 금융 데이터 조회와 증권사 리포트 검색을 AI 에이전트에 연결할 수 있어요.",
+ "全球财经日历：每日更新的美/巴/阿/中宏观日报、指标图表、汇率地图与进口国政策宽表 | Daily global macro & agri econ calendar": "미국, 브라질, 아르헨티나, 중국의 거시 일보와 지표 차트, 환율 지도를 매일 업데이트하는 경제 캘린더예요.",
  "跨資產 K 線預測與艙位決策終端 — K 線圖表整合 AI 4 模型／蒙地卡羅分位數預測與多市場獨立｜跨資產 K 線預測與艙位決策終端記帳艙位管理    Zero-dependency Python cross-asset K-bar forecasting & portfolio terminal with TradingView Lightweight Charts, 4-model AI / Monte Carlo intervals, multi-market ledger (TW/US/JP), macro dashboard & 4-language i18n.": "대만·미국·일본 시장의 캔들 차트 예측과 포트폴리오 관리를 하는 Python 터미널이에요. 몬테카를로 구간과 거시 대시보드를 담았어요.",
  "🌍 An open data platform to explore, compare, and understand countries through interactive maps, rankings, historical trends, and everyday life indicators across 218 countries and territories.": "218개 국가와 지역을 지도, 순위, 역사적 추이로 비교해 볼 수 있는 오픈 데이터 플랫폼이에요.",
- "🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 78 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：78 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By CoPaper.AI from Stanford REAP, the team behind StatsPAI.": "사회과학 8개 분야의 재현 가능한 실증연구를 돕는 에이전트 스킬을 78개 합집, 1,100개 이상 모았어요. 저장소 119개의 스킬 23,000개 이상을 정리한 지도도 있어요.",
+ "🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 79 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：79 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By Stanford REAP × StatsPAI.": "사회과학 8개 분야의 재현 가능한 실증연구를 돕는 에이전트 스킬 1,100개 이상을 79개 모음으로 정리했어요.",
  "🤖 The strongest curated list of open-source AI-agent tools for literature review — 70+ tools across 11 categories (Claude Code skills, deep research, MCP servers, PDF parsing, systematic review). 面向智能体文献综述的最强工具大全。": "문헌 검토에 쓰는 오픈소스 AI 에이전트 도구 70개 이상을 11개 범주로 모았어요. Claude Code 스킬, MCP 서버, PDF 파싱 도구 등이 있어요."
 }

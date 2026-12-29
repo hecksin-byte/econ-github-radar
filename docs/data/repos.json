@@ -30,11 +30,11 @@
   "first_seen": "2026-12-20",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-27",
+  "pushed_at": "2026-12-28",
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 10,
+  "stars": 12,
   "topics": [
    "conformal-prediction",
    "convex-optimization",
@@ -65,7 +65,7 @@
    "topic:economics topic:dataset",
    "topic:open-data topic:economics"
   ],
-  "stars": 37,
+  "stars": 40,
   "topics": [
    "app-store",
    "csv",
@@ -100,11 +100,11 @@
   "first_seen": "2026-12-16",
   "hidden": false,
   "language": "Rust",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-28",
   "queries": [
    "economists in:name,description"
   ],
-  "stars": 625,
+  "stars": 666,
   "topics": [
    "ecommerce-frontend",
    "eviews",
@@ -217,7 +217,7 @@
   "first_seen": "2026-12-06",
   "hidden": false,
   "language": "TypeScript",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-28",
   "queries": [
    "topic:open-data topic:economics"
   ],
@@ -457,13 +457,13 @@
   "first_seen": "2026-12-05",
   "hidden": false,
   "language": "Jupyter Notebook",
-  "pushed_at": "2026-12-27",
+  "pushed_at": "2026-12-28",
   "queries": [
    "topic:econometrics",
    "topic:economics topic:awesome-list",
    "topic:difference-in-differences"
   ],
-  "stars": 16,
+  "stars": 18,
   "topics": [
    "awesome-list",
    "causal-inference",
@@ -680,7 +680,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "R",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-28",
   "queries": [
    "topic:econometrics"
   ],
@@ -752,7 +752,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-27",
+  "pushed_at": "2026-12-28",
   "queries": [
    "topic:econometrics"
   ],
@@ -914,7 +914,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 178,
+  "stars": 179,
   "topics": [
    "bayesian-inference",
    "forecasting",
@@ -969,7 +969,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 68,
+  "stars": 69,
   "topics": [
    "bloomberg-terminal",
    "finance",
@@ -985,6 +985,34 @@
    "yield-curve"
   ],
   "url": "https://github.com/samlazs/libre-terminal"
+ },
+ "songgaozzz/econ-calendar": {
+  "created_at": "2026-09-15",
+  "description": "全球财经日历：每日更新的美/巴/阿/中宏观日报、指标图表、汇率地图与进口国政策宽表 | Daily global macro & agri econ calendar",
+  "first_seen": "2026-12-29",
+  "hidden": false,
+  "language": "HTML",
+  "pushed_at": "2026-12-29",
+  "queries": [
+   "topic:macroeconomics"
+  ],
+  "stars": 11,
+  "topics": [
+   "agriculture",
+   "argentina",
+   "brazil",
+   "china",
+   "commodities",
+   "econ-calendar",
+   "economic-calendar",
+   "forex",
+   "github-pages",
+   "macroeconomics",
+   "soybeans",
+   "usda",
+   "wasde"
+  ],
+  "url": "https://github.com/songgaozzz/econ-calendar"
  },
  "stemmatics/paneldx": {
   "created_at": "2026-08-25",
@@ -1058,7 +1086,7 @@
   "first_seen": "2026-12-24",
   "hidden": false,
   "language": "HTML",
-  "pushed_at": "2026-12-26",
+  "pushed_at": "2026-12-28",
   "queries": [
    "topic:macroeconomics"
   ],
@@ -1102,7 +1130,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 733,
+  "stars": 735,
   "topics": [
    "applied-microeconomics",
    "awesome-list",
