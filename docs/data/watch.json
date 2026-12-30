@@ -1480,7 +1480,7 @@
    }
   },
   "pushed_at": "2023-08-26",
-  "stars": 1803,
+  "stars": 1805,
   "url": "https://github.com/antontarasenko/awesome-economics"
  },
  "awelist/awesome-economics": {
@@ -1537,6 +1537,11 @@
     "first_seen": "2026-12-04",
     "section": "Foundations & References",
     "text": "Economics Stack Exchange"
+   },
+   "https://equibles.com/economic-data-api": {
+    "first_seen": "2026-12-30",
+    "section": "Economic Data Sources",
+    "text": "Equibles Economic Data API"
    },
    "https://eulerpool.com/developers": {
     "first_seen": "2026-12-04",
@@ -1774,7 +1779,7 @@
     "text": ""
    }
   },
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-30",
   "stars": 21,
   "url": "https://github.com/awelist/awesome-economics"
  },
@@ -2072,6 +2077,11 @@
     "section": "Economics",
     "text": "Indie Software Revenue & Pricing Disclosures - An open dataset of 45+ small/indie software [...]"
    },
+   "https://github.com/maerskinua/loqmetra-datasets": {
+    "first_seen": "2026-12-30",
+    "section": "Economics",
+    "text": "Synthetic Warehouse and Inventory Analytics Datasets with Answer Keys - Fully synthetic [...]"
+   },
    "https://github.com/marfa77/dubai-dld-monthly-stats": {
     "first_seen": "2026-12-04",
     "section": "Economics",
@@ -2171,6 +2181,11 @@
     "first_seen": "2026-12-04",
     "section": "Economics",
     "text": "Gumroad Digital Product Demand - 8,311 products, 4,532 sellers, 316 with real unit sales - A [...]"
+   },
+   "https://github.com/syntab-kr/synthetic-firms-kr": {
+    "first_seen": "2026-12-30",
+    "section": "Economics",
+    "text": "Synthetic Korean firm-level records, manufacturing and professional services 2024 (synthetic- [...]"
    },
    "https://github.com/thegoldbarometer/data": {
     "first_seen": "2026-12-04",
@@ -2453,8 +2468,8 @@
     "text": "ZnajdzNajem Polish Rental Price Index - Open dataset of long-term residential rental market [...]"
    }
   },
-  "pushed_at": "2026-12-28",
-  "stars": 81245,
+  "pushed_at": "2026-12-29",
+  "stars": 81265,
   "url": "https://github.com/awesomedata/awesome-public-datasets"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
@@ -2926,7 +2941,7 @@
    }
   },
   "pushed_at": "2026-12-29",
-  "stars": 5716,
+  "stars": 5726,
   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"
  },
  "brycewang-stanford/Awesome-Journal-Skills": {
@@ -3255,7 +3270,7 @@
    }
   },
   "pushed_at": "2026-12-29",
-  "stars": 1654,
+  "stars": 1668,
   "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
@@ -4541,7 +4556,7 @@
    }
   },
   "pushed_at": "2026-12-28",
-  "stars": 18,
+  "stars": 19,
   "url": "https://github.com/brycewang-stanford/awesome-econometric-books-with-code"
  },
  "brycewang-stanford/lit-review-agent-tools": {
@@ -5259,6 +5274,7 @@
    },
    "https://arxiv.org/abs/2502.05957": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-30",
     "section": "📚 Deep Research & Literature Synthesis",
     "text": "HKU. AutoAgent-based deep research assistant with browser and file workflows, configurable LiteLLM backends, and support for both function-calling and non-function-calling models. [[AutoAgent paper]]("
    },
@@ -5469,6 +5485,7 @@
    },
    "https://github.com/HKUDS/Auto-Deep-Research": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-30",
     "section": "📚 Deep Research & Literature Synthesis",
     "text": "Auto-Deep-Research"
    },
@@ -5489,6 +5506,12 @@
    },
    "https://github.com/InternScience/InternAgent": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-30",
+    "section": "🧪 Autonomous Research Systems",
+    "text": "InternAgent"
+   },
+   "https://github.com/InternScience/SageAgent": {
+    "first_seen": "2026-12-30",
     "section": "🧪 Autonomous Research Systems",
     "text": "InternAgent"
    },
@@ -5669,6 +5692,7 @@
    },
    "https://github.com/langchain-ai/open_deep_research": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-30",
     "section": "📚 Deep Research & Literature Synthesis",
     "text": "Open Deep Research"
    },
@@ -5726,16 +5750,22 @@
    "https://www.biorxiv.org/content/10.1101/2025.05.30.656746": {
     "first_seen": "2026-12-04",
     "section": "🧪 Autonomous Research Systems",
-    "text": "Stanford. General-purpose biomedical AI agent that autonomously executes research tasks across biology and medicine, combining LLM reasoning, retrieval, and tool/code use. [[paper]]() · Tools: Custom "
+    "text": "Stanford. Science 2026. General-purpose biomedical AI agent that autonomously executes research tasks across biology and medicine, combining LLM reasoning, retrieval, and tool/code use. [[paper]]() · "
+   },
+   "https://www.star-history.com/?repos=karpathy%2Fautoresearch%2COpenHands%2FOpenHands%2Cbytedance%2Fdeer-flow%2Cbinary-husky%2Fgpt_academic%2CK-Dense-AI%2Fscientific-agent-skills%2CAider-AI%2Faider%2Cstanford-oval%2Fstorm%2Cassafelovic%2Fgpt-researcher%2Cwanshuiyin%2FAuto-claude-code-research-in-sleep%2CAlibaba-NLP%2FDeepResearch&type=date": {
+    "first_seen": "2026-12-30",
+    "section": "📈 Star History",
+    "text": "View the interactive Star History chart"
    },
    "https://www.star-history.com/?repos=karpathy%2Fautoresearch%2CSakanaAI%2FAI-Scientist%2Cmicrosoft%2FRD-Agent%2Caiming-lab%2FAutoResearchClaw%2Ckaixindelele%2FChatPaper%2Csnap-stanford%2FBiomni%2CEvoScientist%2FEvoScientist%2CResearAI%2FDeepScientist%2CInternScience%2FInternAgent%2Cbytedance%2Fdeer-flow%2Cstanford-oval%2Fstorm%2Cassafelovic%2Fgpt-researcher%2CAlibaba-NLP%2FDeepResearch%2CLearningCircuit%2Flocal-deep-research%2CPKU-DAIR%2FAutoSci%2COpenRaiser%2FNanoResearch%2Cgoing-doer%2FPaper2Code%2CFuture-House%2Frobin&type=date": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-30",
     "section": "📈 Star History",
     "text": "View the interactive Star History chart"
    }
   },
   "pushed_at": "2026-12-29",
-  "stars": 1330,
+  "stars": 1331,
   "url": "https://github.com/handsome-rich/Awesome-Auto-Research-Tools"
  },
  "hanlulong/awesome-ai-for-economists": {
@@ -7752,7 +7782,7 @@
    }
   },
   "pushed_at": "2026-12-25",
-  "stars": 776,
+  "stars": 778,
   "url": "https://github.com/hanlulong/awesome-ai-for-economists"
  },
  "toddrjones/datasets": {

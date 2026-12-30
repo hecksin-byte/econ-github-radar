@@ -1,5 +1,5 @@
 {
- "100 econometrics textbooks: data and code in Stata, R and Python. Free. First on the shelf: our own, from the Stanford REAP team. | 100 本主流计量教材，数据＋代码免费分享，第一本来自斯坦福大学 REAP 团队": "계량경제학 교재 100권의 데이터와 코드를 Stata, R, Python으로 담았다. 무료다. 서가의 첫 번째 책은 스탠퍼드대 REAP 팀이 직접 쓴 교재다.",
+ "100 econometrics textbooks: data and code in Stata, R and Python. Free. First on the shelf: our own, from the Stanford REAP team. | 100 本主流计量教材，数据＋代码免费分享，第一本来自斯坦福大学 REAP 团队": "계량경제학 교재 100권의 데이터와 Stata, R, Python 코드를 무료로 모았어요. 첫 권은 Stanford REAP 팀의 교재라고 소개해요.",
  "380,000 (macro) time series from 80 sources. Supports plugins for importing data into Excel, Stata, R, and others. Has a mobile app.": "80개 출처에서 모은 거시경제 시계열 38만 개를 제공해요. Excel, Stata, R 등으로 불러오는 플러그인과 모바일 앱이 있어요.",
  "A CLI that gives AI agents market data from free public sources: prices, dollar liquidity, swap spreads, positioning, options gamma, prediction-market odds and news, as compact text.": "무료 공개 출처에서 가격, 달러 유동성(dollar liquidity), 스왑 스프레드(swap spreads), 포지셔닝(positioning), 옵션 감마(options gamma), 예측시장 배당률(prediction-market odds), 뉴스를 수집해 AI 에이전트에 간결한 텍스트로 제공하는 시장 데이터 CLI",
  "A Dynamic Wikidata-Based Historical War Dataset": "Wikidata를 바탕으로 과거 전쟁을 모은 동적 데이터셋이에요.",

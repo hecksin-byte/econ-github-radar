@@ -264,20 +264,20 @@
    "type": "tool"
   },
   "brandonhimpfen/awesome-lists": {
-   "at": "2026-12-29",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "여러 주제의 awesome 목록을 모은 저장소예요.",
    "fields": [
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 전용이 아니라, 다른 자료 목록을 찾을 때만 쓸 수 있어요.",
+   "relevance": "low",
+   "section": "community",
    "src_hash": "2d57e8802aeb326c",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "awesome 목록 모음",
+   "type": "list"
   },
   "brokeexee/orb": {
    "at": "2026-12-16",
@@ -313,19 +313,19 @@
    "type": "list"
   },
   "brycewang-stanford/awesome-econometric-books-with-code": {
-   "at": "2026-12-27",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "계량경제학 교재 100권의 데이터와 Stata, R, Python 코드를 무료로 모았어요. 첫 권은 Stanford REAP 팀의 교재라고 소개해요.",
    "fields": [
     "econometrics"
    ],
    "labels_by": "manual",
-   "model": null,
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
    "section": "learn",
    "src_hash": "f11e54010cbbebc2",
-   "title_ko": "",
+   "title_ko": "계량경제학 교재 100권과 코드",
    "type": "list"
   },
   "brycewang-stanford/awesome-journal-skills": {
@@ -346,19 +346,19 @@
    "type": "list"
   },
   "brycewang-stanford/free-research-crew": {
-   "at": "2026-12-29",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "StatsPAI 생태계에 속한 연구 자동화 프로젝트예요.",
    "fields": [
-    "social"
+    "ai"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "범용 연구 자동화 도구라, 연구 작업 보조에 쓸 수 있어요.",
    "relevance": "support",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "c4c1b5c50e07554a",
-   "title_ko": "",
+   "title_ko": "연구 자동화 에이전트 모음",
    "type": "tool"
   },
   "brycewang-stanford/lit-review-agent-tools": {
@@ -412,35 +412,35 @@
    "type": "paper"
   },
   "brycewang-stanford/paper-workflow": {
-   "at": "2026-12-29",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "StatsPAI 생태계에 속한 논문 작업 흐름 프로젝트예요.",
    "fields": [
-    "social"
+    "ai"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "범용 논문 작업 도구라, 집필 과정 정리에 쓸 수 있어요.",
    "relevance": "support",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "afe3371b7d065646",
-   "title_ko": "",
+   "title_ko": "논문 작성 워크플로 도구",
    "type": "tool"
   },
   "brycewang-stanford/stata-code": {
-   "at": "2026-12-29",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "StatsPAI 생태계에 속한 Stata 코드 저장소예요.",
    "fields": [
-    "social"
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "method",
    "src_hash": "8762bfac615f0f4c",
-   "title_ko": "",
+   "title_ko": "Stata 실증분석 코드 모음",
    "type": "tool"
   },
   "brycewang-stanford/statspai": {
@@ -460,20 +460,21 @@
    "type": "tool"
   },
   "brycewang-stanford/statspai-book": {
-   "at": "2026-12-29",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "AI 에이전트로 인과추론을 배우는 StatsPAI 교재의 소스 저장소예요.",
    "fields": [
-    "social"
+    "ai",
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "8cc7e2709163d9cc",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "AI 에이전트 인과추론 교재 저장소",
+   "type": "course"
   },
   "calmeida2008/eviews": {
    "at": "2026-12-16",
@@ -2138,52 +2139,52 @@
    "type": "paper"
   },
   "https://arxiv.org/abs/2509.19349": {
-   "at": "2026-12-29",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "Sakana AI의 ICLR 2026 논문이에요. LLM 앙상블을 변이 연산자로 써서 과학적 발견용 프로그램을 진화시켜요.",
    "fields": [
-    "social"
+    "ai"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학과 거리가 먼 AI 연구라, 자동화 동향 참고용이에요.",
+   "relevance": "low",
+   "section": "ai",
    "src_hash": "b5cafcf1431366c6",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "LLM 기반 프로그램 진화 논문",
+   "type": "paper"
   },
   "https://arxiv.org/abs/2511.11793": {
-   "at": "2026-12-29",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "MiroMind AI의 공개 가중치 딥 리서치 에이전트 모델이에요. 256K 컨텍스트와 작업당 최대 300회 도구 호출을 지원한다고 해요.",
    "fields": [
-    "social"
+    "ai"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "범용 에이전트라, 문헌 조사 자동화에 쓸 수 있어요.",
    "relevance": "support",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "33b19b3da31026b6",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "딥 리서치 에이전트 MiroThinker",
+   "type": "paper"
   },
   "https://arxiv.org/abs/2604.05018": {
-   "at": "2026-12-29",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "아이디어와 실험 로그를 LaTeX 원고로 만드는 Google의 멀티에이전트 파이프라인 논문이에요.",
    "fields": [
-    "social"
+    "ai"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "범용 집필 자동화라, 논문 초안 작성에 참고할 수 있어요.",
    "relevance": "support",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "3a374d3f760caa24",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "LaTeX 원고 작성 멀티에이전트",
+   "type": "paper"
   },
   "https://asdar-book.org": {
    "at": "2026-12-09",
@@ -2367,20 +2368,21 @@
    "type": "reading"
   },
   "https://brycewang-stanford.github.io/Awesome-Journal-Skills/rules/review": {
-   "at": "2026-12-29",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "학술지별 심사 방식, AI 사용 규정, 프리프린트 정책을 정리한 페이지예요.",
    "fields": [
+    "ai",
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 연구 자체는 아니지만, 투고 전 규정 확인에 쓸 수 있어요.",
    "relevance": "support",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "694e49b73c88766c",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "학술지 심사 방식과 AI 사용 규정",
+   "type": "reading"
   },
   "https://brycewang-stanford.github.io/StatsPAI/zh/tasks": {
    "at": "2026-12-28",
@@ -2545,52 +2547,55 @@
    "type": "list"
   },
   "https://brycewang-stanford.github.io/statspai-book": {
-   "at": "2026-12-27",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "Stanford REAP 팀이 만든 교재 Causal Inference with AI Agents의 웹판이에요.",
    "fields": [
-    "social"
+    "ai",
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
    "relevance": "core",
-   "section": "workflow",
+   "section": "ai",
    "src_hash": "17a5ee6a2d783704",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "AI 에이전트로 배우는 인과추론",
+   "type": "course"
   },
   "https://brycewang-stanford.github.io/statspai-book/downloads/causal-inference-with-ai-agents-zh.epub": {
-   "at": "2026-12-29",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "Causal Inference with AI Agents 중국어판을 무료 EPUB으로 받을 수 있어요.",
    "fields": [
-    "social"
+    "ai",
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "93ce05d78c88aaab",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "AI 인과추론 교재 중국어 EPUB",
+   "type": "course"
   },
   "https://brycewang-stanford.github.io/statspai-book/downloads/causal-inference-with-ai-agents-zh.pdf": {
-   "at": "2026-12-29",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "Causal Inference with AI Agents 중국어판을 무료 PDF로 받을 수 있어요.",
    "fields": [
-    "social"
+    "ai",
+    "econometrics"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "1ae85cb6ba172b12",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "AI 인과추론 교재 중국어 PDF",
+   "type": "course"
   },
   "https://brycewang-stanford.github.io/statspai-book/zh": {
    "at": "2026-12-25",
@@ -3288,19 +3293,19 @@
    "type": "course"
   },
   "https://docs.astral.sh/uv": {
-   "at": "2026-12-29",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "Python 패키지와 프로젝트 환경을 관리하는 도구 uv의 문서예요.",
    "fields": [
-    "social"
+    "ai"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제 연구와 직접 관련은 없지만, Python 환경 구성에 쓸 수 있어요.",
+   "relevance": "low",
+   "section": "ai",
    "src_hash": "e6184ce10e266134",
-   "title_ko": "",
+   "title_ko": "Python 패키지 관리 도구 uv",
    "type": "tool"
   },
   "https://docs.datacommons.org/mcp": {
@@ -3615,6 +3620,23 @@
    "section": "ai",
    "src_hash": "0eb59bff40eb2db2",
    "title_ko": "Epoch AI 모델·연산 데이터",
+   "type": "data"
+  },
+  "https://equibles.com/economic-data-api": {
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "경제 데이터를 API로 받아 올 수 있는 서비스예요.",
+   "fields": [
+    "macro",
+    "finance"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "data",
+   "src_hash": "6b07ea34c6ad267d",
+   "title_ko": "Equibles 경제 데이터 API",
    "type": "data"
   },
   "https://evds3.tcmb.gov.tr/igmevdsms-dis/documents/showDocument?docId=28": {
@@ -4837,36 +4859,37 @@
    "type": "data"
   },
   "https://www.openassetpricing.com": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "자산가격 연구용 횡단면 수익률 예측 신호 데이터와 코드를 공개하는 사이트예요.",
    "fields": [
-    "social"
+    "finance"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "data",
    "src_hash": "2b2db282c2476721",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "자산가격 이상현상 공개 데이터",
+   "type": "data"
   },
   "https://www.pnas.org/doi/10.1073/pnas.2422633122": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "안전장치 없는 생성형 AI가 고등학생 수학 학습을 해칠 수 있다는 증거를 제시한 PNAS 논문이에요.",
    "fields": [
+    "ai",
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "ai",
    "src_hash": "687b2eed6564cfbd",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "생성형 AI와 고교 수학 학습 효과",
+   "type": "paper"
   },
   "https://www.routledge.com/Time-Series-A-Data-Analysis-Approach-Using-R/Shumway-Stoffer/p/book/9781041031642": {
    "at": "2026-12-10",
@@ -4900,6 +4923,22 @@
    "src_hash": "73b08ad8cecea20d",
    "title_ko": "싱가포르 통계청 MCP 서버",
    "type": "tool"
+  },
+  "https://www.star-history.com/?repos=karpathy%2Fautoresearch%2COpenHands%2FOpenHands%2Cbytedance%2Fdeer-flow%2Cbinary-husky%2Fgpt_academic%2CK-Dense-AI%2Fscientific-agent-skills%2CAider-AI%2Faider%2Cstanford-oval%2Fstorm%2Cassafelovic%2Fgpt-researcher%2Cwanshuiyin%2FAuto-claude-code-research-in-sleep%2CAlibaba-NLP%2FDeepResearch&type=date": {
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "연구 자동화 저장소 10개의 인기 추이를 비교하는 대화형 차트예요.",
+   "fields": [
+    "ai"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "연구 자체와 무관하지만, 도구 동향 파악엔 쓸 수 있어요.",
+   "relevance": "low",
+   "section": "ai",
+   "src_hash": "03039ddda152a542",
+   "title_ko": "연구 자동화 도구 인기 추이 차트",
+   "type": "reading"
   },
   "https://www.stata-press.com/data/bas.html": {
    "at": "2026-12-10",
@@ -5213,6 +5252,22 @@
    "title_ko": "AI 논문 원고 검토 도구",
    "type": "tool"
   },
+  "internscience/sageagent": {
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "자율 연구 시스템으로 분류된 에이전트 프로젝트예요.",
+   "fields": [
+    "ai"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "범용 연구 자동화 도구라, 연구 보조에 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "ai",
+   "src_hash": "89bed619da023d85",
+   "title_ko": "자율 연구 에이전트 InternAgent",
+   "type": "tool"
+  },
   "jayjiangecon/faster-firm-dynamics": {
    "at": "2026-12-07",
    "by": "llm",
@@ -5445,6 +5500,22 @@
    "section": "data",
    "src_hash": "eca3417adab7e7d7",
    "title_ko": "국가별 지표 비교 지도 플랫폼",
+   "type": "data"
+  },
+  "maerskinua/loqmetra-datasets": {
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "창고와 재고 분석용 완전 합성 데이터셋이에요. 정답 키가 함께 들어 있어요.",
+   "fields": [
+    "micro"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "실제 자료가 아닌 합성 데이터라, 분석 연습용으로 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "data",
+   "src_hash": "818bfe3c22233590",
+   "title_ko": "창고·재고 분석 합성 데이터",
    "type": "data"
   },
   "marcelobear8052/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide": {
@@ -5697,19 +5768,19 @@
    "type": "data"
   },
   "quantecon/quantecon.py": {
-   "at": "2026-12-26",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "QuantEcon이 만든 Python 라이브러리로, 동학 모형과 구조모형 계산에 쓸 수 있어요.",
    "fields": [
-    "social"
+    "macro"
    ],
-   "labels_by": "rule",
-   "model": null,
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
    "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "relevance": "core",
+   "section": "model",
    "src_hash": "23c8898593015c98",
-   "title_ko": "",
+   "title_ko": "Python 경제모형 계산 라이브러리",
    "type": "tool"
   },
   "rdpackages/rdrobust": {
@@ -5745,19 +5816,19 @@
    "type": "tool"
   },
   "sakanaai/shinkaevolve": {
-   "at": "2026-12-29",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "Sakana AI가 만든 LLM 기반 프로그램 진화 도구예요.",
    "fields": [
-    "social"
+    "ai"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제 연구와 거리가 있어, 알고리즘 탐색 실험에만 쓸 수 있어요.",
+   "relevance": "low",
+   "section": "ai",
    "src_hash": "7d4080859b1d9de0",
-   "title_ko": "",
+   "title_ko": "LLM 프로그램 진화 프레임워크",
    "type": "tool"
   },
   "samlazs/libre-terminal": {
@@ -5842,20 +5913,36 @@
    "title_ko": "패널 데이터 검증 도구",
    "type": "tool"
   },
-  "synthetic-sciences/openscience": {
-   "at": "2026-12-29",
-   "by": "rule",
-   "desc_ko": "",
+  "syntab-kr/synthetic-firms-kr": {
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "2024년 제조업과 전문서비스업 한국 기업 단위 기록을 합성해 만든 데이터예요.",
    "fields": [
-    "social"
+    "micro"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "실제 기업 자료가 아니라서, 방법 연습과 시험에 쓸 수 있어요.",
    "relevance": "support",
-   "section": "workflow",
+   "section": "data",
+   "src_hash": "359ad2c8a416911e",
+   "title_ko": "한국 기업 단위 합성 데이터",
+   "type": "data"
+  },
+  "synthetic-sciences/openscience": {
+   "at": "2026-12-30",
+   "by": "llm",
+   "desc_ko": "자율 연구 시스템으로 분류된 오픈소스 프로젝트예요.",
+   "fields": [
+    "ai"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "범용 연구 자동화 도구라, 연구 보조에 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "ai",
    "src_hash": "0d00a51f007568d1",
-   "title_ko": "",
+   "title_ko": "자율 연구 시스템 OpenScience",
    "type": "tool"
   },
   "taddylab/bds": {

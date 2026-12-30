@@ -30,7 +30,7 @@
   "first_seen": "2026-12-20",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-28",
+  "pushed_at": "2026-12-29",
   "queries": [
    "topic:econometrics"
   ],
@@ -100,11 +100,11 @@
   "first_seen": "2026-12-16",
   "hidden": false,
   "language": "Rust",
-  "pushed_at": "2026-12-28",
+  "pushed_at": "2026-12-29",
   "queries": [
    "economists in:name,description"
   ],
-  "stars": 666,
+  "stars": 703,
   "topics": [
    "ecommerce-frontend",
    "eviews",
@@ -182,7 +182,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 55,
+  "stars": 56,
   "topics": [
    "economics",
    "lean",
@@ -217,7 +217,7 @@
   "first_seen": "2026-12-06",
   "hidden": false,
   "language": "TypeScript",
-  "pushed_at": "2026-12-28",
+  "pushed_at": "2026-12-29",
   "queries": [
    "topic:open-data topic:economics"
   ],
@@ -249,11 +249,11 @@
   "first_seen": "2026-12-18",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-25",
+  "pushed_at": "2026-12-29",
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 20,
+  "stars": 21,
   "topics": [
    "antigravity-plugin",
    "claude-code-plugin",
@@ -323,7 +323,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 25,
+  "stars": 26,
   "topics": [
    "ai-agents",
    "claude-code",
@@ -403,7 +403,7 @@
   "first_seen": "2026-12-25",
   "hidden": false,
   "language": "R",
-  "pushed_at": "2026-12-24",
+  "pushed_at": "2026-12-29",
   "queries": [
    "topic:econometrics"
   ],
@@ -463,7 +463,7 @@
    "topic:economics topic:awesome-list",
    "topic:difference-in-differences"
   ],
-  "stars": 18,
+  "stars": 19,
   "topics": [
    "awesome-list",
    "causal-inference",
@@ -545,7 +545,7 @@
    "topic:econometrics",
    "economists in:name,description"
   ],
-  "stars": 8,
+  "stars": 9,
   "topics": [
    "econometrics",
    "economics",
@@ -573,7 +573,7 @@
    "topic:econometrics",
    "topic:difference-in-differences"
   ],
-  "stars": 7,
+  "stars": 8,
   "topics": [
    "causal-inference",
    "difference-in-differences",
@@ -611,7 +611,7 @@
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 54,
+  "stars": 55,
   "topics": [
    "claude-plugin",
    "dofile",
@@ -752,7 +752,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-28",
+  "pushed_at": "2026-12-29",
   "queries": [
    "topic:econometrics"
   ],
@@ -914,7 +914,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 179,
+  "stars": 181,
   "topics": [
    "bayesian-inference",
    "forecasting",
@@ -938,7 +938,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 166,
+  "stars": 167,
   "topics": [
    "candlestick-chart",
    "financial-analysis",
@@ -965,7 +965,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-25",
+  "pushed_at": "2026-12-30",
   "queries": [
    "topic:macroeconomics"
   ],
@@ -992,7 +992,7 @@
   "first_seen": "2026-12-29",
   "hidden": false,
   "language": "HTML",
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-30",
   "queries": [
    "topic:macroeconomics"
   ],
