@@ -16,6 +16,22 @@
    "title_ko": "Zotero 연동 MCP 서버",
    "type": "tool"
   },
+  "96ssg/us-paycheck-withholding-data": {
+   "at": "2026-12-31",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "e363e9d983b60691",
+   "title_ko": "",
+   "type": "tool"
+  },
   "ai-eastmoney/eastmoneymcp": {
    "at": "2026-12-18",
    "by": "llm",
@@ -31,6 +47,22 @@
    "section": "ai",
    "src_hash": "0b4da6efe3d10490",
    "title_ko": "Eastmoney 금융데이터 MCP 서버",
+   "type": "tool"
+  },
+  "aieconomist/rustata": {
+   "at": "2026-12-31",
+   "by": "llm",
+   "desc_ko": "Stata 없이 do 파일을 실행하는 Rust 기반 엔진이에요. 데스크톱 앱과 명령줄, 브라우저 버전을 제공해요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "method",
+   "src_hash": "0268afc31739d587",
+   "title_ko": "Stata 없이 do 파일 실행 엔진",
    "type": "tool"
   },
   "ajtgjmdjp/awesome-japan-finance-data": {
@@ -149,6 +181,54 @@
    "title_ko": "인터뷰 음성 전사 도구",
    "type": "tool"
   },
+  "awelist/awesome": {
+   "at": "2026-12-31",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "9c252b7b1094f5c4",
+   "title_ko": "",
+   "type": "tool"
+  },
+  "awelist/awesome-data-analytics": {
+   "at": "2026-12-31",
+   "by": "llm",
+   "desc_ko": "데이터 분석에 쓰는 도구와 자료를 모은 목록이에요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 전용은 아니지만, 분석 도구를 찾을 때 참고할 수 있어요.",
+   "relevance": "support",
+   "section": "community",
+   "src_hash": "cd679adb86e3e5ca",
+   "title_ko": "데이터 분석 자료 모음",
+   "type": "list"
+  },
+  "awelist/awesome-data-science": {
+   "at": "2026-12-31",
+   "by": "llm",
+   "desc_ko": "데이터 과학 도구와 학습 자료를 모은 목록이에요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 전용은 아니지만, 분석 방법을 찾을 때 참고할 수 있어요.",
+   "relevance": "support",
+   "section": "community",
+   "src_hash": "635e61a24f9e020f",
+   "title_ko": "데이터 과학 자료 모음",
+   "type": "list"
+  },
   "awelist/awesome-economics": {
    "at": "2026-12-05",
    "by": "manual",
@@ -164,6 +244,38 @@
    "section": "data",
    "src_hash": "f7c6fff86e2a95f1",
    "title_ko": "경제학 데이터·도구 모음",
+   "type": "list"
+  },
+  "awelist/awesome-public-policy": {
+   "at": "2026-12-31",
+   "by": "llm",
+   "desc_ko": "공공정책 연구와 분석에 쓸 수 있는 자료를 모은 목록이에요.",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "community",
+   "src_hash": "c039f6a2696b5dfe",
+   "title_ko": "공공정책 자료 모음",
+   "type": "list"
+  },
+  "awelist/awesome-statistics": {
+   "at": "2026-12-31",
+   "by": "llm",
+   "desc_ko": "통계학 도구와 학습 자료를 모은 목록이에요.",
+   "fields": [
+    "econometrics"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 전용은 아니지만, 통계 자료를 찾을 때 참고할 수 있어요.",
+   "relevance": "support",
+   "section": "community",
+   "src_hash": "bb3950404d575a0c",
+   "title_ko": "통계학 자료 모음",
    "type": "list"
   },
   "awesomedata/awesome-public-datasets": {
@@ -2934,6 +3046,22 @@
    "title_ko": "에이전트 팀의 모델 3개 비교 평가",
    "type": "reading"
   },
+  "https://buymeacoffee.com/awesomelists": {
+   "at": "2026-12-31",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "6827553b32b2acd1",
+   "title_ko": "",
+   "type": "tool"
+  },
   "https://cameron.econ.ucdavis.edu/aed/aedRprograms.html": {
    "at": "2026-12-08",
    "by": "llm",
@@ -3754,6 +3882,22 @@
    "title_ko": "Grok 코딩 에이전트",
    "type": "tool"
   },
+  "https://handsome-rich.github.io/Awesome-Auto-Research-Tools": {
+   "at": "2026-12-31",
+   "by": "llm",
+   "desc_ko": "연구 자동화 도구를 모은 목록의 웹사이트 버전이에요.",
+   "fields": [
+    "ai"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "경제학 전용은 아니지만, 연구 자동화 도구를 찾을 때 쓸 수 있어요.",
+   "relevance": "support",
+   "section": "ai",
+   "src_hash": "b5a229ac8becc603",
+   "title_ko": "자동 연구 도구 모음 웹사이트",
+   "type": "list"
+  },
   "https://hobergphillips.tuck.dartmouth.edu": {
    "at": "2026-12-28",
    "by": "llm",
@@ -3836,6 +3980,22 @@
    "src_hash": "25f10fa2cd06425a",
    "title_ko": "AI로 연구 속도를 높인 실험기",
    "type": "reading"
+  },
+  "https://ko-fi.com/awesomelists": {
+   "at": "2026-12-31",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "3d48620ae529b3de",
+   "title_ko": "",
+   "type": "tool"
   },
   "https://lfbeisermcgrath.github.io/rimpactevaluation": {
    "at": "2026-12-09",
@@ -5219,6 +5379,22 @@
    "title_ko": "보건계량경제학 교재 Stata 코드",
    "type": "course"
   },
+  "https://x.com/awelist": {
+   "at": "2026-12-31",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "1ad379f3b03df250",
+   "title_ko": "",
+   "type": "tool"
+  },
   "iangow/eap_py": {
    "at": "2026-12-28",
    "by": "llm",
@@ -5897,6 +6073,22 @@
    "title_ko": "AI 연산 비용 결제 홍보 가이드",
    "type": "reading"
   },
+  "sponsors/awelist": {
+   "at": "2026-12-31",
+   "by": "rule",
+   "desc_ko": "",
+   "fields": [
+    "social"
+   ],
+   "labels_by": "rule",
+   "model": null,
+   "reason_ko": "",
+   "relevance": "support",
+   "section": "workflow",
+   "src_hash": "c4ab2e3d8b08de61",
+   "title_ko": "",
+   "type": "tool"
+  },
   "stemmatics/paneldx": {
    "at": "2026-12-05",
    "by": "manual",
@@ -5977,6 +6169,22 @@
    "src_hash": "e91542684627dff1",
    "title_ko": "AI 에이전트 경제모형 작업실",
    "type": "tool"
+  },
+  "thomasthinks/poland-rent-data": {
+   "at": "2026-12-31",
+   "by": "llm",
+   "desc_ko": "폴란드의 호가 임대료를 도시와 구역 등으로 집계한 날짜별 중앙값 데이터예요.",
+   "fields": [
+    "micro"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "",
+   "relevance": "core",
+   "section": "data",
+   "src_hash": "74079e2386eca53b",
+   "title_ko": "폴란드 임대료 중앙값 데이터",
+   "type": "data"
   },
   "tlverse/tlverse-handbook": {
    "at": "2026-12-09",

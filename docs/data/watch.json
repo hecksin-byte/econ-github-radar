@@ -1480,7 +1480,7 @@
    }
   },
   "pushed_at": "2023-08-26",
-  "stars": 1805,
+  "stars": 1806,
   "url": "https://github.com/antontarasenko/awesome-economics"
  },
  "awelist/awesome-economics": {
@@ -1493,8 +1493,14 @@
     "section": "License",
     "text": ""
    },
+   "https://buymeacoffee.com/awesomelists": {
+    "first_seen": "2026-12-31",
+    "section": "Awesome Economics",
+    "text": ""
+   },
    "https://buymeacoffee.com/brandonhimpfen": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-31",
     "section": "Awesome Economics",
     "text": ""
    },
@@ -1568,33 +1574,64 @@
     "section": "Computational Economics",
     "text": "JuliaEconomics"
    },
+   "https://github.com/awelist/awesome": {
+    "first_seen": "2026-12-31",
+    "section": "Awesome Economics",
+    "text": ""
+   },
+   "https://github.com/awelist/awesome-data-analytics": {
+    "first_seen": "2026-12-31",
+    "section": "Related Awesome Lists",
+    "text": "Awesome Data Analytics"
+   },
+   "https://github.com/awelist/awesome-data-science": {
+    "first_seen": "2026-12-31",
+    "section": "Related Awesome Lists",
+    "text": "Awesome Data Science"
+   },
+   "https://github.com/awelist/awesome-public-policy": {
+    "first_seen": "2026-12-31",
+    "section": "Related Awesome Lists",
+    "text": "Awesome Public Policy"
+   },
+   "https://github.com/awelist/awesome-statistics": {
+    "first_seen": "2026-12-31",
+    "section": "Related Awesome Lists",
+    "text": "Awesome Statistics"
+   },
    "https://github.com/brandonhimpfen/awesome-data-analytics": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-31",
     "section": "Related Awesome Lists",
     "text": "Awesome Data Analytics"
    },
    "https://github.com/brandonhimpfen/awesome-data-science": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-31",
     "section": "Related Awesome Lists",
     "text": "Awesome Data Science"
    },
    "https://github.com/brandonhimpfen/awesome-lists": {
     "first_seen": "2026-12-29",
+    "removed": "2026-12-31",
     "section": "Awesome Economics",
     "text": ""
    },
    "https://github.com/brandonhimpfen/awesome-public-policy": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-31",
     "section": "Related Awesome Lists",
     "text": "Awesome Public Policy"
    },
    "https://github.com/brandonhimpfen/awesome-statistics": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-31",
     "section": "Related Awesome Lists",
     "text": "Awesome Statistics"
    },
    "https://github.com/brandonhimpfen/support": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-31",
     "section": "Awesome Economics",
     "text": ""
    },
@@ -1603,8 +1640,14 @@
     "section": "Computational Economics",
     "text": "PyEcon"
    },
+   "https://github.com/sponsors/awelist": {
+    "first_seen": "2026-12-31",
+    "section": "Awesome Economics",
+    "text": ""
+   },
    "https://github.com/sponsors/brandonhimpfen": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-31",
     "section": "Awesome Economics",
     "text": ""
    },
@@ -1618,8 +1661,14 @@
     "section": "Economic Data Sources",
     "text": "IPUMS"
    },
+   "https://ko-fi.com/awesomelists": {
+    "first_seen": "2026-12-31",
+    "section": "Awesome Economics",
+    "text": ""
+   },
    "https://ko-fi.com/brandonhimpfen": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-31",
     "section": "Awesome Economics",
     "text": ""
    },
@@ -1775,6 +1824,12 @@
    },
    "https://x.com/ListsAwesome": {
     "first_seen": "2026-12-04",
+    "removed": "2026-12-31",
+    "section": "Awesome Economics",
+    "text": ""
+   },
+   "https://x.com/awelist": {
+    "first_seen": "2026-12-31",
     "section": "Awesome Economics",
     "text": ""
    }
@@ -1961,6 +2016,11 @@
     "first_seen": "2026-12-04",
     "section": "Economics",
     "text": "US Franchise FDD Disclosure Statistics - Per-brand headline facts from 450+ officially [...]"
+   },
+   "https://github.com/96ssg/us-paycheck-withholding-data": {
+    "first_seen": "2026-12-31",
+    "section": "Economics",
+    "text": "US Paycheck Withholding Rules 2026 (federal, FICA and 44 states + DC) - Machine-readable 2026 [...]"
    },
    "https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing": {
     "first_seen": "2026-12-04",
@@ -2191,6 +2251,11 @@
     "first_seen": "2026-12-04",
     "section": "Economics",
     "text": "The Gold Barometer - A daily gold buying-conditions score (0 to 100) for the US market, built [...]"
+   },
+   "https://github.com/thomasthinks/poland-rent-data": {
+    "first_seen": "2026-12-31",
+    "section": "Economics",
+    "text": "Poland Rental Market Medians - Dated asking-rent aggregates for Poland by city, district and [...]"
    },
    "https://github.com/veinpsycoo/us-utility-connection-fees": {
     "first_seen": "2026-12-04",
@@ -2468,8 +2533,8 @@
     "text": "ZnajdzNajem Polish Rental Price Index - Open dataset of long-term residential rental market [...]"
    }
   },
-  "pushed_at": "2026-12-29",
-  "stars": 81265,
+  "pushed_at": "2026-12-30",
+  "stars": 81289,
   "url": "https://github.com/awesomedata/awesome-public-datasets"
  },
  "brycewang-stanford/Auto-Empirical-Research-Skills": {
@@ -2941,7 +3006,7 @@
    }
   },
   "pushed_at": "2026-12-29",
-  "stars": 5726,
+  "stars": 5736,
   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills"
  },
  "brycewang-stanford/Awesome-Journal-Skills": {
@@ -3270,7 +3335,7 @@
    }
   },
   "pushed_at": "2026-12-29",
-  "stars": 1668,
+  "stars": 1670,
   "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills"
  },
  "brycewang-stanford/awesome-econometric-books-with-code": {
@@ -5747,6 +5812,11 @@
     "section": "🧪 Autonomous Research Systems",
     "text": "DATAGEN"
    },
+   "https://handsome-rich.github.io/Awesome-Auto-Research-Tools": {
+    "first_seen": "2026-12-31",
+    "section": "",
+    "text": "Website"
+   },
    "https://www.biorxiv.org/content/10.1101/2025.05.30.656746": {
     "first_seen": "2026-12-04",
     "section": "🧪 Autonomous Research Systems",
@@ -5764,7 +5834,7 @@
     "text": "View the interactive Star History chart"
    }
   },
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-30",
   "stars": 1331,
   "url": "https://github.com/handsome-rich/Awesome-Auto-Research-Tools"
  },
@@ -7782,7 +7852,7 @@
    }
   },
   "pushed_at": "2026-12-25",
-  "stars": 778,
+  "stars": 779,
   "url": "https://github.com/hanlulong/awesome-ai-for-economists"
  },
  "toddrjones/datasets": {
@@ -8952,7 +9022,7 @@
    }
   },
   "pushed_at": "2026-12-16",
-  "stars": 735,
+  "stars": 738,
   "url": "https://github.com/toddrjones/datasets"
  }
 }
