@@ -5,11 +5,11 @@
   "first_seen": "2026-12-31",
   "hidden": false,
   "language": "Rust",
-  "pushed_at": "2026-12-31",
+  "pushed_at": "2027-01-01",
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 45,
+  "stars": 72,
   "topics": [
    "econometrics",
    "rust",
@@ -270,11 +270,11 @@
   "first_seen": "2026-12-18",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-29",
+  "pushed_at": "2026-12-31",
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 21,
+  "stars": 22,
   "topics": [
    "antigravity-plugin",
    "claude-code-plugin",
@@ -566,7 +566,7 @@
    "topic:econometrics",
    "economists in:name,description"
   ],
-  "stars": 9,
+  "stars": 10,
   "topics": [
    "econometrics",
    "economics",
@@ -632,7 +632,7 @@
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 56,
+  "stars": 58,
   "topics": [
    "claude-plugin",
    "dofile",
@@ -734,7 +734,7 @@
   "queries": [
    "economists in:name,description"
   ],
-  "stars": 14,
+  "stars": 15,
   "topics": [
    "academic-writing",
    "adversarial-training",
@@ -773,7 +773,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "queries": [
    "topic:econometrics"
   ],
@@ -858,7 +858,7 @@
   "first_seen": "2026-12-20",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2026-12-31",
   "queries": [
    "topic:open-data topic:economics"
   ],
@@ -914,7 +914,7 @@
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 34,
+  "stars": 35,
   "topics": [
    "econometrics",
    "economics",
@@ -935,7 +935,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 183,
+  "stars": 186,
   "topics": [
    "bayesian-inference",
    "forecasting",
@@ -959,7 +959,7 @@
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 167,
+  "stars": 168,
   "topics": [
    "candlestick-chart",
    "financial-analysis",

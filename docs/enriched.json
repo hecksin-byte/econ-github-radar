@@ -2217,6 +2217,22 @@
    "title_ko": "동태 계량모형의 베이즈 추론 교재",
    "type": "course"
   },
+  "https://aikstockdata.com": {
+   "at": "2027-01-01",
+   "by": "llm",
+   "desc_ko": "한국 주식시장 데이터를 제공하는 서비스로 소개돼요. 경제 데이터 출처 목록에 실려 있어요.",
+   "fields": [
+    "finance"
+   ],
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "연구 전용은 아니지만, 한국 주식 자료를 구할 때 참고할 수 있어요.",
+   "relevance": "support",
+   "section": "data",
+   "src_hash": "79f8b48919e0b626",
+   "title_ko": "한국 주식 데이터 서비스",
+   "type": "data"
+  },
   "https://andresramirezhassan-introduction-bayesian-econometrics-gui.share.connect.posit.cloud": {
    "at": "2026-12-08",
    "by": "llm",
