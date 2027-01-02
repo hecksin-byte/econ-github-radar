@@ -5,11 +5,11 @@
   "first_seen": "2026-12-31",
   "hidden": false,
   "language": "Rust",
-  "pushed_at": "2027-01-01",
+  "pushed_at": "2027-01-02",
   "queries": [
    "topic:econometrics"
   ],
-  "stars": 72,
+  "stars": 96,
   "topics": [
    "econometrics",
    "rust",
@@ -51,7 +51,7 @@
   "first_seen": "2026-12-20",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2027-01-01",
   "queries": [
    "topic:econometrics"
   ],
@@ -238,7 +238,7 @@
   "first_seen": "2026-12-06",
   "hidden": false,
   "language": "TypeScript",
-  "pushed_at": "2026-12-30",
+  "pushed_at": "2027-01-01",
   "queries": [
    "topic:open-data topic:economics"
   ],
@@ -270,7 +270,7 @@
   "first_seen": "2026-12-18",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-31",
+  "pushed_at": "2027-01-01",
   "queries": [
    "topic:econometrics"
   ],
@@ -484,7 +484,7 @@
    "topic:economics topic:awesome-list",
    "topic:difference-in-differences"
   ],
-  "stars": 19,
+  "stars": 21,
   "topics": [
    "awesome-list",
    "causal-inference",
@@ -773,7 +773,7 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-31",
+  "pushed_at": "2027-01-01",
   "queries": [
    "topic:econometrics"
   ],
@@ -858,7 +858,7 @@
   "first_seen": "2026-12-20",
   "hidden": false,
   "language": "JavaScript",
-  "pushed_at": "2026-12-31",
+  "pushed_at": "2027-01-01",
   "queries": [
    "topic:open-data topic:economics"
   ],
@@ -986,11 +986,11 @@
   "first_seen": "2026-12-04",
   "hidden": false,
   "language": "Python",
-  "pushed_at": "2026-12-31",
+  "pushed_at": "2027-01-01",
   "queries": [
    "topic:macroeconomics"
   ],
-  "stars": 69,
+  "stars": 70,
   "topics": [
    "bloomberg-terminal",
    "finance",
@@ -1151,7 +1151,7 @@
    "economics data in:name,description",
    "topic:open-data topic:economics"
   ],
-  "stars": 738,
+  "stars": 740,
   "topics": [
    "applied-microeconomics",
    "awesome-list",

@@ -182,20 +182,20 @@
    "type": "tool"
   },
   "awelist/awesome": {
-   "at": "2026-12-31",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2027-01-02",
+   "by": "llm",
+   "desc_ko": "여러 주제의 Awesome 목록을 모은 저장소예요.",
    "fields": [
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "범용 목록 모음이라 경제학 자료는 일부에 그쳐요.",
+   "relevance": "low",
+   "section": "community",
    "src_hash": "9c252b7b1094f5c4",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Awesome 목록 모음",
+   "type": "list"
   },
   "awelist/awesome-data-analytics": {
    "at": "2026-12-31",
@@ -3063,20 +3063,20 @@
    "type": "reading"
   },
   "https://buymeacoffee.com/awesomelists": {
-   "at": "2026-12-31",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2027-01-02",
+   "by": "llm",
+   "desc_ko": "Awesome 목록 관리자를 후원하는 Buy Me a Coffee 페이지예요.",
    "fields": [
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "후원 페이지라서 연구에 직접 쓸 내용은 없어요.",
+   "relevance": "low",
+   "section": "community",
    "src_hash": "6827553b32b2acd1",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Awesome 목록 후원 페이지",
+   "type": "reading"
   },
   "https://cameron.econ.ucdavis.edu/aed/aedRprograms.html": {
    "at": "2026-12-08",
@@ -3998,20 +3998,20 @@
    "type": "reading"
   },
   "https://ko-fi.com/awesomelists": {
-   "at": "2026-12-31",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2027-01-02",
+   "by": "llm",
+   "desc_ko": "Awesome 목록 관리자를 Ko-fi로 후원하는 페이지예요.",
    "fields": [
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "후원 페이지라서 연구에 직접 쓸 내용은 없어요.",
+   "relevance": "low",
+   "section": "community",
    "src_hash": "3d48620ae529b3de",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "Awesome 목록 Ko-fi 후원",
+   "type": "reading"
   },
   "https://lfbeisermcgrath.github.io/rimpactevaluation": {
    "at": "2026-12-09",
@@ -5396,20 +5396,20 @@
    "type": "course"
   },
   "https://x.com/awelist": {
-   "at": "2026-12-31",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2027-01-02",
+   "by": "llm",
+   "desc_ko": "Awesome 목록 소식을 올리는 X 계정이에요.",
    "fields": [
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "목록 소식 계정이라 연구 활용도는 낮아요.",
+   "relevance": "low",
+   "section": "community",
    "src_hash": "1ad379f3b03df250",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "awelist X 계정",
+   "type": "reading"
   },
   "iangow/eap_py": {
    "at": "2026-12-28",
@@ -5877,20 +5877,20 @@
    "type": "tool"
   },
   "owner/repo": {
-   "at": "2026-12-29",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2027-01-02",
+   "by": "llm",
+   "desc_ko": "자동 연구 도구 목록에 항목을 추가하는 방법을 설명한 기여 안내의 예시 링크예요.",
    "fields": [
-    "social"
+    "ai"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "실제 도구가 아닌 자리표시 링크라 쓸 내용이 없어요.",
+   "relevance": "low",
+   "section": "ai",
    "src_hash": "6dba018911a3357d",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "목록 기여 안내 예시 링크",
+   "type": "reading"
   },
   "packtpublishing/causal-inference-and-discovery-in-python": {
    "at": "2026-12-19",
@@ -6090,20 +6090,20 @@
    "type": "reading"
   },
   "sponsors/awelist": {
-   "at": "2026-12-31",
-   "by": "rule",
-   "desc_ko": "",
+   "at": "2027-01-02",
+   "by": "llm",
+   "desc_ko": "awelist 목록 관리자를 GitHub에서 후원하는 페이지예요.",
    "fields": [
     "social"
    ],
-   "labels_by": "rule",
-   "model": null,
-   "reason_ko": "",
-   "relevance": "support",
-   "section": "workflow",
+   "labels_by": "llm",
+   "model": "claude-opus-5-5",
+   "reason_ko": "후원 페이지라서 연구에 직접 쓸 내용은 없어요.",
+   "relevance": "low",
+   "section": "community",
    "src_hash": "c4ab2e3d8b08de61",
-   "title_ko": "",
-   "type": "tool"
+   "title_ko": "awelist GitHub 후원 페이지",
+   "type": "reading"
   },
   "stemmatics/paneldx": {
    "at": "2026-12-05",
